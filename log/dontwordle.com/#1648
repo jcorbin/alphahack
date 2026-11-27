@@ -1,0 +1,167 @@
+T87.94305574800819 now: 2026-11-27T12:56:11EST
+TD95 site: dontwordle.com
+TD17 wordlist: nwl2023.txt
+TD29  ...␅
+TD4501398 ␆
+TD67  ...
+TD78 1> ␅
+TD6616607 ␆
+TD92 1> 
+TD279 1> ␅
+TD2433195 ␆* -bot 10
+TD75 1> * -bot 10
+TD166638 ? ␅
+TD861735 ␆1
+TD89 ? 1
+TD227 📋 "resat" ? ␅
+TD4185075 ␆MMnnn
+TD113 📋 "resat" ? MMnnn
+TD576 tried: RESAT m m n n n
+TD266 2> ␅
+TD1242877 ␆undo
+TD130 2> undo
+TD191 undo
+TD162 1> ␅
+TD24929697 ␆* :v [resat] -bot 10
+TD142 1> * :v [resat] -bot 10
+TD110873 ? ␅
+TD648872 ␆1
+TD57 ? 1
+TD125 📋 "oculi" ? ␅
+TD3853028 ␆nnMnn
+TD115 📋 "oculi" ? nnMnn
+TD213 tried: OCULI n n m n n
+TD165 2> ␅
+TD801499 ␆undo
+TD95 2> undo
+TD149 undo
+TD156 1> ␅
+TD2873102 ␆* 1
+TD59 1> * 1
+TD106389 📋 "vivid" ? ␅
+TD3518025 ␆nnnnn
+TD109 📋 "vivid" ? nnnnM
+TD169 tried: VIVID n n n n m
+TD128 2> ␅
+T15.314411528001074 now: 2026-11-27T12:57:25EST
+TD157 2> ␅
+TD3198815 ␆undo
+TD61 2> undo
+TD175 undo
+TD63 1> ␅
+TD3391063 ␆* 1
+TD156 1> * 1
+TD131966 📋 "gamma" ? ␅
+TD7018857 ␆nnnnn
+TD79 📋 "gamma" ? nnnnn
+TD226 tried: GAMMA n n n n n
+TD113 2> ␅
+TD2241206 ␆* 1
+TD71 2> * 1
+TD93485 📋 "noons" ? ␅
+TD4333647 ␆Mnnnn
+TD93 📋 "noons" ? Mnnnn
+TD167 tried: NOONS m n n n n
+TD125 3> ␅
+TD869549 ␆undo
+TD56 3> undo
+TD75 undo
+TD89 2> ␅
+TD3488011 ␆* 1
+TD98 2> * 1
+TD85885 📋 "shojo" ? ␅
+TD4723117 ␆nnnnn
+TD87 📋 "shojo" ? nnnnn
+TD173 tried: SHOJO n n n n n
+TD173 3> ␅
+TD1742993 ␆* 1
+TD120 3> * 1
+TD73131 📋 "villi" ? ␅
+TD8635238 ␆nnnnn
+TD117 📋 "villi" ? nnnnn
+TD157 tried: VILLI n n n n n
+TD125 4> ␅
+TD1195964 ␆* 1
+TD59 4> * 1
+TD155592 📋 "crypt" ? ␅
+TD5779657 ␆nMnnn
+TD70 📋 "crypt" ? nMnnn
+TD124 tried: CRYPT n m n n n
+TD121 5> ␅
+TD1404164 ␆* 1
+TD108 5> * 1
+TD173078 ? ␅
+TD6755751 ␆1
+TD92 ? 1
+TD209 📋 "fewer" ? ␅
+TD4957881 ␆nnnYY
+TD81 📋 "fewer" ? nnnYY
+TD162 tried: FEWER n n n Y Y
+TD159 6> ␅
+TD1284115 ␆*
+TD105 6> *
+TD164685 📋 "queer" ? ␅
+TD5011119 ␄
+TD128 <EOF>
+TD104 6> ␅
+TD3636976 ␆* -sans
+TD92 6> * -sans
+TD89301 ? ␅
+TD5171444 ␆2
+TD131 ? 2
+TD283 📋 "ruder" ? ␅
+TD4761922 ␆nMYYY
+TD87 📋 "ruder" ? nMYYY
+TD174 tried: RUDER n m Y Y Y
+TD293 📋> ␅
+TD3396640 ␆Don't Wordle 1648 - SURVIVED
+TD136 📋> Don't Wordle 1648 - SURVIVED
+TD18 📋> ␅
+TD37 ␆Hooray! I didn't Wordle today! I didn't even use a hint!
+TD8 📋> Hooray! I didn't Wordle today! I didn't even use a hint!
+TD7 📋> ␅
+TD14 ␆⬜⬜⬜⬜⬜5731
+TD5 📋> ⬜⬜⬜⬜⬜5731
+TD5 📋> ␅
+TD11 ␆⬜⬜⬜⬜⬜1341
+TD51 📋> ⬜⬜⬜⬜⬜1341
+TD50 📋> ␅
+TD29 ␆⬜⬜⬜⬜⬜433
+TD4 📋> ⬜⬜⬜⬜⬜433
+TD2 📋> ␅
+TD6 ␆⬜🟨⬜⬜⬜39
+TD2 📋> ⬜🟨⬜⬜⬜39
+TD4 📋> ␅
+TD8 ␆⬜⬜⬜🟩🟩4
+TD4 📋> ⬜⬜⬜🟩🟩4
+TD4 📋> ␅
+TD8 ␆⬜🟨🟩🟩🟩2
+TD6 📋> ⬜🟨🟩🟩🟩2
+TD5 📋> ␅
+TD6 ␆Undos used: 4
+TD6 📋> Undos used: 4
+TD5 📋> ␅
+TD5 ␆
+TD2 📋> 
+TD2 📋> ␅
+TD4 ␆  2 words remaining
+TD4 📋>   2 words remaining
+TD3 📋> ␅
+TD6 ␆x 6 unused letters
+TD7 📋> x 6 unused letters
+TD3 📋> ␅
+TD4 ␆= 12 total score
+TD4 📋> = 12 total score
+TD2 📋> ␅
+TD4 ␆
+TD2 📋> 
+TD2 📋> ␅
+TD106511 ␆https://dontwordle.com
+TD84 📋> https://dontwordle.com
+TD12 📋> ␅
+TD254413 ␄
+TD119 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Don't Wordle 1648 - SURVIVED\nHooray! I didn't Wordle today! I didn't even use a hint!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5731\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1341\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c433\n\u2b1c\ud83d\udfe8\u2b1c\u2b1c\u2b1c39\n\u2b1c\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe94\n\u2b1c\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe92\nUndos used: 4\n\n  2 words remaining\nx 6 unused letters\n= 12 total score\n\nhttps://dontwordle.com"}
+TD837 result: "Don't Wordle 1648 - SURVIVED\nHooray! I didn't Wordle today! I didn't even use a hint!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5731\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1341\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c433\n\u2b1c\ud83d\udfe8\u2b1c\u2b1c\u2b1c39\n\u2b1c\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe94\n\u2b1c\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe92\nUndos used: 4\n\n  2 words remaining\nx 6 unused letters\n= 12 total score\n\nhttps://dontwordle.com"
+TD94 📆 2026-11-27 ? ␅
+TD9177174 ␆
+TD87 📆 2026-11-27 ? 
