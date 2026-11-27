@@ -1,0 +1,186 @@
+T1539.7723306450062 now: 2026-11-27T13:28:46EST
+TD424 site: https://www.merriam-webster.com/games/quordle/#/
+TD45 wordlist: nwl2023.txt
+TD9 num_words: 4
+TD173  ...␅
+TD567346 ␆
+TD65  ...
+TD392422 > ␅
+TD11221059 ␆*
+TD58 > *
+TD39583 ? ␅
+TD768076 ␆1
+TD166 ? 1
+TD286 questioning: aides
+TD112 Classic #1 _____? ␅
+TD6425823 ␆MnnMn
+TD65 Classic #1 _____? MnnMn
+TD214 attempt: 0 AIDES m n n m n
+TD56 Classic #2 _____? ␅
+TD1790473 ␆MnnMM
+TD60 Classic #2 _____? MnnMM
+TD119 attempt: 1 AIDES m n n m m
+TD52 Classic #3 _____? ␅
+TD1540131 ␆MYnnn
+TD62 Classic #3 _____? MYnnn
+TD114 attempt: 2 AIDES m Y n n n
+TD47 Classic #4 _____? ␅
+TD1003846 ␆nnnnn
+TD541 Classic #4 _____? nnnnn
+TD214 attempt: 3 AIDES n n n n n
+TD380878 > ␅
+TD1158298 ␆*
+TD71 > *
+TD2863 ? ␅
+TD4226971 ␆1
+TD61 ? 1
+TD112 questioning: lumpy
+TD92 Classic #1 _____ ~AE -DIS? ␅
+TD1216155 ␆nnnnn
+TD70 Classic #1 _____ ~AE -DIS? nnnnn
+TD121 attempt: 0 LUMPY n n n n n
+TD68 Classic #2 _____ ~AES -DI? ␅
+TD1535828 ␆nnMnn
+TD96 Classic #2 _____ ~AES -DI? nnMnn
+TD170 attempt: 1 LUMPY n n m n n
+TD80 Classic #3 _I___ ~A -DES? ␅
+TD1281749 ␆nnnnn
+TD96 Classic #3 _I___ ~A -DES? nnnnn
+TD204 attempt: 2 LUMPY n n n n n
+TD106 Classic #4 _____ -ADEIS? ␅
+TD1288670 ␆nMnnn
+TD55 Classic #4 _____ -ADEIS? nMnnn
+TD108 attempt: 3 LUMPY n m n n n
+TD362490 > ␅
+TD6558961 ␄
+TD77 <EOF>
+TD427419 > ␅
+TD758635 ␄
+TD156 <EOF>
+TD393826 > ␅
+TD375161 ␄
+T4954.198203359032 now: 2026-11-27T15:37:18EST
+TD95 questioning: lumpy
+TD477902 > ␅
+TD1196112 ␆*
+TD60 > *
+TD749 ? ␅
+TD3824011 ␆7
+TD66 ? 7
+TD105 questioning: trace
+TD106 Classic #1 _____ ~AE -DILMPSUY? ␅
+TD5361125 ␆nYYMY
+TD55 Classic #1 _____ ~AE -DILMPSUY? nYYMY
+TD112 attempt: 0 TRACE n Y Y m Y
+TD56 Classic #2 _____ ~AEMS -DILPUY? ␅
+TD1674534 ␆MnMnM
+TD57 Classic #2 _____ ~AEMS -DILPUY? MnMnM
+TD108 attempt: 1 TRACE m n m n m
+TD55 Classic #3 _I___ ~A -DELMPSUY? ␅
+TD1424444 ␆nnMnn
+TD58 Classic #3 _I___ ~A -DELMPSUY? nnMnn
+TD112 attempt: 2 TRACE n n m n n
+TD52 Classic #4 _____ ~U -ADEILMPSY? ␅
+TD1519582 ␆nnnYn
+TD89 Classic #4 _____ ~U -ADEILMPSY? nnnYn
+TD215 attempt: 3 TRACE n n n Y n
+TD341199 > ␅
+TD1000003 ␆*
+TD91 > *
+TD288 questioning: steam
+TD101 Classic #1 _RA_E ~C -DILMPSTUY? ␅
+TD3036540 ␆nnMMn
+TD71 Classic #1 _RA_E ~C -DILMPSTUY? nnMMn
+TD3192 attempt: 0 STEAM n n m m n
+TD146 Classic #2 _____ ~AEMST -CDILPRUY? ␅
+TD1472317 ␆YYYYY
+TD68 Classic #2 _____ ~AEMST -CDILPRUY? YYYYY
+TD120 attempt: 1 STEAM Y Y Y Y Y
+TD71 Classic #3 _I___ ~A -CDELMPRSTUY? ␅
+TD1409222 ␆nnnMn
+TD95 Classic #3 _I___ ~A -CDELMPRSTUY? nnnMn
+TD173 attempt: 2 STEAM n n n m n
+TD86 Classic #4 ___C_ ~U -ADEILMPRSTY? ␅
+TD1759947 ␆nnnnn
+TD58 Classic #4 ___C_ ~U -ADEILMPRSTY? nnnnn
+TD108 attempt: 3 STEAM n n n n n
+TD233556 > ␅
+TD1308058 ␆*
+TD62 > *
+TD267 ? ␅
+TD3834470 ␆1
+TD98 ? 1
+TD147 questioning: vouch
+TD155 Classic #1 _RA_E ~C -DILMPSTUY? ␅
+TD4034233 ␆nnnMn
+TD71 Classic #1 _RA_E ~C -DILMPSTUY? nnnMn
+TD120 attempt: 0 VOUCH n n n m n
+TD65 Classic #3 _I___ ~A -CDELMPRSTUY? ␅
+TD1327025 ␆nnnnn
+TD63 Classic #3 _I___ ~A -CDELMPRSTUY? nnnnn
+TD116 attempt: 2 VOUCH n n n n n
+TD59 Classic #4 ___C_ ~U -ADEILMPRSTY? ␅
+TD1591869 ␆nnYYM
+TD96 Classic #4 ___C_ ~U -ADEILMPRSTY? nnYYM
+TD192 attempt: 3 VOUCH n n Y Y m
+TD267498 > ␅
+TD675143 ␆*
+TD57 > *
+TD186 questioning: chuck
+TD65 Classic #1 _RA_E ~C -DHILMOPSTUVY? ␅
+TD4204156 ␆Ynnnn
+TD58 Classic #1 _RA_E ~C -DHILMOPSTUVY? Ynnnn
+TD111 attempt: 0 CHUCK Y n n n n
+TD62 Classic #3 _I___ ~A -CDEHLMOPRSTUVY? ␅
+TD1351870 ␆nnnnn
+TD62 Classic #3 _I___ ~A -CDEHLMOPRSTUVY? nnnnn
+TD105 attempt: 2 CHUCK n n n n n
+TD56 Classic #4 __UC_ ~H -ADEILMOPRSTVY? ␅
+TD1363498 ␆YYYYY
+TD59 Classic #4 __UC_ ~H -ADEILMOPRSTVY? YYYYY
+TD104 attempt: 3 CHUCK Y Y Y Y Y
+TD149152 > ␅
+TD1487140 ␆*
+TD127 > *
+TD817 ? ␅
+TD1326269 ␆1
+TD61 ? 1
+TD111 questioning: crane
+TD105 Classic #1 CRA_E -DHIKLMOPSTUVY? ␅
+TD3618630 ␆YYYYY
+TD78 Classic #1 CRA_E -DHIKLMOPSTUVY? YYYYY
+TD132 attempt: 0 CRANE Y Y Y Y Y
+TD74 Classic #3 _I___ ~A -CDEHKLMOPRSTUVY? ␅
+TD1662492 ␆nnMMn
+TD91 Classic #3 _I___ ~A -CDEHKLMOPRSTUVY? nnMMn
+TD168 attempt: 2 CRANE n n m m n
+TD77173 > ␅
+TD599551 ␆*
+TD64 > *
+TD224 questioning: ninja
+TD85 Classic #3 _I___ ~AN -CDEHKLMOPRSTUVY? ␅
+TD5356133 ␆YYYYY
+TD89 Classic #3 _I___ ~AN -CDEHKLMOPRSTUVY? YYYYY
+TD228 attempt: 2 NINJA Y Y Y Y Y
+TD99 📋> ␅
+TD4839692 ␆🙂 Daily Quordle 1768
+TD69 📋> 🙂 Daily Quordle 1768
+TD8 📋> ␅
+TD31 ␆7️⃣4️⃣
+TD3 📋> 7️⃣4️⃣
+TD3 📋> ␅
+TD5 ␆8️⃣6️⃣
+TD2 📋> 8️⃣6️⃣
+TD2 📋> ␅
+TD5 ␆m-w.com/games/quordle/
+TD2 📋> m-w.com/games/quordle/
+TD1 📋> ␅
+TD212490 ␆
+TD62 📋> 
+TD8 📋> ␅
+TD233718 ␄
+TD98 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1768\n7\ufe0f\u20e34\ufe0f\u20e3\n8\ufe0f\u20e36\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD696 result: "\ud83d\ude42 Daily Quordle 1768\n7\ufe0f\u20e34\ufe0f\u20e3\n8\ufe0f\u20e36\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD53 📆 2026-11-27 ? ␅
+TD339113 ␆
+TD61 📆 2026-11-27 ? 
