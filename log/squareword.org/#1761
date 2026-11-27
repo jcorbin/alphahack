@@ -1,0 +1,237 @@
+T5370.055483679054 now: 2026-11-27T15:44:14EST
+TD62 site: squareword.org
+TD14 wordlist: nwl2023.txt
+TD19  ...␅
+TD7560038 ␆
+TD57  ...
+TD45 🧩  ? ␅
+TD2523850 ␆#1761
+TD59 🧩  ? #1761
+TD142 puzzle_id: #1761
+TD134 > ␅
+TD7028757 ␆*
+TD69 > *
+TD224271 try? ␅
+TD1266888 ␆1
+TD67 try? 1
+TD217 questioning: ["nears", "#5"]
+TD181 #1 <IndexError>  📋 "nears" ? ␅
+TD4649583 ␆_____ ~ NE
+TD57 #1 <IndexError>  📋 "nears" ? _____ ~ NE
+TD313 attempt 0 NEARS m m n n n
+TD56 #2 <IndexError>  📋 "nears" ? ␅
+TD2308366 ␆_____ ~ NEA
+TD63 #2 <IndexError>  📋 "nears" ? _____ ~ NEA
+TD135 attempt 1 NEARS m m m n n
+TD60 #3 <IndexError>  📋 "nears" ? ␅
+TD1963730 ␆_E___ ~ NER
+TD94 #3 <IndexError>  📋 "nears" ? _E___ ~ NER
+TD189 attempt 2 NEARS m Y n m n
+TD89 #4 <IndexError>  📋 "nears" ? ␅
+TD1947270 ␆____S ~ R
+TD93 #4 <IndexError>  📋 "nears" ? ____S ~ R
+TD226 attempt 3 NEARS n n n m Y
+TD117 #5 <IndexError>  📋 "nears" ? ␅
+TD2604071 ␆_____ ~ ARS
+TD72 #5 <IndexError>  📋 "nears" ? _____ ~ ARS
+TD270 attempt 4 NEARS n n m m m
+TD403 ? ␅
+TD329272 ␆
+TD68 ? 
+TD77 question done
+TD135 > ␅
+TD2594400 ␆* 4
+TD80 > * 4
+TD297518 try? ␅
+TD4956226 ␆7
+TD94 try? 7
+TD270 questioning: ["profs", "#4"]
+TD220 #1 _____ ~EN -ARS  📋 "profs" ? ␅
+TD3631603 ␆.
+TD132 #1 _____ ~EN -ARS  📋 "profs" ? .
+TD282 attempt 0 PROFS n n n n n
+TD107 #2 _____ ~AEN -RS  📋 "profs" ? ␅
+TD4788348 ␆__O__ ~ NEA
+TD104 #2 _____ ~AEN -RS  📋 "profs" ? __O__ ~ NEA
+TD241 attempt 1 PROFS n n Y n n
+TD392 #3 _E___ ~NR -AS  📋 "profs" ? ␅
+TD4569340 ␆_E___ ~ NER
+TD137 #3 _E___ ~NR -AS  📋 "profs" ? _E___ ~ NER
+TD319 attempt 2 PROFS n m n n n
+TD167 #4 ____S ~R -AEN  📋 "profs" ? ␅
+TD2189907 ␆PRO_S
+TD63 #4 ____S ~R -AEN  📋 "profs" ? PRO_S
+TD124 attempt 3 PROFS Y Y Y n Y
+TD80 #5 _____ ~ARS -EN  📋 "profs" ? ␅
+TD1948377 ␆.
+TD101 #5 _____ ~ARS -EN  📋 "profs" ? .
+TD250 attempt 4 PROFS n m n n m
+TD191 ? ␅
+TD276025 ␆
+TD95 ? 
+TD101 question done
+TD193 > ␅
+TD853570 ␆*
+TD63 > *
+TD716431 try? ␅
+TD14578425 ␄
+TD81 <EOF>
+TD164 > ␅
+TD4633473 ␆probe gwtni
+TD119 > probe gwtni
+TD505 questioning: ["probe", "entered"]
+TD485 #1 _____ ~EN -AFOPRS  📋 "probe" ? ␅
+TD4267114 ␄
+TD82 question done
+TD151 > ␅
+TD1408129 ␆?
+TD110 > ?
+TD859 > ␅
+TD4793824 ␆*
+TD105 > *
+TD6888 try? ␅
+TD851093 ␄
+TD76 <EOF>
+TD192 > ␅
+TD2264949 ␆* 5
+TD62 > * 5
+TD1483 try? ␅
+TD6323670 ␆1
+TD90 try? 1
+TD223 questioning: ["stray", "#5"]
+TD203 #1 _____ ~EN -AFOPRS  📋 "stray" ? ␅
+TD3507523 ␆.
+TD84 #1 _____ ~EN -AFOPRS  📋 "stray" ? .
+TD250 attempt 0 STRAY n n n n n
+TD85 #2 __O__ ~AEN -FPRS  📋 "stray" ? ␅
+TD2934411 ␆.
+TD68 #2 __O__ ~AEN -FPRS  📋 "stray" ? .
+TD140 attempt 1 STRAY n n n m n
+TD48 #3 _E___ ~NR -AFOPS  📋 "stray" ? ␅
+TD4826336 ␆_E___ ~ NER
+TD100 #3 _E___ ~NR -AFOPS  📋 "stray" ? _E___ ~ NER
+TD148 attempt 2 STRAY n n m n n
+TD94 #4 PRO_S -AEFN  📋 "stray" ? ␅
+TD1620176 ␆.
+TD68 #4 PRO_S -AEFN  📋 "stray" ? .
+TD131 attempt 3 STRAY n n n n n
+TD48 #5 _____ ~ARS -EFNOP  📋 "stray" ? ␅
+TD663948 ␆/it
+TD71 #5 _____ ~ARS -EFNOP  📋 "stray" ? /it
+TD133 attempt 4 STRAY Y Y Y Y Y
+TD132 ? ␅
+TD234229 ␆
+TD93 ? 
+TD119 question done
+TD210 > ␅
+TD496349 ␆*
+TD56 > *
+TD750339 try? ␅
+TD1755782 ␆1
+TD95 try? 1
+TD253 questioning: ["renew", "#3"]
+TD211 #1 _____ ~EN -AFOPRSTY  📋 "renew" ? ␅
+TD7677701 ␆___E_ ~ NW
+TD131 #1 _____ ~EN -AFOPRSTY  📋 "renew" ? ___E_ ~ NW
+TD272 attempt 0 RENEW n n m Y m
+TD160 #2 __O__ ~AEN -FPRSTY  📋 "renew" ? ␅
+TD1763984 ␆.
+TD244 #2 __O__ ~AEN -FPRSTY  📋 "renew" ? .
+TD377 attempt 1 RENEW n m m m n
+TD143 #3 _E___ ~NR -AFOPSTY  📋 "renew" ? ␅
+TD1034477 ␆/it
+TD62 #3 _E___ ~NR -AFOPSTY  📋 "renew" ? /it
+TD145 attempt 2 RENEW Y Y Y Y Y
+TD51 #4 PRO_S -AEFNRSTY  📋 "renew" ? ␅
+TD990422 ␆.
+TD139 #4 PRO_S -AEFNRSTY  📋 "renew" ? .
+TD254 attempt 3 RENEW n n n n n
+TD167 ? ␅
+TD210529 ␆
+TD57 ? 
+TD58 question done
+TD141 > ␅
+TD664215 ␆*
+TD88 > *
+TD998408 questioning: ["widen", "#1"]
+TD173 #1 ___E_ ~NW -AFOPRSTY  📋 "widen" ? ␅
+TD3442918 ␆/it
+TD65 #1 ___E_ ~NW -AFOPRSTY  📋 "widen" ? /it
+TD136 attempt 0 WIDEN Y Y Y Y Y
+TD49 #2 __O__ ~AEN -FPRSTWY  📋 "widen" ? ␅
+TD4160202 ␆__O__ ~ NEAD
+TD120 #2 __O__ ~AEN -FPRSTWY  📋 "widen" ? __O__ ~ NEAD
+TD226 attempt 1 WIDEN n n m m m
+TD111 #4 PRO_S -AEFNRSTWY  📋 "widen" ? ␅
+TD1434481 ␆.
+TD98 #4 PRO_S -AEFNRSTWY  📋 "widen" ? .
+TD202 attempt 3 WIDEN n n n n n
+TD178 ? ␅
+TD148469 ␆
+TD93 ? 
+TD94 question done
+TD184 > ␅
+TD926001 ␆*
+TD206 > *
+TD1432016 questioning: ["anode", "#2"]
+TD264 #2 __O__ ~ADEN -FIPRSTWY  📋 "anode" ? ␅
+TD3146999 ␆/it
+TD68 #2 __O__ ~ADEN -FIPRSTWY  📋 "anode" ? /it
+TD142 attempt 1 ANODE Y Y Y Y Y
+TD52 #4 PRO_S -ADEFINRSTWY  📋 "anode" ? ␅
+TD903136 ␆.
+TD69 #4 PRO_S -ADEFINRSTWY  📋 "anode" ? .
+TD161 attempt 3 ANODE n n Y n n
+TD156 ? ␅
+TD184692 ␆
+TD57 ? 
+TD56 question done
+TD124 > ␅
+TD483834 ␆*
+TD99 > *
+TD912856 questioning: ["proms", "#4"]
+TD195 #4 PRO_S -ADEFINRSTWY  📋 "proms" ? ␅
+TD5349718 ␆/it
+TD117 #4 PRO_S -ADEFINRSTWY  📋 "proms" ? /it
+TD296 attempt 3 PROMS Y Y Y Y Y
+TD468 ? ␅
+TD372914 ␆
+TD59 ? 
+TD79 question done
+TD32833 📋> ␅
+TD5300637 ␆squareword.org 1761: 7 guesses
+TD67 📋> squareword.org 1761: 7 guesses
+TD7 📋> ␅
+TD25 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD12 ␆🟩🟩🟩🟩🟩
+TD3 📋> 🟩🟩🟩🟩🟩
+TD3 📋> ␅
+TD6 ␆🟨🟨🟩🟨🟨
+TD3 📋> 🟨🟨🟩🟨🟨
+TD3 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩
+TD3 📋> 🟩🟩🟩🟩🟩
+TD3 📋> ␅
+TD6 ␆🟩🟩🟩🟨🟩
+TD3 📋> 🟩🟩🟩🟨🟩
+TD3 📋> ␅
+TD60 ␆🟩🟩🟩🟩🟩
+TD69 📋> 🟩🟩🟩🟩🟩
+TD7 📋> ␅
+TD22 ␆
+TD5 📋> 
+TD5 📋> ␅
+TD9 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD4 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD4 📋> ␅
+TD126882 ␆#squareword #squareword1761
+TD75 📋> #squareword #squareword1761
+TD9 📋> ␅
+TD152474 ␄
+TD110 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1761: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1761"}
+TD476 result: "squareword.org 1761: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1761"
+TD59 📆 2026-11-27 ? ␅
+TD316419 ␆
+TD66 📆 2026-11-27 ? 
