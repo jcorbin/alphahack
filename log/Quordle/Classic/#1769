@@ -1,0 +1,168 @@
+T784.1650189969805 now: 2026-11-28T09:10:16EST
+TD86 site: https://www.merriam-webster.com/games/quordle/#/
+TD16 wordlist: nwl2023.txt
+TD5 num_words: 4
+TD75  ...␅
+TD295881 ␆
+TD72  ...
+TD373342 > ␅
+TD8370222 ␆*
+TD92 > *
+TD35671 ? ␅
+TD753172 ␆1
+TD63 ? 1
+TD109 questioning: taser
+TD99 Classic #1 _____? ␅
+TD3111387 ␆nYYYn
+TD65 Classic #1 _____? nYYYn
+TD240 attempt: 0 TASER n Y Y Y n
+TD56 Classic #2 _____? ␅
+TD1981927 ␆nMnMM
+TD96 Classic #2 _____? nMnMM
+TD178 attempt: 1 TASER n m n m m
+TD72 Classic #3 _____? ␅
+TD2558153 ␆nnnMn
+TD65 Classic #3 _____? nnnMn
+TD117 attempt: 2 TASER n n n m n
+TD49 Classic #4 _____? ␅
+TD1368726 ␆nMnnn
+TD90 Classic #4 _____? nMnnn
+TD186 attempt: 3 TASER n m n n n
+TD361749 > ␅
+TD819575 ␆*
+TD94 > *
+TD2074 ? ␅
+TD5159082 ␆7
+TD99 ? 7
+TD218 questioning: begin
+TD229 Classic #1 _ASE_ -RT? ␅
+TD3090228 ␆nMnnn
+TD75 Classic #1 _ASE_ -RT? nMnnn
+TD141 attempt: 0 BEGIN n m n n n
+TD54 Classic #2 _____ ~AER -ST? ␅
+TD1942366 ␆YMnnn
+TD129 Classic #2 _____ ~AER -ST? YMnnn
+TD257 attempt: 1 BEGIN Y m n n n
+TD136 Classic #3 _____ ~E -ARST? ␅
+TD1744830 ␆YYnnn
+TD65 Classic #3 _____ ~E -ARST? YYnnn
+TD107 attempt: 2 BEGIN Y Y n n n
+TD49 Classic #4 _____ ~A -ERST? ␅
+TD1638259 ␆nnMnM
+TD119 Classic #4 _____ ~A -ERST? nnMnM
+TD414 attempt: 3 BEGIN n n m n m
+TD344024 > ␅
+TD966637 ␆*
+TD59 > *
+TD451 ? ␅
+TD1224034 ␆1
+TD93 ? 1
+TD147 questioning: along
+TD128 Classic #1 _ASE_ -BGINRT? ␅
+TD2660230 ␆MMnnn
+TD67 Classic #1 _ASE_ -BGINRT? MMnnn
+TD114 attempt: 0 ALONG m m n n n
+TD58 Classic #2 B____ ~AER -GINST? ␅
+TD1549931 ␆Mnnnn
+TD118 Classic #2 B____ ~AER -GINST? Mnnnn
+TD257 attempt: 1 ALONG m n n n n
+TD134 Classic #3 BE___ -AGINRST? ␅
+TD1227565 ␆nMnnn
+TD57 Classic #3 BE___ -AGINRST? nMnnn
+TD108 attempt: 2 ALONG n m n n n
+TD53 Classic #4 _____ ~AGN -BEIRST? ␅
+TD1818879 ␆MYnYM
+TD72 Classic #4 _____ ~AGN -BEIRST? MYnYM
+TD116 attempt: 3 ALONG m Y n Y m
+TD344493 > ␅
+TD1428240 ␆*
+TD117 > *
+TD428 questioning: gland
+TD157 Classic #1 _ASE_ ~L -BGINORT? ␅
+TD6368013 ␆nMMnn
+TD87 Classic #1 _ASE_ ~L -BGINORT? nMMnn
+TD248 attempt: 0 GLAND n m m n n
+TD112 Classic #2 B____ ~AER -GILNOST? ␅
+TD1488193 ␆nnMnY
+TD62 Classic #2 B____ ~AER -GILNOST? nnMnY
+TD110 attempt: 1 GLAND n n m n Y
+TD78 Classic #3 BE___ ~L -AGINORST? ␅
+TD2239092 ␆nMnnn
+TD86 Classic #3 BE___ ~L -AGINORST? nMnnn
+TD202 attempt: 2 GLAND n m n n n
+TD101 Classic #4 _L_N_ ~AG -BEIORST? ␅
+TD1441334 ␆YYYYY
+TD60 Classic #4 _L_N_ ~AG -BEIORST? YYYYY
+TD111 attempt: 3 GLAND Y Y Y Y Y
+TD235093 > ␅
+TD962161 ␆*
+TD91 > *
+TD287 questioning: bread
+TD99 Classic #1 _ASE_ ~L -BDGINORT? ␅
+TD3189529 ␆nnMMn
+TD140 Classic #1 _ASE_ ~L -BDGINORT? nnMMn
+TD245 attempt: 0 BREAD n n m m n
+TD100 Classic #2 B___D ~AER -GILNOST? ␅
+TD1564637 ␆YYYYY
+TD93 Classic #2 B___D ~AER -GILNOST? YYYYY
+TD161 attempt: 1 BREAD Y Y Y Y Y
+TD84 Classic #3 BE___ ~L -ADGINORST? ␅
+TD1716162 ␆YnMnn
+TD100 Classic #3 BE___ ~L -ADGINORST? YnMnn
+TD215 attempt: 2 BREAD Y n m n n
+TD165995 > ␅
+TD909306 ␆*
+TD122 > *
+TD601 ? ␅
+TD3763158 ␆1
+TD56 ? 1
+TD93 questioning: easel
+TD89 Classic #1 _ASE_ ~L -BDGINORT? ␅
+TD2955772 ␆YYYYY
+TD92 Classic #1 _ASE_ ~L -BDGINORT? YYYYY
+TD150 attempt: 0 EASEL Y Y Y Y Y
+TD80 Classic #3 BE___ ~L -ADGINORST? ␅
+TD2284567 ␆MnnnM
+TD64 Classic #3 BE___ ~L -ADGINORST? MnnnM
+TD113 attempt: 2 EASEL m n n n m
+TD88773 > ␅
+TD864311 ␆*
+TD95 > *
+TD382 ? ␅
+TD3077465 ␆1
+TD60 ? 1
+TD94 questioning: belch
+TD86 Classic #3 BE___ ~L -ADGINORST E:1? ␅
+TD3038110 ␆YYYnn
+TD61 Classic #3 BE___ ~L -ADGINORST E:1? YYYnn
+TD125 attempt: 2 BELCH Y Y Y n n
+TD84898 > ␅
+TD412466 ␆*
+TD62 > *
+TD188 questioning: belly
+TD67 Classic #3 BEL__ -ACDGHINORST? ␅
+TD3033106 ␆YYYYY
+TD63 Classic #3 BEL__ -ACDGHINORST? YYYYY
+TD114 attempt: 2 BELLY Y Y Y Y Y
+TD48 📋> ␅
+TD5199522 ␆🙂 Daily Quordle 1769
+TD82 📋> 🙂 Daily Quordle 1769
+TD12 📋> ␅
+TD38 ␆6️⃣5️⃣
+TD8 📋> 6️⃣5️⃣
+TD7 📋> ␅
+TD12 ␆8️⃣4️⃣
+TD5 📋> 8️⃣4️⃣
+TD5 📋> ␅
+TD52 ␆m-w.com/games/quordle/
+TD9 📋> m-w.com/games/quordle/
+TD14 📋> ␅
+TD223651 ␆
+TD67 📋> 
+TD7 📋> ␅
+TD169722 ␄
+TD111 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1769\n6\ufe0f\u20e35\ufe0f\u20e3\n8\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD728 result: "\ud83d\ude42 Daily Quordle 1769\n6\ufe0f\u20e35\ufe0f\u20e3\n8\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD51 📆 2026-11-28 ? ␅
+TD317873 ␆
+TD88 📆 2026-11-28 ? 
