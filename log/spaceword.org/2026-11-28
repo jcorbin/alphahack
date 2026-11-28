@@ -715,3 +715,44 @@ TD212910 ␄
 TD21947 [doit:2164]> ␅
 TD1195936 ␆/store
 TD98 [doit:2164]> /store
+T2731.738325303013 now: 2026-11-28T10:02:41EST
+TD27923 [doit:2164]> ␅
+TD8811761 ␆/res
+TD320 [doit:2164]> /res
+TD1008 📋> ␅
+TD1057484 ␆✨ Spaceword.org Daily 2026-11-28 ✨
+TD109 📋> ✨ Spaceword.org Daily 2026-11-28 ✨
+TD10 📋> ␅
+TD36 ␆
+TD4 📋> 
+TD3 📋> ␅
+TD6 ␆🏆 Score: 2164
+TD3 📋> 🏆 Score: 2164
+TD3 📋> ␅
+TD6 ␆🏅 Rank: 97/153 😀
+TD4 📋> 🏅 Rank: 97/153 😀
+TD4 📋> ␅
+TD6 ␆🧩 Tiles: 21/21 ✅
+TD4 📋> 🧩 Tiles: 21/21 ✅
+TD4 📋> ␅
+TD8 ␆📏 Space Bonus: +64
+TD4 📋> 📏 Space Bonus: +64
+TD4 📋> ␅
+TD7 ␆
+TD3 📋> 
+TD4 📋> ␅
+TD7 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD7 ␆Play at https://spaceword.org
+TD4 📋> Play at https://spaceword.org
+TD5 📋> ␅
+TD43092 ␆#spaceword
+TD56 📋> #spaceword
+TD7 📋> ␅
+TD207492 ␄
+TD165 pasted: {"subject": "content", "method": "read:must:stdin", "content": "\u2728 Spaceword.org Daily 2026-11-28 \u2728\n\n\ud83c\udfc6 Score: 2164\n\ud83c\udfc5 Rank: 97/153 \ud83d\ude00\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +64\n\n\nPlay at https://spaceword.org\n#spaceword"}
+TD1299 result: "\u2728 Spaceword.org Daily 2026-11-28 \u2728\n\n\ud83c\udfc6 Score: 2164\n\ud83c\udfc5 Rank: 97/153 \ud83d\ude00\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +64\n\n\nPlay at https://spaceword.org\n#spaceword"
+TD32073 [prior:2164]> ␅
+TD1161762 ␆/store
+TD121 [prior:2164]> /store
