@@ -1,0 +1,261 @@
+T582.0959700699896 now: 2026-11-28T09:26:51EST
+TD184 site: squareword.org
+TD26 wordlist: nwl2023.txt
+TD34  ...␅
+TD1677783 ␆
+TD96  ...
+TD62 🧩  ? ␅
+TD12285721 ␆#1762
+TD134 🧩  ? #1762
+TD300 puzzle_id: #1762
+TD319 > ␅
+TD2706579 ␆*
+TD90 > *
+TD207051 try? ␅
+TD875937 ␆1
+TD126 try? 1
+TD383 questioning: ["scare", "#5"]
+TD231 #1 <IndexError>  📋 "scare" ? ␅
+TD4300946 ␆SC___ ~ AR
+TD63 #1 <IndexError>  📋 "scare" ? SC___ ~ AR
+TD335 attempt 0 SCARE Y Y m m n
+TD85 #2 <IndexError>  📋 "scare" ? ␅
+TD1998964 ␆_____ ~ E
+TD140 #2 <IndexError>  📋 "scare" ? _____ ~ E
+TD353 attempt 1 SCARE n n n n m
+TD224 #3 <IndexError>  📋 "scare" ? ␅
+TD2035928 ␆_____ ~ AR
+TD90 #3 <IndexError>  📋 "scare" ? _____ ~ AR
+TD230 attempt 2 SCARE n n m m n
+TD150 #4 <IndexError>  📋 "scare" ? ␅
+TD2770331 ␆SC__E ~ E
+TD76 #4 <IndexError>  📋 "scare" ? SC__E ~ E
+TD214 attempt 3 SCARE Y Y n n Y
+TD101 #5 <IndexError>  📋 "scare" ? ␅
+TD4082816 ␆_____ ~ SAE
+TD141 #5 <IndexError>  📋 "scare" ? _____ ~ SAE
+TD273 attempt 4 SCARE m n m n m
+TD341 ? ␅
+TD305096 ␆
+TD67 ? 
+TD77 question done
+TD128 > ␅
+TD463643 ␆*
+TD71 > *
+TD629824 try? ␅
+TD2282160 ␄
+TD136 <EOF>
+TD239 > ␅
+TD4015672 ␆* 2
+TD64 > * 2
+TD4021 try? ␅
+TD5335096 ␆7
+TD125 try? 7
+TD335 questioning: ["hoped", "#2"]
+TD218 #1 SC___ ~AR -E  📋 "hoped" ? ␅
+TD4503416 ␆SC___ ~ ARP
+TD96 #1 SC___ ~AR -E  📋 "hoped" ? SC___ ~ ARP
+TD994 attempt 0 HOPED n n m n n
+TD120 #2 _____ ~E -ACRS  📋 "hoped" ? ␅
+TD3435979 ␆_____ ~ EP
+TD131 #2 _____ ~E -ACRS  📋 "hoped" ? _____ ~ EP
+TD280 attempt 1 HOPED n n m m n
+TD208 #3 _____ ~AR -CES  📋 "hoped" ? ␅
+TD2374797 ␆_____ ~ ARO
+TD61 #3 _____ ~AR -CES  📋 "hoped" ? _____ ~ ARO
+TD136 attempt 2 HOPED n m n n n
+TD73 #4 SC__E -AR  📋 "hoped" ? ␅
+TD4376007 ␆SC__E ~ E
+TD69 #4 SC__E -AR  📋 "hoped" ? SC__E ~ E
+TD124 attempt 3 HOPED n n n m n
+TD72 #5 _____ ~AES -CR  📋 "hoped" ? ␅
+TD2867979 ␆___E_ ~ SA
+TD138 #5 _____ ~AES -CR  📋 "hoped" ? ___E_ ~ SA
+TD302 attempt 4 HOPED n n n Y n
+TD419 ? ␅
+TD244093 ␆
+TD70 ? 
+TD76 question done
+TD133 > ␅
+TD514332 ␆*
+TD63 > *
+TD733650 questioning: ["scrap", "#1"]
+TD186 #1 SC___ ~APR -DEHO  📋 "scrap" ? ␅
+TD3283550 ␆/it
+TD125 #1 SC___ ~APR -DEHO  📋 "scrap" ? /it
+TD287 attempt 0 SCRAP Y Y Y Y Y
+TD109 #2 _____ ~EP -ACDHORS  📋 "scrap" ? ␅
+TD1800032 ␆.
+TD130 #2 _____ ~EP -ACDHORS  📋 "scrap" ? .
+TD305 attempt 1 SCRAP n n n n m
+TD111 #3 _____ ~AOR -CDEHPS  📋 "scrap" ? ␅
+TD1537521 ␆.
+TD142 #3 _____ ~AOR -CDEHPS  📋 "scrap" ? .
+TD340 attempt 2 SCRAP n n m m n
+TD131 #4 SC__E -ADHOPR  📋 "scrap" ? ␅
+TD3563076 ␆SC__E ~ E
+TD128 #4 SC__E -ADHOPR  📋 "scrap" ? SC__E ~ E
+TD304 attempt 3 SCRAP Y Y n n n
+TD173 #5 ___E_ ~AS -CDHOPR  📋 "scrap" ? ␅
+TD1504591 ␆.
+TD125 #5 ___E_ ~AS -CDHOPR  📋 "scrap" ? .
+TD283 attempt 4 SCRAP m n n m n
+TD297 ? ␅
+TD158345 ␆
+TD88 ? 
+TD75 question done
+TD256 > ␅
+TD444803 ␆*
+TD111 > *
+TD351293 try? ␅
+TD2707809 ␆2
+TD104 try? 2
+TD261 questioning: ["weepy", "#2"]
+TD217 #2 _____ ~EP -ACDHORS  📋 "weepy" ? ␅
+TD5543792 ␆__E_Y ~ P
+TD129 #2 _____ ~EP -ACDHORS  📋 "weepy" ? __E_Y ~ P
+TD297 attempt 1 WEEPY n n Y m Y
+TD169 #3 _____ ~AOR -CDEHPS  📋 "weepy" ? ␅
+TD1674300 ␆.
+TD128 #3 _____ ~AOR -CDEHPS  📋 "weepy" ? .
+TD292 attempt 2 WEEPY n n n n n
+TD110 #4 SC__E -ADHOPR  📋 "weepy" ? ␅
+TD2589071 ␆SCE_E
+TD67 #4 SC__E -ADHOPR  📋 "weepy" ? SCE_E
+TD182 attempt 3 WEEPY n n Y n n
+TD167 #5 ___E_ ~AS -CDHOPR  📋 "weepy" ? ␅
+TD4406790 ␆.
+TD137 #5 ___E_ ~AS -CDHOPR  📋 "weepy" ? .
+TD347 attempt 4 WEEPY n n n n n
+TD544 ? ␅
+TD556782 ␆
+TD114 ? 
+TD113 question done
+TD359 > ␅
+TD457269 ␆*
+TD129 > *
+TD497241 questioning: ["piety", "#2"]
+TD183 #2 __E_Y ~P -ACDHORSW  📋 "piety" ? ␅
+TD4109651 ␆/it
+TD95 #2 __E_Y ~P -ACDHORSW  📋 "piety" ? /it
+TD185 attempt 1 PIETY Y Y Y Y Y
+TD65 #3 _____ ~AOR -CDEHPSWY  📋 "piety" ? ␅
+TD1699669 ␆.
+TD130 #3 _____ ~AOR -CDEHPSWY  📋 "piety" ? .
+TD289 attempt 2 PIETY n n n n n
+TD112 #4 SCE_E -ADHOPRWY  📋 "piety" ? ␅
+TD1832614 ␆.
+TD130 #4 SCE_E -ADHOPRWY  📋 "piety" ? .
+TD311 attempt 3 PIETY n n Y n n
+TD111 #5 ___E_ ~AS -CDEHOPRWY  📋 "piety" ? ␅
+TD870406 ␆.
+TD65 #5 ___E_ ~AS -CDEHOPRWY  📋 "piety" ? .
+TD130 attempt 4 PIETY n n n n n
+TD116 ? ␅
+TD148758 ␆
+TD86 ? 
+TD97 question done
+TD314 > ␅
+TD426176 ␆*
+TD127 > *
+TD1076739 questioning: ["scene", "#4"]
+TD284 #3 _____ ~AOR -CDEHIPSTWY  📋 "scene" ? ␅
+TD4278851 ␆.
+TD132 #3 _____ ~AOR -CDEHIPSTWY  📋 "scene" ? .
+TD283 attempt 2 SCENE n n n n n
+TD114 #4 SCE_E -ADHIOPRTWY  📋 "scene" ? ␅
+TD1053093 ␆/it
+TD174 #4 SCE_E -ADHIOPRTWY  📋 "scene" ? /it
+TD287 attempt 3 SCENE Y Y Y Y Y
+TD113 #5 ___E_ ~AS -CDEHIOPRTWY  📋 "scene" ? ␅
+TD1099131 ␆.
+TD122 #5 ___E_ ~AS -CDEHIOPRTWY  📋 "scene" ? .
+TD298 attempt 4 SCENE m n n n n
+TD432 ? ␅
+TD149736 ␆
+TD126 ? 
+TD128 question done
+TD345 > ␅
+TD556353 ␆*
+TD126 > *
+TD944562 try? ␅
+TD3660591 ␆2
+TD112 try? 2
+TD599 questioning: ["armor", "#3"]
+TD677 #3 _____ ~AOR -CDEHINPSTWY  📋 "armor" ? ␅
+TD4094049 ␆AR_OR
+TD145 #3 _____ ~AOR -CDEHINPSTWY  📋 "armor" ? AR_OR
+TD283 attempt 2 ARMOR Y Y n Y Y
+TD162 #5 ___E_ ~AS -CDEHINOPRTWY  📋 "armor" ? ␅
+TD3138735 ␆___E_ ~ SAM
+TD131 #5 ___E_ ~AS -CDEHINOPRTWY  📋 "armor" ? ___E_ ~ SAM
+TD272 attempt 4 ARMOR m n m n n
+TD196 ? ␅
+TD328035 ␆
+TD95 ? 
+TD139 question done
+TD335 > ␅
+TD467837 ␆*
+TD58 > *
+TD1220775 questioning: ["arbor", "#3"]
+TD170 #3 AR_OR -CDEHIMNPSTWY  📋 "arbor" ? ␅
+TD2734460 ␆/it
+TD62 #3 AR_OR -CDEHIMNPSTWY  📋 "arbor" ? /it
+TD122 attempt 2 ARBOR Y Y Y Y Y
+TD51 #5 ___E_ ~AMS -CDEHINOPRTWY  📋 "arbor" ? ␅
+TD2082939 ␆.
+TD104 #5 ___E_ ~AMS -CDEHINOPRTWY  📋 "arbor" ? .
+TD203 attempt 4 ARBOR m n n n n
+TD212 ? ␅
+TD189567 ␆
+TD98 ? 
+TD91 question done
+TD166 > ␅
+TD463422 ␆*
+TD119 > *
+TD825021 questioning: ["males", "#5"]
+TD203 #5 ___E_ ~AMS -BCDEHINOPRTWY  📋 "males" ? ␅
+TD3920288 ␆/it
+TD63 #5 ___E_ ~AMS -BCDEHINOPRTWY  📋 "males" ? /it
+TD132 attempt 4 MALES Y Y Y Y Y
+TD123 ? ␅
+TD472339 ␆
+TD83 ? 
+TD94 question done
+TD18016 📋> ␅
+TD5306263 ␆squareword.org 1762: 9 guesses
+TD63 📋> squareword.org 1762: 9 guesses
+TD6 📋> ␅
+TD24 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD6 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD5 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD9 ␆🟨🟨🟨🟨🟨
+TD2 📋> 🟨🟨🟨🟨🟨
+TD2 📋> ␅
+TD5 ␆🟩🟩🟩🟨🟩
+TD2 📋> 🟩🟩🟩🟨🟩
+TD2 📋> ␅
+TD4 ␆🟨🟨🟨🟩🟨
+TD2 📋> 🟨🟨🟨🟩🟨
+TD2 📋> ␅
+TD5 ␆
+TD2 📋> 
+TD3 📋> ␅
+TD6 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD3 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD121769 ␆#squareword #squareword1762
+TD59 📋> #squareword #squareword1762
+TD6 📋> ␅
+TD196279 ␄
+TD153 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1762: 9 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1762"}
+TD889 result: "squareword.org 1762: 9 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1762"
+TD119 📆 2026-11-28 ? ␅
+TD411148 ␆
+TD67 📆 2026-11-28 ? 
