@@ -1,0 +1,172 @@
+T593.4593225519639 now: 2026-11-29T09:41:19EST
+TD126 site: https://www.merriam-webster.com/games/quordle/#/
+TD23 wordlist: nwl2023.txt
+TD11 num_words: 4
+TD120  ...␅
+TD1264143 ␆
+TD93  ...
+TD765166 > ␅
+TD13370099 ␆*
+TD95 > *
+TD82696 ? ␅
+TD1488823 ␆1
+TD118 ? 1
+TD175 questioning: rates
+TD165 Classic #1 _____? ␅
+TD2614466 ␆nMnMn
+TD95 Classic #1 _____? nMnMn
+TD381 attempt: 0 RATES n m n m n
+TD96 Classic #2 _____? ␅
+TD1634886 ␆nYYMn
+TD87 Classic #2 _____? nYYMn
+TD215 attempt: 1 RATES n Y Y m n
+TD94 Classic #3 _____? ␅
+TD1641763 ␆MnnMn
+TD89 Classic #3 _____? MnnMn
+TD201 attempt: 2 RATES m n n m n
+TD89 Classic #4 _____? ␅
+TD1424376 ␆nnnMM
+TD91 Classic #4 _____? nnnMM
+TD204 attempt: 3 RATES n n n m m
+TD834159 > ␅
+TD740187 ␆*
+TD91 > *
+TD2070 ? ␅
+TD974943 ␆1
+TD96 ? 1
+TD162 questioning: elain
+TD182 Classic #1 _____ ~AE -RST? ␅
+TD2646803 ␆MMMnn
+TD88 Classic #1 _____ ~AE -RST? MMMnn
+TD195 attempt: 0 ELAIN m m m n n
+TD101 Classic #2 _AT__ ~E -RS? ␅
+TD1463220 ␆MMMnn
+TD119 Classic #2 _AT__ ~E -RS? MMMnn
+TD245 attempt: 1 ELAIN m m m n n
+TD111 Classic #3 _____ ~ER -AST? ␅
+TD3200398 ␆MnnnM
+TD101 Classic #3 _____ ~ER -AST? MnnnM
+TD199 attempt: 2 ELAIN m n n n m
+TD100 Classic #4 _____ ~ES -ART? ␅
+TD1823307 ␆MnnYn
+TD182 Classic #4 _____ ~ES -ART? MnnYn
+TD260 attempt: 3 ELAIN m n n Y n
+TD834750 > ␅
+TD909466 ␆*
+TD101 > *
+TD619 ? ␅
+TD1287258 ␆1
+TD94 ? 1
+TD153 questioning: lathe
+TD166 Classic #1 _____ ~AEL -INRST? ␅
+TD3494122 ␆MMnnM
+TD84 Classic #1 _____ ~AEL -INRST? MMnnM
+TD193 attempt: 0 LATHE m m n n m
+TD99 Classic #2 _AT__ ~EL -INRS? ␅
+TD1475986 ␆YYYnY
+TD93 Classic #2 _AT__ ~EL -INRS? YYYnY
+TD189 attempt: 1 LATHE Y Y Y n Y
+TD92 Classic #3 _____ ~ENR -AILST? ␅
+TD1465424 ␆nnnnY
+TD118 Classic #3 _____ ~ENR -AILST? nnnnY
+TD260 attempt: 2 LATHE n n n n Y
+TD121 Classic #4 ___I_ ~ES -ALNRT? ␅
+TD1293704 ␆nnnMM
+TD128 Classic #4 ___I_ ~ES -ALNRT? nnnMM
+TD233 attempt: 3 LATHE n n n m m
+TD786424 > ␅
+TD735133 ␆*
+TD96 > *
+TD390 questioning: sheik
+TD145 Classic #1 _____ ~AEL -HINRST? ␅
+TD4094248 ␆nnMnn
+TD85 Classic #1 _____ ~AEL -HINRST? nnMnn
+TD199 attempt: 0 SHEIK n n m n n
+TD103 Classic #2 LAT_E -HINRS? ␅
+TD2153530 ␆nnMnn
+TD97 Classic #2 LAT_E -HINRS? nnMnn
+TD200 attempt: 1 SHEIK n n m n n
+TD117 Classic #3 ____E ~NR -AHILST? ␅
+TD1331341 ␆nnMnn
+TD103 Classic #3 ____E ~NR -AHILST? nnMnn
+TD186 attempt: 2 SHEIK n n m n n
+TD92 Classic #4 ___I_ ~EHS -ALNRT? ␅
+TD1623474 ␆YYYYY
+TD119 Classic #4 ___I_ ~EHS -ALNRT? YYYYY
+TD226 attempt: 3 SHEIK Y Y Y Y Y
+TD532850 > ␅
+TD690297 ␆*
+TD132 > *
+TD489 questioning: latte
+TD308 Classic #1 _____ ~AEL -HIKNRST? ␅
+TD3027187 ␆MMnnM
+TD126 Classic #1 _____ ~AEL -HIKNRST? MMnnM
+TD189 attempt: 0 LATTE m m n n m
+TD105 Classic #2 LAT_E -HIKNRS? ␅
+TD2608104 ␆YYYYY
+TD86 Classic #2 LAT_E -HIKNRS? YYYYY
+TD176 attempt: 1 LATTE Y Y Y Y Y
+TD98 Classic #3 ____E ~NR -AHIKLST? ␅
+TD1974153 ␆nnnnY
+TD211 Classic #3 ____E ~NR -AHIKLST? nnnnY
+TD263 attempt: 2 LATTE n n n n Y
+TD380944 > ␅
+TD836433 ␆*
+TD126 > *
+TD780 ? ␅
+TD1022962 ␆1
+TD102 ? 1
+TD171 questioning: decal
+TD189 Classic #1 _____ ~AEL -HIKNRST? ␅
+TD3075116 ␆YYnYM
+TD126 Classic #1 _____ ~AEL -HIKNRST? YYnYM
+TD839 attempt: 0 DECAL Y Y n Y m
+TD107 Classic #3 ____E ~NR -AHIKLST? ␅
+TD1427121 ␆nYnnn
+TD88 Classic #3 ____E ~NR -AHIKLST? nYnnn
+TD187 attempt: 2 DECAL n Y n n n
+TD359783 > ␅
+TD832090 ␆*
+TD94 > *
+TD414 questioning: delay
+TD169 Classic #1 DE_A_ ~L -CHIKNRST? ␅
+TD2720085 ␆YYYYY
+TD86 Classic #1 DE_A_ ~L -CHIKNRST? YYYYY
+TD181 attempt: 0 DELAY Y Y Y Y Y
+TD101 Classic #3 _E__E ~NR -ACDHIKLST? ␅
+TD1498801 ␆nYnnn
+TD119 Classic #3 _E__E ~NR -ACDHIKLST? nYnnn
+TD256 attempt: 2 DELAY n Y n n n
+TD177670 > ␅
+TD316384 ␆*
+TD126 > *
+TD599 ? ␅
+TD2746571 ␆2
+TD114 ? 2
+TD153 questioning: nerve
+TD163 Classic #3 _E__E ~NR -ACDHIKLSTY? ␅
+TD3029835 ␆YYYYY
+TD85 Classic #3 _E__E ~NR -ACDHIKLSTY? YYYYY
+TD191 attempt: 2 NERVE Y Y Y Y Y
+TD84 📋> ␅
+TD4317905 ␆🙂 Daily Quordle 1770
+TD296 📋> 🙂 Daily Quordle 1770
+TD17 📋> ␅
+TD84 ␆7️⃣5️⃣
+TD15 📋> 7️⃣5️⃣
+TD61 📋> ␅
+TD65 ␆8️⃣4️⃣
+TD12 📋> 8️⃣4️⃣
+TD10 📋> ␅
+TD21 ␆m-w.com/games/quordle/
+TD10 📋> m-w.com/games/quordle/
+TD8 📋> ␅
+TD184618 ␆
+TD120 📋> 
+TD19 📋> ␅
+TD148927 ␄
+TD260 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1770\n7\ufe0f\u20e35\ufe0f\u20e3\n8\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1949 result: "\ud83d\ude42 Daily Quordle 1770\n7\ufe0f\u20e35\ufe0f\u20e3\n8\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD103 📆 2026-11-29 ? ␅
+TD752356 ␆
+TD80 📆 2026-11-29 ? 
