@@ -1,0 +1,183 @@
+T436.26370402798057 now: 2026-11-30T10:12:16EST
+TD80 site: https://www.merriam-webster.com/games/quordle/#/
+TD13 wordlist: nwl2023.txt
+TD4 num_words: 4
+TD69  ...␅
+TD316281 ␆
+TD72  ...
+TD438579 > ␅
+TD7198610 ␆*
+TD72 > *
+TD47932 ? ␅
+TD479013 ␆1
+TD73 ? 1
+TD114 questioning: tears
+TD111 Classic #1 _____? ␅
+TD3135634 ␆MnnnM
+TD69 Classic #1 _____? MnnnM
+TD246 attempt: 0 TEARS m n n n m
+TD65 Classic #2 _____? ␅
+TD1227087 ␆nMMMM
+TD68 Classic #2 _____? nMMMM
+TD126 attempt: 1 TEARS n m m m m
+TD52 Classic #3 _____? ␅
+TD1161969 ␆nMnMn
+TD62 Classic #3 _____? nMnMn
+TD119 attempt: 2 TEARS n m n m n
+TD50 Classic #4 _____? ␅
+TD1024568 ␆nnnnn
+TD63 Classic #4 _____? nnnnn
+TD116 attempt: 3 TEARS n n n n n
+TD527481 > ␅
+TD732119 ␆*
+TD63 > *
+TD2459 ? ␅
+TD780842 ␆1
+TD62 ? 1
+TD102 questioning: dolci
+TD103 Classic #1 _____ ~ST -AER? ␅
+TD2634935 ␆nnnnn
+TD71 Classic #1 _____ ~ST -AER? nnnnn
+TD121 attempt: 0 DOLCI n n n n n
+TD67 Classic #2 _____ ~AERS -T? ␅
+TD944376 ␆nnnnn
+TD56 Classic #2 _____ ~AERS -T? nnnnn
+TD123 attempt: 1 DOLCI n n n n n
+TD58 Classic #3 _____ ~ER -AST? ␅
+TD1305719 ␆nnnnM
+TD91 Classic #3 _____ ~ER -AST? nnnnM
+TD221 attempt: 2 DOLCI n n n n m
+TD140 Classic #4 _____ -AERST? ␅
+TD1153118 ␆nnnYM
+TD63 Classic #4 _____ -AERST? nnnYM
+TD128 attempt: 3 DOLCI n n n Y m
+TD640730 > ␅
+TD751627 ␆*
+TD96 > *
+TD1343 ? ␅
+TD895705 ␆1
+TD107 ? 1
+TD342 questioning: brief
+TD282 Classic #1 _____ ~ST -ACDEILOR? ␅
+TD3751058 ␆nnnnn
+TD64 Classic #1 _____ ~ST -ACDEILOR? nnnnn
+TD114 attempt: 0 BRIEF n n n n n
+TD61 Classic #2 _____ ~AERS -CDILOT? ␅
+TD1480619 ␆nMnMn
+TD63 Classic #2 _____ ~AERS -CDILOT? nMnMn
+TD125 attempt: 1 BRIEF n m n m n
+TD58 Classic #3 _____ ~EIR -ACDLOST? ␅
+TD1659955 ␆nMMYn
+TD74 Classic #3 _____ ~EIR -ACDLOST? nMMYn
+TD129 attempt: 2 BRIEF n m m Y n
+TD66 Classic #4 ___C_ ~I -ADELORST? ␅
+TD1069470 ␆nnMnn
+TD66 Classic #4 ___C_ ~I -ADELORST? nnMnn
+TD114 attempt: 3 BRIEF n n m n n
+TD507707 > ␅
+TD684980 ␆*
+TD54 > *
+TD409 ? ␅
+TD1541034 ␆1
+TD123 ? 1
+TD222 questioning: ripen
+TD223 Classic #1 _____ ~ST -ABCDEFILOR? ␅
+TD2993636 ␆nnnnM
+TD100 Classic #1 _____ ~ST -ABCDEFILOR? nnnnM
+TD204 attempt: 0 RIPEN n n n n m
+TD121 Classic #2 _____ ~AERS -BCDFILOT? ␅
+TD1526876 ␆MnnMn
+TD71 Classic #2 _____ ~AERS -BCDFILOT? MnnMn
+TD145 attempt: 1 RIPEN m n n m n
+TD75 Classic #3 ___E_ ~IR -ABCDFLOST? ␅
+TD3128767 ␆MYnYM
+TD66 Classic #3 ___E_ ~IR -ABCDFLOST? MYnYM
+TD129 attempt: 2 RIPEN m Y n Y m
+TD64 Classic #4 ___C_ ~I -ABDEFLORST? ␅
+TD1695496 ␆nYnnM
+TD62 Classic #4 ___C_ ~I -ABDEFLORST? nYnnM
+TD115 attempt: 3 RIPEN n Y n n m
+TD454006 > ␅
+TD962036 ␆*
+TD71 > *
+TD302 ? ␅
+TD1857980 ␆1
+TD124 ? 1
+TD228 questioning: miner
+TD211 Classic #1 _____ ~NST -ABCDEFILOPR? ␅
+TD2746294 ␆nnMnn
+TD62 Classic #1 _____ ~NST -ABCDEFILOPR? nnMnn
+TD116 attempt: 0 MINER n n m n n
+TD104 Classic #2 _____ ~AERS -BCDFILNOPT? ␅
+TD2227571 ␆MnnMY
+TD75 Classic #2 _____ ~AERS -BCDFILNOPT? MnnMY
+TD123 attempt: 1 MINER m n n m Y
+TD64 Classic #3 _I_E_ ~NR -ABCDFLOPST? ␅
+TD1377645 ␆YYYYY
+TD57 Classic #3 _I_E_ ~NR -ABCDFLOPST? YYYYY
+TD106 attempt: 2 MINER Y Y Y Y Y
+TD59 Classic #4 _I_C_ ~N -ABDEFLOPRST? ␅
+TD3364495 ␆nYYnn
+TD115 Classic #4 _I_C_ ~N -ABDEFLOPRST? nYYnn
+TD179 attempt: 3 MINER n Y Y n n
+TD419957 > ␅
+TD1980264 ␆*
+TD57 > *
+TD198 questioning: smear
+TD194 Classic #1 _____ ~NST -ABCDEFILMOPR? ␅
+TD4868312 ␆Ynnnn
+TD59 Classic #1 _____ ~NST -ABCDEFILMOPR? Ynnnn
+TD114 attempt: 0 SMEAR Y n n n n
+TD59 Classic #2 ____R ~AEMS -BCDFILNOPT? ␅
+TD1743405 ␆YYYYY
+TD118 Classic #2 ____R ~AEMS -BCDFILNOPT? YYYYY
+TD209 attempt: 1 SMEAR Y Y Y Y Y
+TD87 Classic #4 _INC_ -ABDEFLMOPRST? ␅
+TD1533486 ␆nnnnn
+TD198 Classic #4 _INC_ -ABDEFLMOPRST? nnnnn
+TD314 attempt: 3 SMEAR n n n n n
+TD204977 > ␅
+TD1040350 ␆*
+TD57 > *
+TD443 ? ␅
+TD7349735 ␆2
+TD102 ? 2
+TD158 questioning: winch
+TD164 Classic #1 S____ ~NT -ABCDEFILMOPR? ␅
+TD11396173 ␆nnMnM
+TD81 Classic #1 S____ ~NT -ABCDEFILMOPR? nnMnM
+TD241 attempt: 0 WINCH n n m n m
+TD173 Classic #4 _INC_ -ABDEFLMOPRST? ␅
+TD1395757 ␆YYYYY
+TD63 Classic #4 _INC_ -ABDEFLMOPRST? YYYYY
+TD123 attempt: 3 WINCH Y Y Y Y Y
+TD95140 > ␅
+TD2289898 ␆*
+TD66 > *
+TD212 questioning: shunt
+TD82 Classic #1 S____ ~HNT -ABCDEFILMOPRW? ␅
+TD3791778 ␆YYYYY
+TD67 Classic #1 S____ ~HNT -ABCDEFILMOPRW? YYYYY
+TD130 attempt: 0 SHUNT Y Y Y Y Y
+TD56 📋> ␅
+TD6140043 ␆🙂 Daily Quordle 1771
+TD69 📋> 🙂 Daily Quordle 1771
+TD7 📋> ␅
+TD27 ␆8️⃣6️⃣
+TD3 📋> 8️⃣6️⃣
+TD3 📋> ␅
+TD5 ␆5️⃣7️⃣
+TD3 📋> 5️⃣7️⃣
+TD2 📋> ␅
+TD5 ␆m-w.com/games/quordle/
+TD3 📋> m-w.com/games/quordle/
+TD2 📋> ␅
+TD92232 ␆
+TD63 📋> 
+TD6 📋> ␅
+TD332838 ␄
+TD107 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1771\n8\ufe0f\u20e36\ufe0f\u20e3\n5\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD2893 result: "\ud83d\ude42 Daily Quordle 1771\n8\ufe0f\u20e36\ufe0f\u20e3\n5\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD277 📆 2026-11-30 ? ␅
+TD289391 ␆
+TD104 📆 2026-11-30 ? 
