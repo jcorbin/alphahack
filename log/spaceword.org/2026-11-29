@@ -1,0 +1,245 @@
+T22.26275498699397 now: 2026-11-29T11:41:37EST
+TD272 site: spaceword.org
+TD44 wordlist: nwl2023.txt
+TD74  ...␅
+TD42199995 ␆
+TD105  ...
+TD76 🧩  ? ␅
+TD6731515 ␆daily 2026-11-29
+TD127 🧩  ? daily 2026-11-29
+TD941 puzzle_id: 2026-11-29
+TD56 num letters (default: 21) ? ␅
+TD427158 ␆
+TD131 num letters (default: 21) ? 
+TD81 num_letters: 21
+TD319 letters? ␅
+TD5890354 ␆abceiii
+TD147 letters? abceiii
+TD483 letters: |ABCEIII|
+TD337 letters? ␅
+TD2495968 ␆jkloooo
+TD90 letters? jkloooo
+TD158 letters: |ABCEIIIJKLOOOO|
+TD127 letters? ␅
+TD2257127 ␆prsstuw
+TD133 letters? prsstuw
+TD210 letters: |ABCEIIIJKLOOOOPRSSTUW|
+TD216 letters. ␅
+TD406380 ␆
+TD170 letters. 
+TD109867 [doit:100]> ␅
+TD1496500 ␆/sea -cap 512
+TD84 [doit:100]> /sea -cap 512
+TD203134656 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> ␅
+TD18963366973 ␆show done
+TD392 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> show done
+TD2695 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> ␅
+TD741769 ␆show 1
+TD129 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> show 1
+TD1937 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> ␅
+TD2315949 ␆/sea -cap 1024
+TD124 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> /sea -cap 1024
+TD541 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> ␅
+TD29950365 ␆show done
+TD147 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> show done
+TD779 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> ␅
+TD2230354 ␆show 1
+TD124 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> show 1
+TD1110 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> ␅
+TD570640 ␆ret
+TD147 search 0310e1 [ 512 cap:512 may:3042 prune:27 done:1 dead:7 ]> ret
+TD638 change: 17 W
+TD15 change: 27 I
+TD8 change: 35 B
+TD5 change: 36 O
+TD5 change: 37 P
+TD8 change: 45 I
+TD6 change: 47 E
+TD5 change: 55 J
+TD5 change: 57 R
+TD6 change: 60 O
+TD6 change: 61 L
+TD4 change: 62 I
+TD5 change: 63 C
+TD5 change: 64 O
+TD5 change: 65 O
+TD5 change: 66 K
+TD6 change: 67 S
+TD6 change: 75 U
+TD4 change: 83 T
+TD5 change: 84 A
+TD5 change: 85 S
+TD46321 [doit:2136]> ␅
+TD1466165 ␆/sea -cap 1024
+TD213 [doit:2136]> /sea -cap 1024
+TD4999093 Z c$_Lq%}Px!Q7Fz#u`)5WG&eI=NXpMkwK6oYQa}gcaF!>OcJdE^i?~8rUJ5}93jRKx&i?-1!BDYKC>`Pm6Tt@n00030{{
+TD703 Z DkA74dbtD+00000|Nj
+TD6409871 Z 8iY;)00030{{
+TD205 Z BJ3o(M;rhE0RR6
+TD14910068 Z 8ib()00030{{
+TD196 Z 8ib()00030{{
+TD55 Z qK%Uj6cl{W)48+1V~8g)=^Ow60RR6
+TD50754 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> ␅
+TD125909947 ␆ showdone
+TD168 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]>  showdone
+TD2973 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> ␅
+TD1770596 ␆show done
+TD123 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> show done
+TD1672 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> ␅
+TD4161010 ␆show done
+TD145 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> show done
+TD1241 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> ␅
+TD5878071 ␆show done
+TD141 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> show done
+TD1751 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> ␅
+TD8834822 ␆show \
+TD121 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> show \
+TD1149 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> ␅
+TD4419523 ␆show 1
+TD134 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> show 1
+TD1431 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> ␅
+TD543645 ␆ret
+TD312 search 459763 [ 1023 cap:1024 may:5078 prune:920 reject:3 done:1 dead:1 ]> ret
+TD363 change: 13 
+TD20 change: 60 
+TD10 change: 13 
+TD10 change: 61 
+TD8 change: 13 
+TD10 change: 62 
+TD9 change: 63 L
+TD9 change: 13 C
+TD10 change: 83 
+TD8 change: 23 O
+TD10 change: 84 
+TD6 change: 33 I
+TD21 change: 43 T
+TD21 change: 53 A
+TD49835 [doit:2160]> ␅
+TD3282996 ␆/sea -cap 1024
+TD126 [doit:2160]> /sea -cap 1024
+TD3825653 Z LUNL!p_zGN^1wR@00030{{
+TD176 Z BGO6D@KExHhmt2eltSR4<cK?zz<`)g0ssI2|Nj
+TD6521930 Z 8iY;)00030{{
+TD160 Z 8iWxC00030{{
+TD18912251 Z 8ib()00030{{
+TD222 Z 8ib()00030{{
+TD34893063 Z 8ib()00030{{
+TD205 Z 8ib()00030{{
+TD55 Z BGO6zj@}prWpJpEGmH%?8gLh%A&`Q>%Rii$LI3~&0RR6
+TD76 Z BF;%({{B>Ol0rC9trP$N00960
+TD53 Z A~KX5gE5@s?;Pp_a}iZT2><{9|Nj
+TD56 Z A~uvlF`VS=@96`N2Wo~A00030{{
+TD53 Z BGO3;3Q#A7VsVl`b)5tN00960
+TD50 Z A~NEFv4v8&4_u6xQ1bG0^d}~H0{{R3|Nj
+TD64 Z B0l2aroj@BqbF%j0(pWMCjkHe0RR6
+TD53 Z BHu}%h$GEOMCLdE00030{{
+TD50 Z qAV@J-2-(}Fg2V600030{{
+TD56 Z A~G#`I%Aegpf(Y#rAb661v`5AhY}NU00000|Nj
+TD57 Z qQFTcCU2sh1ONa4|Nj
+TD26932176 Z 8ids@00030{{
+TD206 Z A~G#GV##sgo<7d7&>=2)D<}jb6ygK`00030{{
+TD78 Z BDy8u4^Kj&3Xll%@(+PK1>q1!xI>&_`OMQB-ZLR4Edc-k0RR6
+TD75 Z BGyST+r1nS)d<2SPX%~FM{->#hU<`n6DI%w00960
+TD60 Z BF;(Si1Jav2Wo5xlIM}U?}aT6Npc(j00960
+TD55 Z BF;%Zj<7%gIgQ3n0ssI2|Nj
+TD51 Z BF0IMNV%O3P67Y`0RR6
+TD47 Z A~r2Si)zns<jC@N#7H4{BMX!v2m=5B00960
+TD59 Z BGO6T&<uy_Bu7~2QPoKR00030{{
+TD51 Z B07{HA%f~8Qj@fge+Z&B!U+HX00960
+TD51 Z BHBsNq=Xtu(0K46(n;R_UPL$v00030{{
+TD55 Z 8ibuD00000|Nj
+TD46 Z 8ibuD00000|Nj
+TD44 Z 8ibuD00000|Nj
+TD44 Z !s{eNvO#n$z2F6TC~55_Nb>Upja1<W00000|Nj
+TD57 Z !s{gDp+Hz0(i`4A^h9<tap{|=f(ZZs0RR6
+TD53 Z BEN@%XjOu`9z=zbGf_Ph00000|Nj
+TD51 Z !s{etXTU-!+%XuM^^rn}^12oY00000|Nj
+TD52 Z B0l1vEN@RFC&7wusyYb(00960
+TD48 Z B0iL$tZ<q;2><{9|Nj
+TD46 Z BD$#b_J`K7h~_1<b*bPL3UBZd=rnl-6Va>$00030{{
+TD57 Z A~|_`!jreNBcdXq=J*l-00960
+TD48 Z A~ux5k<t<*XpmaG3L!)%ZzAeA00000|Nj
+TD51 Z BGyUp1PpUhIL({{00030{{
+TD48 Z BGF06y$weig%SV&0RR6
+TD48 Z BC<Pxt+yNOPjp&xghZSdQ5|pq00030{{
+TD53 Z B09$fLtGN<ABx%SMy@9a_2|%y#R32T00960
+TD62 Z BGpNtQXFGAFx-<UC!q{4;syW!00960
+TD51 Z BCEFx0Y07~aL3_w2z)dcxk-u}00000|Nj
+TD52 Z BEd<p2n&U$rVw~7M@=UI00030{{
+TD50 Z BHl@`vKsCrP;`;zBt-P%0{{R30RR6
+TD51 Z 8ieEC00000|Nj
+TD43 Z 8ieEC00000|Nj
+TD43 Z 8ieEC00000|Nj
+TD43 Z !sjHEDQ{@<_I8A2Gf%1xmmmQE00030{{
+TD52 Z A}*AWoCJ4>qZceohY;QNhF9MB00000|Nj
+TD53 Z B6fTU77n1WffT_$p0JJq@lGNtlmGw#0RR6
+TD51 Z BDrw_cTxyaF;1M5P`VAc0RR91|Nj
+TD48 Z B0eoaSl;j=8x&qNX?p_z00960
+TD47 Z A}*AiLlN_F$PHZ*J59t5p8@~?0RR6
+TD50 Z BEIcSxs#kjiD`N(00000|Nj
+TD46 Z B66$}G#3D7q2x0}6cRm}LqvrF00030{{
+TD48 Z BEF7;I0+?DLs>XNiCiZE00030{{
+TD49 Z BD(a(81wRhSE9rh0`Q&}J^%m!0RR6
+TD50 Z BGpNbC^-&2TB#CB00000|Nj
+TD48 Z BCZf{L@6pEEYiy*BGVE800960
+TD48 Z BB%6*h7B2|H&MwO00030{{
+TD54 Z BF;(vpfVC_I;>6U814^k)CChe<V9Q$1poj5|Nj
+TD55 Z !sjHEc){Z&qDSF~a}odm0RR6
+TD49 Z !sjH!7#_$;uqcE%DVT)mW|I1G00000|Nj
+TD51 Z BC=cx$6Rv)8WbQclt8675%n$r00960
+TD51 Z BE4&g#Ua$~#{mEU0RR6
+TD47 Z BEKIO>_cpalEi)-00030{{
+TD47 Z BHu|~o<2l5DVS6z0RR91|Nj
+TD47 Z q9BxrbP~y-1ONa4|Nj
+TD45 Z BHu|q@Igx|I|%>)0RR6
+TD46 Z BDNogG?)W(9P-iyY@rkkZ@57<goF|`CIA2c0RR6
+TD55 Z BBN_bzLPwii5aE<00030{{
+TD47 Z B5fiy9MKRUXNr)hDoz0a00960
+TD48 Z BGO4nmO?uy$W96&u5IGz>5o`FhZ_I@00960
+TD51 Z qKcEk5u<Qaa1sCj0RR6
+TD46 Z BF;&{p3dHIN0G5uh@?6W00030{{
+TD50 Z B7JrM+cFrWs*CcL00000|Nj
+TD47 Z B6cFx6YJy`Y>@@l^i6KH3jhEB|Nj
+TD48 Z B4HE`0vutp1D-xenU9)nZvX%Q0RR6
+TD223780 search 1167ac [ 0 cap:1024 may:1120 prune:139 reject:65 dead:80 ]> ␅
+TD776410 ␄
+TD53994 [doit:2160]> ␅
+TD738818 ␆/res
+TD149 [doit:2160]> /res
+TD523 📋> ␅
+TD1654987 ␆✨ Spaceword.org Daily 2026-11-29 ✨
+TD242 📋> ✨ Spaceword.org Daily 2026-11-29 ✨
+TD41 📋> ␅
+TD84 ␆
+TD15 📋> 
+TD11 📋> ␅
+TD22 ␆🏆 Score: 2160
+TD13 📋> 🏆 Score: 2160
+TD12 📋> ␅
+TD22 ␆🏅 Rank: 177/269 😀
+TD25 📋> 🏅 Rank: 177/269 😀
+TD14 📋> ␅
+TD25 ␆🧩 Tiles: 21/21 ✅
+TD11 📋> 🧩 Tiles: 21/21 ✅
+TD10 📋> ␅
+TD28 ␆📏 Space Bonus: +60
+TD11 📋> 📏 Space Bonus: +60
+TD12 📋> ␅
+TD25 ␆
+TD12 📋> 
+TD10 📋> ␅
+TD24 ␆
+TD9 📋> 
+TD12 📋> ␅
+TD23 ␆Play at https://spaceword.org
+TD11 📋> Play at https://spaceword.org
+TD14 📋> ␅
+TD159957 ␆#spaceword
+TD148 📋> #spaceword
+TD24 📋> ␅
+TD213976 ␄
+TD281 pasted: {"subject": "content", "method": "read:must:stdin", "content": "\u2728 Spaceword.org Daily 2026-11-29 \u2728\n\n\ud83c\udfc6 Score: 2160\n\ud83c\udfc5 Rank: 177/269 \ud83d\ude00\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +60\n\n\nPlay at https://spaceword.org\n#spaceword"}
+TD2841 result: "\u2728 Spaceword.org Daily 2026-11-29 \u2728\n\n\ud83c\udfc6 Score: 2160\n\ud83c\udfc5 Rank: 177/269 \ud83d\ude00\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +60\n\n\nPlay at https://spaceword.org\n#spaceword"
+TD48688 [prior:2160]> ␅
+TD998160 ␆/store
+TD122 [prior:2160]> /store
