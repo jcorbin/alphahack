@@ -1,0 +1,957 @@
+T1768.067562619981 now: 2026-11-30T10:34:28EST
+TD66 site: https://www.sedecordle.com/?mode=daily
+TD11 wordlist: nwl2023.txt
+TD3 num_words: 16
+TD111  ...␅
+TD741650 ␆
+TD111  ...
+TD1405798 > ␅
+TD7775507 ␆/drop
+TD89 > /drop
+TD2336 📋> ␅
+TD9302155 ␆🤖 sedecordle dropin online
+TD61 📋> 🤖 sedecordle dropin online
+TD6 📋> ␅
+TD158419 ␆
+TD69 📋> 
+TD8 📋> ␅
+TD253775 ␄
+TD126 pasted: {"subject": "\ud83d\udccb\ud83c\udf10 Dropin 15320 bytes", "method": "read:must:stdin", "content": "\ud83e\udd16 sedecordle dropin online\n"}
+TD1481424 💧> ␅
+TD27348433 ␆*
+TD99 💧> *
+TD140702 ? ␅
+TD1857434 ␆1
+TD68 ? 1
+TD111 questioning: lares
+TD95 📋> ␅
+TD4435515 ␆#1 nMnnn
+TD61 📋> #1 nMnnn
+TD7 📋> ␅
+TD24 ␆#2 MnMnn
+TD3 📋> #2 MnMnn
+TD3 📋> ␅
+TD6 ␆#3 MYnnn
+TD2 📋> #3 MYnnn
+TD2 📋> ␅
+TD6 ␆#4 nnMnn
+TD3 📋> #4 nnMnn
+TD2 📋> ␅
+TD8 ␆#5 nnnnn
+TD3 📋> #5 nnnnn
+TD3 📋> ␅
+TD7 ␆#6 nnYMn
+TD2 📋> #6 nnYMn
+TD3 📋> ␅
+TD8 ␆#7 nnYYn
+TD3 📋> #7 nnYYn
+TD3 📋> ␅
+TD8 ␆#8 nMnnn
+TD3 📋> #8 nMnnn
+TD3 📋> ␅
+TD7 ␆#9 nnnMM
+TD2 📋> #9 nnnMM
+TD3 📋> ␅
+TD7 ␆#10 nYnnn
+TD3 📋> #10 nYnnn
+TD3 📋> ␅
+TD7 ␆#11 nYMnn
+TD3 📋> #11 nYMnn
+TD3 📋> ␅
+TD7 ␆#12 nYnMn
+TD2 📋> #12 nYnMn
+TD3 📋> ␅
+TD7 ␆#13 nYnnn
+TD2 📋> #13 nYnnn
+TD3 📋> ␅
+TD6 ␆#14 MnnnM
+TD2 📋> #14 MnnnM
+TD3 📋> ␅
+TD7 ␆#15 nnYMM
+TD2 📋> #15 nnYMM
+TD3 📋> ␅
+TD7 ␆#16 MMnMn
+TD2 📋> #16 MMnMn
+TD3 📋> ␅
+TD142574 ␆
+TD61 📋> 
+TD8 📋> ␅
+TD285931 ␄
+TD112 pasted: {"subject": "Scrape wrt 'lares'", "method": "read:must:stdin", "content": "#1 nMnnn\n#2 MnMnn\n#3 MYnnn\n#4 nnMnn\n#5 nnnnn\n#6 nnYMn\n#7 nnYYn\n#8 nMnnn\n#9 nnnMM\n#10 nYnnn\n#11 nYMnn\n#12 nYnMn\n#13 nYnnn\n#14 MnnnM\n#15 nnYMM\n#16 MMnMn\n"}
+TD141 attempt: 0 lares n m n n n
+TD44 attempt: 1 lares m n m n n
+TD38 attempt: 2 lares m Y n n n
+TD34 attempt: 3 lares n n m n n
+TD34 attempt: 4 lares n n n n n
+TD32 attempt: 5 lares n n Y m n
+TD31 attempt: 6 lares n n Y Y n
+TD32 attempt: 7 lares n m n n n
+TD32 attempt: 8 lares n n n m m
+TD32 attempt: 9 lares n Y n n n
+TD39 attempt: 10 lares n Y m n n
+TD31 attempt: 11 lares n Y n m n
+TD30 attempt: 12 lares n Y n n n
+TD30 attempt: 13 lares m n n n m
+TD28 attempt: 14 lares n n Y m m
+TD28 attempt: 15 lares m m n m n
+TD1560731 💧> ␅
+TD9975934 ␆*
+TD131 💧> *
+TD8289 ? ␅
+TD1256185 ␆1
+TD100 ? 1
+TD184 questioning: punty
+TD166 📋> ␅
+TD6192800 ␆#1 nnnnY
+TD105 📋> #1 nnnnY
+TD17 📋> ␅
+TD42 ␆#2 nnnnn
+TD9 📋> #2 nnnnn
+TD8 📋> ␅
+TD16 ␆#3 nnnnY
+TD7 📋> #3 nnnnY
+TD12 📋> ␅
+TD14 ␆#4 nnMnY
+TD7 📋> #4 nnMnY
+TD6 📋> ␅
+TD19 ␆#5 nnnnn
+TD10 📋> #5 nnnnn
+TD10 📋> ␅
+TD20 ␆#6 nnnnY
+TD23 📋> #6 nnnnY
+TD9 📋> ␅
+TD19 ␆#7 nnnMn
+TD10 📋> #7 nnnMn
+TD10 📋> ␅
+TD17 ␆#8 Mnnnn
+TD7 📋> #8 Mnnnn
+TD7 📋> ␅
+TD13 ␆#9 Ynnnn
+TD7 📋> #9 Ynnnn
+TD7 📋> ␅
+TD13 ␆#10 nnYnY
+TD7 📋> #10 nnYnY
+TD6 📋> ␅
+TD14 ␆#11 nnMnn
+TD12 📋> #11 nnMnn
+TD15 📋> ␅
+TD22 ␆#12 nnnnn
+TD11 📋> #12 nnnnn
+TD9 📋> ␅
+TD16 ␆#13 nnnYY
+TD9 📋> #13 nnnYY
+TD9 📋> ␅
+TD12 ␆#14 nnnnn
+TD7 📋> #14 nnnnn
+TD11 📋> ␅
+TD14 ␆#15 nYMnn
+TD9 📋> #15 nYMnn
+TD9 📋> ␅
+TD12 ␆#16 Mnnnn
+TD6 📋> #16 Mnnnn
+TD6 📋> ␅
+TD115207 ␆
+TD106 📋> 
+TD18 📋> ␅
+TD247324 ␄
+TD183 pasted: {"subject": "Scrape wrt 'punty'", "method": "read:must:stdin", "content": "#1 nnnnY\n#2 nnnnn\n#3 nnnnY\n#4 nnMnY\n#5 nnnnn\n#6 nnnnY\n#7 nnnMn\n#8 Mnnnn\n#9 Ynnnn\n#10 nnYnY\n#11 nnMnn\n#12 nnnnn\n#13 nnnYY\n#14 nnnnn\n#15 nYMnn\n#16 Mnnnn\n"}
+TD309 attempt: 0 punty n n n n Y
+TD149 attempt: 1 punty n n n n n
+TD104 attempt: 2 punty n n n n Y
+TD122 attempt: 3 punty n n m n Y
+TD93 attempt: 4 punty n n n n n
+TD94 attempt: 5 punty n n n n Y
+TD85 attempt: 6 punty n n n m n
+TD83 attempt: 7 punty m n n n n
+TD85 attempt: 8 punty Y n n n n
+TD95 attempt: 9 punty n n Y n Y
+TD97 attempt: 10 punty n n m n n
+TD79 attempt: 11 punty n n n n n
+TD82 attempt: 12 punty n n n Y Y
+TD88 attempt: 13 punty n n n n n
+TD83 attempt: 14 punty n Y m n n
+TD89 attempt: 15 punty m n n n n
+TD1621325 💧> ␅
+TD737770 ␆*
+TD59 💧> *
+TD201 questioning: nurse
+TD68 📋> ␅
+TD4902148 ␆#1 nnnnn
+TD66 📋> #1 nnnnn
+TD8 📋> ␅
+TD27 ␆#2 nnMnn
+TD3 📋> #2 nnMnn
+TD2 📋> ␅
+TD5 ␆#3 nnnnn
+TD2 📋> #3 nnnnn
+TD2 📋> ␅
+TD5 ␆#4 MnMnn
+TD2 📋> #4 MnMnn
+TD1 📋> ␅
+TD4 ␆#5 nnnnn
+TD2 📋> #5 nnnnn
+TD2 📋> ␅
+TD6 ␆#6 nnYnM
+TD2 📋> #6 nnYnM
+TD2 📋> ␅
+TD5 ␆#7 nnYnY
+TD2 📋> #7 nnYnY
+TD2 📋> ␅
+TD4 ␆#8 nnnnn
+TD2 📋> #8 nnnnn
+TD1 📋> ␅
+TD4 ␆#9 nnnYY
+TD2 📋> #9 nnnYY
+TD2 📋> ␅
+TD4 ␆#10 Mnnnn
+TD2 📋> #10 Mnnnn
+TD2 📋> ␅
+TD4 ␆#11 MnMnn
+TD2 📋> #11 MnMnn
+TD2 📋> ␅
+TD4 ␆#12 nnnnY
+TD2 📋> #12 nnnnY
+TD2 📋> ␅
+TD5 ␆#13 nnnnn
+TD3 📋> #13 nnnnn
+TD2 📋> ␅
+TD4 ␆#14 nnnMn
+TD2 📋> #14 nnnMn
+TD2 📋> ␅
+TD4 ␆#15 YYYYY
+TD2 📋> #15 YYYYY
+TD2 📋> ␅
+TD4 ␆#16 nnnnY
+TD2 📋> #16 nnnnY
+TD2 📋> ␅
+TD327143 ␆
+TD65 📋> 
+TD7 📋> ␅
+TD512346 ␄
+TD254 pasted: {"subject": "Scrape wrt 'nurse'", "method": "read:must:stdin", "content": "#1 nnnnn\n#2 nnMnn\n#3 nnnnn\n#4 MnMnn\n#5 nnnnn\n#6 nnYnM\n#7 nnYnY\n#8 nnnnn\n#9 nnnYY\n#10 Mnnnn\n#11 MnMnn\n#12 nnnnY\n#13 nnnnn\n#14 nnnMn\n#15 YYYYY\n#16 nnnnY\n"}
+TD166 attempt: 0 nurse n n n n n
+TD66 attempt: 1 nurse n n m n n
+TD41 attempt: 2 nurse n n n n n
+TD33 attempt: 3 nurse m n m n n
+TD31 attempt: 4 nurse n n n n n
+TD30 attempt: 5 nurse n n Y n m
+TD77 attempt: 6 nurse n n Y n Y
+TD35 attempt: 7 nurse n n n n n
+TD40 attempt: 8 nurse n n n Y Y
+TD32 attempt: 9 nurse m n n n n
+TD30 attempt: 10 nurse m n m n n
+TD29 attempt: 11 nurse n n n n Y
+TD29 attempt: 12 nurse n n n n n
+TD28 attempt: 13 nurse n n n m n
+TD28 attempt: 14 nurse Y Y Y Y Y
+TD30 attempt: 15 nurse n n n n Y
+TD1443387 💧> ␅
+TD1542807 ␆*
+TD95 💧> *
+TD314 questioning: three
+TD344 📋> ␅
+TD5047991 ␆#1 nnnnn
+TD62 📋> #1 nnnnn
+TD7 📋> ␅
+TD26 ␆#2 nnMnn
+TD4 📋> #2 nnMnn
+TD2 📋> ␅
+TD31 ␆#3 nnnnn
+TD21 📋> #3 nnnnn
+TD4 📋> ␅
+TD7 ␆#4 nnMnn
+TD3 📋> #4 nnMnn
+TD2 📋> ␅
+TD5 ␆#5 nYnnn
+TD2 📋> #5 nYnnn
+TD2 📋> ␅
+TD4 ␆#6 nnYMn
+TD2 📋> #6 nnYMn
+TD2 📋> ␅
+TD4 ␆#7 YYYYY
+TD2 📋> #7 YYYYY
+TD2 📋> ␅
+TD4 ␆#8 nYnnn
+TD2 📋> #8 nYnnn
+TD2 📋> ␅
+TD4 ␆#9 nnnnY
+TD2 📋> #9 nnnnY
+TD2 📋> ␅
+TD3 ␆#10 nMnnn
+TD2 📋> #10 nMnnn
+TD2 📋> ␅
+TD4 ␆#11 nnMnn
+TD2 📋> #11 nnMnn
+TD2 📋> ␅
+TD4 ␆#12 nnnnY
+TD2 📋> #12 nnnnY
+TD2 📋> ␅
+TD3 ␆#13 Ynnnn
+TD2 📋> #13 Ynnnn
+TD1 📋> ␅
+TD3 ␆#14 nnnnn
+TD2 📋> #14 nnnnn
+TD2 📋> ␅
+TD3 ␆#16 nnnnY
+TD2 📋> #16 nnnnY
+TD2 📋> ␅
+TD129495 ␆
+TD84 📋> 
+TD14 📋> ␅
+TD189944 ␄
+TD104 pasted: {"subject": "Scrape wrt 'three'", "method": "read:must:stdin", "content": "#1 nnnnn\n#2 nnMnn\n#3 nnnnn\n#4 nnMnn\n#5 nYnnn\n#6 nnYMn\n#7 YYYYY\n#8 nYnnn\n#9 nnnnY\n#10 nMnnn\n#11 nnMnn\n#12 nnnnY\n#13 Ynnnn\n#14 nnnnn\n#16 nnnnY\n"}
+TD134 attempt: 0 three n n n n n
+TD42 attempt: 1 three n n m n n
+TD33 attempt: 2 three n n n n n
+TD30 attempt: 3 three n n m n n
+TD32 attempt: 4 three n Y n n n
+TD32 attempt: 5 three n n Y m n
+TD28 attempt: 6 three Y Y Y Y Y
+TD29 attempt: 7 three n Y n n n
+TD28 attempt: 8 three n n n n Y
+TD31 attempt: 9 three n m n n n
+TD28 attempt: 10 three n n m n n
+TD28 attempt: 11 three n n n n Y
+TD27 attempt: 12 three Y n n n n
+TD28 attempt: 13 three n n n n n
+TD28 attempt: 15 three n n n n Y
+TD1450374 💧> ␅
+TD670267 ␆*
+TD62 💧> *
+TD229 questioning: tatty
+TD92 📋> ␅
+TD3740081 ␆#1 nMnnY
+TD65 📋> #1 nMnnY
+TD7 📋> ␅
+TD25 ␆#2 nnnnn
+TD3 📋> #2 nnnnn
+TD2 📋> ␅
+TD5 ␆#3 nYnnY
+TD2 📋> #3 nYnnY
+TD2 📋> ␅
+TD49 ␆#4 nnnnY
+TD13 📋> #4 nnnnY
+TD4 📋> ␅
+TD7 ␆#5 nnnnn
+TD3 📋> #5 nnnnn
+TD2 📋> ␅
+TD5 ␆#6 nnnnY
+TD2 📋> #6 nnnnY
+TD2 📋> ␅
+TD4 ␆#8 nMnnn
+TD3 📋> #8 nMnnn
+TD2 📋> ␅
+TD4 ␆#9 nnnnn
+TD2 📋> #9 nnnnn
+TD2 📋> ␅
+TD5 ␆#10 nYnnY
+TD2 📋> #10 nYnnY
+TD2 📋> ␅
+TD4 ␆#11 nYnnn
+TD2 📋> #11 nYnnn
+TD2 📋> ␅
+TD4 ␆#12 nYnnn
+TD2 📋> #12 nYnnn
+TD2 📋> ␅
+TD4 ␆#13 YYYYY
+TD2 📋> #13 YYYYY
+TD2 📋> ␅
+TD4 ␆#14 nnnnn
+TD2 📋> #14 nnnnn
+TD7 📋> ␅
+TD11 ␆#16 nMnnn
+TD2 📋> #16 nMnnn
+TD2 📋> ␅
+TD154365 ␆
+TD62 📋> 
+TD8 📋> ␅
+TD199606 ␄
+TD105 pasted: {"subject": "Scrape wrt 'tatty'", "method": "read:must:stdin", "content": "#1 nMnnY\n#2 nnnnn\n#3 nYnnY\n#4 nnnnY\n#5 nnnnn\n#6 nnnnY\n#8 nMnnn\n#9 nnnnn\n#10 nYnnY\n#11 nYnnn\n#12 nYnnn\n#13 YYYYY\n#14 nnnnn\n#16 nMnnn\n"}
+TD126 attempt: 0 tatty n m n n Y
+TD39 attempt: 1 tatty n n n n n
+TD30 attempt: 2 tatty n Y n n Y
+TD29 attempt: 3 tatty n n n n Y
+TD30 attempt: 4 tatty n n n n n
+TD27 attempt: 5 tatty n n n n Y
+TD27 attempt: 7 tatty n m n n n
+TD28 attempt: 8 tatty n n n n n
+TD27 attempt: 9 tatty n Y n n Y
+TD25 attempt: 10 tatty n Y n n n
+TD25 attempt: 11 tatty n Y n n n
+TD24 attempt: 12 tatty Y Y Y Y Y
+TD27 attempt: 13 tatty n n n n n
+TD25 attempt: 15 tatty n m n n n
+TD1342583 💧> ␅
+TD3541263 ␆*
+TD58 💧> *
+TD257 ? ␅
+TD1494242 ␆1
+TD116 ? 1
+TD195 questioning: champ
+TD206 📋> ␅
+TD4159030 ␆#1 nnYYn
+TD65 📋> #1 nnYYn
+TD6 📋> ␅
+TD24 ␆#2 nnnnn
+TD3 📋> #2 nnnnn
+TD2 📋> ␅
+TD6 ␆#3 nnMMn
+TD2 📋> #3 nnMMn
+TD2 📋> ␅
+TD4 ␆#4 nnnnn
+TD2 📋> #4 nnnnn
+TD2 📋> ␅
+TD5 ␆#5 MYnnn
+TD2 📋> #5 MYnnn
+TD2 📋> ␅
+TD4 ␆#6 nnnMn
+TD1 📋> #6 nnnMn
+TD2 📋> ␅
+TD4 ␆#8 YYYYY
+TD1 📋> #8 YYYYY
+TD2 📋> ␅
+TD4 ␆#9 nnnnM
+TD1 📋> #9 nnnnM
+TD2 📋> ␅
+TD4 ␆#10 nMMnn
+TD2 📋> #10 nMMnn
+TD3 📋> ␅
+TD4 ␆#11 YnMnn
+TD2 📋> #11 YnMnn
+TD2 📋> ␅
+TD4 ␆#12 nnMnn
+TD2 📋> #12 nnMnn
+TD2 📋> ␅
+TD4 ␆#14 nnnnn
+TD2 📋> #14 nnnnn
+TD1 📋> ␅
+TD3 ␆#16 nnMMM
+TD2 📋> #16 nnMMM
+TD1 📋> ␅
+TD151806 ␆
+TD68 📋> 
+TD8 📋> ␅
+TD135411 ␄
+TD111 pasted: {"subject": "Scrape wrt 'champ'", "method": "read:must:stdin", "content": "#1 nnYYn\n#2 nnnnn\n#3 nnMMn\n#4 nnnnn\n#5 MYnnn\n#6 nnnMn\n#8 YYYYY\n#9 nnnnM\n#10 nMMnn\n#11 YnMnn\n#12 nnMnn\n#14 nnnnn\n#16 nnMMM\n"}
+TD144 attempt: 0 champ n n Y Y n
+TD47 attempt: 1 champ n n n n n
+TD40 attempt: 2 champ n n m m n
+TD36 attempt: 3 champ n n n n n
+TD34 attempt: 4 champ m Y n n n
+TD34 attempt: 5 champ n n n m n
+TD33 attempt: 7 champ Y Y Y Y Y
+TD35 attempt: 8 champ n n n n m
+TD32 attempt: 9 champ n m m n n
+TD59 attempt: 10 champ Y n m n n
+TD46 attempt: 11 champ n n m n n
+TD35 attempt: 13 champ n n n n n
+TD32 attempt: 15 champ n n m m m
+TD1210954 💧> ␅
+TD3290253 ␆*
+TD111 💧> *
+TD412 questioning: foamy
+TD521 📋> ␅
+TD4337916 ␆#1 YYYYY
+TD67 📋> #1 YYYYY
+TD7 📋> ␅
+TD25 ␆#2 nnnnn
+TD3 📋> #2 nnnnn
+TD2 📋> ␅
+TD5 ␆#3 nnMMY
+TD2 📋> #3 nnMMY
+TD2 📋> ␅
+TD4 ␆#4 nMnnY
+TD1 📋> #4 nMnnY
+TD2 📋> ␅
+TD4 ␆#5 nnnnn
+TD2 📋> #5 nnnnn
+TD1 📋> ␅
+TD4 ␆#6 nnnMY
+TD3 📋> #6 nnnMY
+TD2 📋> ␅
+TD6 ␆#9 nYnnn
+TD2 📋> #9 nYnnn
+TD2 📋> ␅
+TD4 ␆#10 nnMnY
+TD2 📋> #10 nnMnY
+TD2 📋> ␅
+TD5 ␆#11 nnMnn
+TD2 📋> #11 nnMnn
+TD2 📋> ␅
+TD4 ␆#12 nnMnn
+TD1 📋> #12 nnMnn
+TD1 📋> ␅
+TD4 ␆#14 nnnnn
+TD2 📋> #14 nnnnn
+TD3 📋> ␅
+TD6 ␆#16 nnMMn
+TD3 📋> #16 nnMMn
+TD2 📋> ␅
+TD113484 ␆
+TD63 📋> 
+TD7 📋> ␅
+TD161137 ␄
+TD127 pasted: {"subject": "Scrape wrt 'foamy'", "method": "read:must:stdin", "content": "#1 YYYYY\n#2 nnnnn\n#3 nnMMY\n#4 nMnnY\n#5 nnnnn\n#6 nnnMY\n#9 nYnnn\n#10 nnMnY\n#11 nnMnn\n#12 nnMnn\n#14 nnnnn\n#16 nnMMn\n"}
+TD167 attempt: 0 foamy Y Y Y Y Y
+TD69 attempt: 1 foamy n n n n n
+TD44 attempt: 2 foamy n n m m Y
+TD37 attempt: 3 foamy n m n n Y
+TD34 attempt: 4 foamy n n n n n
+TD33 attempt: 5 foamy n n n m Y
+TD61 attempt: 8 foamy n Y n n n
+TD49 attempt: 9 foamy n n m n Y
+TD31 attempt: 10 foamy n n m n n
+TD32 attempt: 11 foamy n n m n n
+TD32 attempt: 13 foamy n n n n n
+TD34 attempt: 15 foamy n n m m n
+TD1164378 💧> ␅
+TD4605182 ␆*
+TD122 💧> *
+TD418 questioning: madly
+TD542 📋> ␅
+TD4055633 ␆#2 nnnYn
+TD82 📋> #2 nnnYn
+TD9 📋> ␅
+TD30 ␆#3 YYYYY
+TD4 📋> #3 YYYYY
+TD3 📋> ␅
+TD6 ␆#4 nnnnY
+TD3 📋> #4 nnnnY
+TD3 📋> ␅
+TD7 ␆#5 nnnnn
+TD2 📋> #5 nnnnn
+TD2 📋> ␅
+TD4 ␆#6 YnnnY
+TD2 📋> #6 YnnnY
+TD2 📋> ␅
+TD4 ␆#9 nnnnn
+TD1 📋> #9 nnnnn
+TD2 📋> ␅
+TD4 ␆#10 nYMnY
+TD2 📋> #10 nYMnY
+TD1 📋> ␅
+TD4 ␆#11 nYnnn
+TD8 📋> #11 nYnnn
+TD10 📋> ␅
+TD5 ␆#12 nYnnn
+TD2 📋> #12 nYnnn
+TD2 📋> ␅
+TD4 ␆#14 nnnYn
+TD2 📋> #14 nnnYn
+TD2 📋> ␅
+TD5 ␆#16 MMnYn
+TD2 📋> #16 MMnYn
+TD2 📋> ␅
+TD116105 ␆
+TD55 📋> 
+TD7 📋> ␅
+TD182046 ␄
+TD113 pasted: {"subject": "Scrape wrt 'madly'", "method": "read:must:stdin", "content": "#2 nnnYn\n#3 YYYYY\n#4 nnnnY\n#5 nnnnn\n#6 YnnnY\n#9 nnnnn\n#10 nYMnY\n#11 nYnnn\n#12 nYnnn\n#14 nnnYn\n#16 MMnYn\n"}
+TD145 attempt: 1 madly n n n Y n
+TD48 attempt: 2 madly Y Y Y Y Y
+TD40 attempt: 3 madly n n n n Y
+TD36 attempt: 4 madly n n n n n
+TD34 attempt: 5 madly Y n n n Y
+TD38 attempt: 8 madly n n n n n
+TD45 attempt: 9 madly n Y m n Y
+TD35 attempt: 10 madly n Y n n n
+TD60 attempt: 11 madly n Y n n n
+TD52 attempt: 13 madly n n n Y n
+TD34 attempt: 15 madly m m n Y n
+TD1025824 💧> ␅
+TD1269397 ␆* 5
+TD94 💧> * 5
+TD89344 questioning: which
+TD99 📋> ␅
+TD4539280 ␆#2 nnYnn
+TD64 📋> #2 nnYnn
+TD8 📋> ␅
+TD23 ␆#4 nnMnn
+TD3 📋> #4 nnMnn
+TD2 📋> ␅
+TD8 ␆#5 YYYYY
+TD2 📋> #5 YYYYY
+TD2 📋> ␅
+TD5 ␆#6 nnnnn
+TD2 📋> #6 nnnnn
+TD2 📋> ␅
+TD5 ␆#9 nnnnn
+TD2 📋> #9 nnnnn
+TD2 📋> ␅
+TD5 ␆#10 nMnnn
+TD2 📋> #10 nMnnn
+TD2 📋> ␅
+TD6 ␆#11 nnYMn
+TD2 📋> #11 nnYMn
+TD2 📋> ␅
+TD5 ␆#12 YnYnn
+TD2 📋> #12 YnYnn
+TD2 📋> ␅
+TD4 ␆#14 MnYnn
+TD2 📋> #14 MnYnn
+TD3 📋> ␅
+TD5 ␆#16 nnnnn
+TD2 📋> #16 nnnnn
+TD2 📋> ␅
+TD137194 ␆
+TD66 📋> 
+TD7 📋> ␅
+TD130794 ␄
+TD118 pasted: {"subject": "Scrape wrt 'which'", "method": "read:must:stdin", "content": "#2 nnYnn\n#4 nnMnn\n#5 YYYYY\n#6 nnnnn\n#9 nnnnn\n#10 nMnnn\n#11 nnYMn\n#12 YnYnn\n#14 MnYnn\n#16 nnnnn\n"}
+TD171 attempt: 1 which n n Y n n
+TD59 attempt: 3 which n n m n n
+TD39 attempt: 4 which Y Y Y Y Y
+TD38 attempt: 5 which n n n n n
+TD40 attempt: 8 which n n n n n
+TD56 attempt: 9 which n m n n n
+TD42 attempt: 10 which n n Y m n
+TD39 attempt: 11 which Y n Y n n
+TD76 attempt: 13 which m n Y n n
+TD61 attempt: 15 which n n n n n
+TD952542 💧> ␅
+TD7870027 ␆* 11
+TD89 💧> * 11
+TD144479 questioning: cairn
+TD134 📋> ␅
+TD3790537 ␆#2 nnYMn
+TD78 📋> #2 nnYMn
+TD10 📋> ␅
+TD43 ␆#4 nnMMM
+TD5 📋> #4 nnMMM
+TD4 📋> ␅
+TD8 ␆#6 nnnYn
+TD3 📋> #6 nnnYn
+TD3 📋> ␅
+TD7 ␆#9 nnnnn
+TD2 📋> #9 nnnnn
+TD3 📋> ␅
+TD8 ␆#10 nYnnM
+TD3 📋> #10 nYnnM
+TD3 📋> ␅
+TD6 ␆#11 YYYYY
+TD3 📋> #11 YYYYY
+TD3 📋> ␅
+TD6 ␆#12 nYYnn
+TD3 📋> #12 nYYnn
+TD3 📋> ␅
+TD5 ␆#14 nnYnn
+TD2 📋> #14 nnYnn
+TD3 📋> ␅
+TD6 ␆#16 nMnnn
+TD3 📋> #16 nMnnn
+TD3 📋> ␅
+TD301262 ␆
+TD86 📋> 
+TD9 📋> ␅
+TD230402 ␄
+TD94 pasted: {"subject": "Scrape wrt 'cairn'", "method": "read:must:stdin", "content": "#2 nnYMn\n#4 nnMMM\n#6 nnnYn\n#9 nnnnn\n#10 nYnnM\n#11 YYYYY\n#12 nYYnn\n#14 nnYnn\n#16 nMnnn\n"}
+TD129 attempt: 1 cairn n n Y m n
+TD45 attempt: 3 cairn n n m m m
+TD36 attempt: 5 cairn n n n Y n
+TD55 attempt: 8 cairn n n n n n
+TD46 attempt: 9 cairn n Y n n m
+TD36 attempt: 10 cairn Y Y Y Y Y
+TD31 attempt: 11 cairn n Y Y n n
+TD33 attempt: 13 cairn n n Y n n
+TD32 attempt: 15 cairn n m n n n
+TD846678 💧> ␅
+TD7369861 ␆* 12
+TD70 💧> * 12
+TD101284 questioning: waive
+TD362 📋> ␅
+TD4013854 ␆#2 nnYnn
+TD68 📋> #2 nnYnn
+TD6 📋> ␅
+TD25 ␆#4 nnMnn
+TD3 📋> #4 nnMnn
+TD4 📋> ␅
+TD8 ␆#6 nnnnM
+TD3 📋> #6 nnnnM
+TD3 📋> ␅
+TD4 ␆#9 nnnnY
+TD3 📋> #9 nnnnY
+TD3 📋> ␅
+TD5 ␆#10 nYnnn
+TD4 📋> #10 nYnnn
+TD4 📋> ␅
+TD4 ␆#12 YYYYY
+TD3 📋> #12 YYYYY
+TD3 📋> ␅
+TD5 ␆#14 MnYnn
+TD3 📋> #14 MnYnn
+TD3 📋> ␅
+TD5 ␆#16 nMnnY
+TD3 📋> #16 nMnnY
+TD3 📋> ␅
+TD116812 ␆
+TD66 📋> 
+TD8 📋> ␅
+TD160174 ␄
+TD153 pasted: {"subject": "Scrape wrt 'waive'", "method": "read:must:stdin", "content": "#2 nnYnn\n#4 nnMnn\n#6 nnnnM\n#9 nnnnY\n#10 nYnnn\n#12 YYYYY\n#14 MnYnn\n#16 nMnnY\n"}
+TD203 attempt: 1 waive n n Y n n
+TD53 attempt: 3 waive n n m n n
+TD41 attempt: 5 waive n n n n m
+TD37 attempt: 8 waive n n n n Y
+TD36 attempt: 9 waive n Y n n n
+TD35 attempt: 11 waive Y Y Y Y Y
+TD35 attempt: 13 waive m n Y n n
+TD63 attempt: 15 waive n m n n Y
+TD736145 💧> ␅
+TD3465569 ␆* 9
+TD106 💧> * 9
+TD88322 questioning: posse
+TD135 📋> ␅
+TD4334450 ␆#2 nnnnn
+TD67 📋> #2 nnnnn
+TD9 📋> ␅
+TD30 ␆#4 nMnnn
+TD4 📋> #4 nMnnn
+TD3 📋> ␅
+TD7 ␆#6 nnnnM
+TD3 📋> #6 nnnnM
+TD3 📋> ␅
+TD13 ␆#9 YYYYY
+TD4 📋> #9 YYYYY
+TD3 📋> ␅
+TD11 ␆#10 nnnnn
+TD3 📋> #10 nnnnn
+TD2 📋> ␅
+TD4 ␆#14 nnMnn
+TD2 📋> #14 nnMnn
+TD2 📋> ␅
+TD4 ␆#16 MnnnY
+TD2 📋> #16 MnnnY
+TD2 📋> ␅
+TD147357 ␆
+TD66 📋> 
+TD7 📋> ␅
+TD162617 ␄
+TD109 pasted: {"subject": "Scrape wrt 'posse'", "method": "read:must:stdin", "content": "#2 nnnnn\n#4 nMnnn\n#6 nnnnM\n#9 YYYYY\n#10 nnnnn\n#14 nnMnn\n#16 MnnnY\n"}
+TD132 attempt: 1 posse n n n n n
+TD45 attempt: 3 posse n m n n n
+TD39 attempt: 5 posse n n n n m
+TD33 attempt: 8 posse Y Y Y Y Y
+TD33 attempt: 9 posse n n n n n
+TD39 attempt: 13 posse n n m n n
+TD31 attempt: 15 posse m n n n Y
+TD657419 💧> ␅
+TD6455495 ␆* 10
+TD134 💧> * 10
+TD153799 questioning: handy
+TD166 📋> ␅
+TD3647865 ␆#2 nnnnn
+TD66 📋> #2 nnnnn
+TD12 📋> ␅
+TD27 ␆#4 nnMnY
+TD2 📋> #4 nnMnY
+TD2 📋> ␅
+TD5 ␆#6 nnnnY
+TD2 📋> #6 nnnnY
+TD2 📋> ␅
+TD5 ␆#10 YYYYY
+TD3 📋> #10 YYYYY
+TD2 📋> ␅
+TD4 ␆#14 nnnnn
+TD3 📋> #14 nnnnn
+TD2 📋> ␅
+TD5 ␆#16 nMnnn
+TD3 📋> #16 nMnnn
+TD2 📋> ␅
+TD134476 ␆
+TD63 📋> 
+TD7 📋> ␅
+TD238860 ␄
+TD126 pasted: {"subject": "Scrape wrt 'handy'", "method": "read:must:stdin", "content": "#2 nnnnn\n#4 nnMnY\n#6 nnnnY\n#10 YYYYY\n#14 nnnnn\n#16 nMnnn\n"}
+TD175 attempt: 1 handy n n n n n
+TD69 attempt: 3 handy n n m n Y
+TD54 attempt: 5 handy n n n n Y
+TD51 attempt: 9 handy Y Y Y Y Y
+TD48 attempt: 13 handy n n n n n
+TD174 attempt: 15 handy n m n n n
+TD545285 💧> ␅
+TD2628703 ␆* 6
+TD65 💧> * 6
+TD103544 questioning: merry
+TD130 📋> ␅
+TD3887879 ␆V	 
+TD91 📋> V	 
+TD14 📋> ␅
+TD125252 ␄
+TD113 pasted: {"subject": "Scrape wrt 'merry'", "method": "read:must:stdin", "content": "V\t "}
+TD180 📋> ␅
+TD6834595 ␆#2 nnMnn
+TD68 📋> #2 nnMnn
+TD6 📋> ␅
+TD25 ␆#4 nnMnY
+TD3 📋> #4 nnMnY
+TD2 📋> ␅
+TD5 ␆#6 YYYYY
+TD2 📋> #6 YYYYY
+TD1 📋> ␅
+TD4 ␆#14 nnnnn
+TD2 📋> #14 nnnnn
+TD1 📋> ␅
+TD4 ␆#16 MMnnn
+TD1 📋> #16 MMnnn
+TD1 📋> ␅
+TD154911 ␆
+TD62 📋> 
+TD7 📋> ␅
+TD177065 ␄
+TD110 pasted: {"subject": "Scrape wrt 'merry'", "method": "read:must:stdin", "content": "#2 nnMnn\n#4 nnMnY\n#6 YYYYY\n#14 nnnnn\n#16 MMnnn\n"}
+TD139 attempt: 1 merry n n m n n
+TD50 attempt: 3 merry n n m n Y
+TD44 attempt: 5 merry Y Y Y Y Y
+TD39 attempt: 13 merry n n n n n
+TD36 attempt: 15 merry m m n n n
+TD448640 💧> ␅
+TD2274962 ␆* 14
+TD66 💧> * 14
+TD102751 questioning: swill
+TD167 📋> ␅
+TD4534916 ␆#2 nnYYY
+TD68 📋> #2 nnYYY
+TD6 📋> ␅
+TD31 ␆#4 nnMnn
+TD4 📋> #4 nnMnn
+TD3 📋> ␅
+TD8 ␆#14 YYYYY
+TD3 📋> #14 YYYYY
+TD3 📋> ␅
+TD6 ␆#16 nnnYn
+TD2 📋> #16 nnnYn
+TD2 📋> ␅
+TD125409 ␆
+TD62 📋> 
+TD7 📋> ␅
+TD153375 ␄
+TD112 pasted: {"subject": "Scrape wrt 'swill'", "method": "read:must:stdin", "content": "#2 nnYYY\n#4 nnMnn\n#14 YYYYY\n#16 nnnYn\n"}
+TD142 attempt: 1 swill n n Y Y Y
+TD49 attempt: 3 swill n n m n n
+TD42 attempt: 13 swill Y Y Y Y Y
+TD37 attempt: 15 swill n n n Y n
+TD338835 💧> ␅
+TD18627922 ␆*
+TD88 💧> *
+TD313 questioning: irony
+TD110 📋> ␅
+TD4894517 ␆#2 MYnnn
+TD65 📋> #2 MYnnn
+TD7 📋> ␅
+TD26 ␆#4 YYYYY
+TD3 📋> #4 YYYYY
+TD2 📋> ␅
+TD32 ␆#16 nnnnn
+TD22 📋> #16 nnnnn
+TD4 📋> ␅
+TD453349 ␆
+TD71 📋> 
+TD7 📋> ␅
+TD363518 ␄
+TD103 pasted: {"subject": "Scrape wrt 'irony'", "method": "read:must:stdin", "content": "#2 MYnnn\n#4 YYYYY\n#16 nnnnn\n"}
+TD141 attempt: 1 irony m Y n n n
+TD52 attempt: 3 irony Y Y Y Y Y
+TD43 attempt: 15 irony n n n n n
+TD193270 💧> ␅
+TD2417634 ␆*
+TD64 💧> *
+TD218 questioning: ample
+TD79 📋> ␅
+TD5841335 ␆#2 nnnYn
+TD87 📋> #2 nnnYn
+TD6 📋> ␅
+TD25 ␆#16 YYYYY
+TD2 📋> #16 YYYYY
+TD2 📋> ␅
+TD106078 ␆
+TD69 📋> 
+TD11 📋> ␅
+TD178517 ␄
+TD122 pasted: {"subject": "Scrape wrt 'ample'", "method": "read:must:stdin", "content": "#2 nnnYn\n#16 YYYYY\n"}
+TD142 attempt: 1 ample n n n Y n
+TD57 attempt: 15 ample Y Y Y Y Y
+TD87962 💧> ␅
+TD1076826 ␆*
+TD92 💧> *
+TD396 ? ␅
+TD2141577 ␆2
+TD125 ? 2
+TD207 questioning: grill
+TD167 📋> ␅
+TD4738149 ␆#2 nYYYY
+TD68 📋> #2 nYYYY
+TD8 📋> ␅
+TD99108 ␆
+TD64 📋> 
+TD7 📋> ␅
+TD262941 ␄
+TD118 pasted: {"subject": "Scrape wrt 'grill'", "method": "read:must:stdin", "content": "#2 nYYYY\n"}
+TD144 attempt: 1 grill n Y Y Y Y
+TD109984 💧> ␅
+TD907328 ␆*
+TD102 💧> *
+TD378 ? ␅
+TD1691476 ␆1
+TD116 ? 1
+TD180 questioning: brill
+TD229 📋> ␅
+TD6695591 ␆#2 nYYYY
+TD105 📋> #2 nYYYY
+TD18 📋> ␅
+TD113685 ␆
+TD59 📋> 
+TD7 📋> ␅
+TD237106 ␄
+TD101 pasted: {"subject": "Scrape wrt 'brill'", "method": "read:must:stdin", "content": "#2 nYYYY\n"}
+TD143 attempt: 1 brill n Y Y Y Y
+TD95596 💧> ␅
+TD722516 ␆*
+TD95 💧> *
+TD433 questioning: krill
+TD151 📋> ␅
+TD4972055 ␆#2 YYYYY
+TD73 📋> #2 YYYYY
+TD7 📋> ␅
+TD160111 ␆
+TD65 📋> 
+TD7 📋> ␅
+TD234843 ␄
+TD114 pasted: {"subject": "Scrape wrt 'krill'", "method": "read:must:stdin", "content": "#2 YYYYY\n"}
+TD136 attempt: 1 krill Y Y Y Y Y
+TD52 📋> ␅
+TD11037187 ␆#Sedecordle Daily #1751 20/21 🔥 20 day streak
+TD72 📋> #Sedecordle Daily #1751 20/21 🔥 20 day streak
+TD6 📋> ␅
+TD29 ␆0️⃣7️⃣⬛2️⃣0️⃣
+TD4 📋> 0️⃣7️⃣⬛2️⃣0️⃣
+TD4 📋> ␅
+TD7 ␆0️⃣8️⃣⬛1️⃣6️⃣
+TD4 📋> 0️⃣8️⃣⬛1️⃣6️⃣
+TD5 📋> ␅
+TD7 ␆0️⃣9️⃣⬛1️⃣4️⃣
+TD5 📋> 0️⃣9️⃣⬛1️⃣4️⃣
+TD3 📋> ␅
+TD9 ␆0️⃣4️⃣⬛0️⃣6️⃣
+TD4 📋> 0️⃣4️⃣⬛0️⃣6️⃣
+TD3 📋> ␅
+TD7 ␆1️⃣2️⃣⬛1️⃣3️⃣
+TD4 📋> 1️⃣2️⃣⬛1️⃣3️⃣
+TD3 📋> ␅
+TD8 ␆1️⃣0️⃣⬛1️⃣1️⃣
+TD5 📋> 1️⃣0️⃣⬛1️⃣1️⃣
+TD3 📋> ␅
+TD7 ␆0️⃣5️⃣⬛1️⃣5️⃣
+TD4 📋> 0️⃣5️⃣⬛1️⃣5️⃣
+TD3 📋> ␅
+TD7 ␆0️⃣3️⃣⬛1️⃣7️⃣
+TD4 📋> 0️⃣3️⃣⬛1️⃣7️⃣
+TD3 📋> ␅
+TD172971 ␆sedecordle.com
+TD68 📋> sedecordle.com
+TD8 📋> ␅
+TD198448 ␄
+TD156 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "#Sedecordle Daily #1751 20/21 \ud83d\udd25 20 day streak\n0\ufe0f\u20e37\ufe0f\u20e3\u2b1b2\ufe0f\u20e30\ufe0f\u20e3\n0\ufe0f\u20e38\ufe0f\u20e3\u2b1b1\ufe0f\u20e36\ufe0f\u20e3\n0\ufe0f\u20e39\ufe0f\u20e3\u2b1b1\ufe0f\u20e34\ufe0f\u20e3\n0\ufe0f\u20e34\ufe0f\u20e3\u2b1b0\ufe0f\u20e36\ufe0f\u20e3\n1\ufe0f\u20e32\ufe0f\u20e3\u2b1b1\ufe0f\u20e33\ufe0f\u20e3\n1\ufe0f\u20e30\ufe0f\u20e3\u2b1b1\ufe0f\u20e31\ufe0f\u20e3\n0\ufe0f\u20e35\ufe0f\u20e3\u2b1b1\ufe0f\u20e35\ufe0f\u20e3\n0\ufe0f\u20e33\ufe0f\u20e3\u2b1b1\ufe0f\u20e37\ufe0f\u20e3\nsedecordle.com"}
+TD159 result: "#Sedecordle Daily #1751 20/21 \ud83d\udd25 20 day streak\n0\ufe0f\u20e37\ufe0f\u20e3\u2b1b2\ufe0f\u20e30\ufe0f\u20e3\n0\ufe0f\u20e38\ufe0f\u20e3\u2b1b1\ufe0f\u20e36\ufe0f\u20e3\n0\ufe0f\u20e39\ufe0f\u20e3\u2b1b1\ufe0f\u20e34\ufe0f\u20e3\n0\ufe0f\u20e34\ufe0f\u20e3\u2b1b0\ufe0f\u20e36\ufe0f\u20e3\n1\ufe0f\u20e32\ufe0f\u20e3\u2b1b1\ufe0f\u20e33\ufe0f\u20e3\n1\ufe0f\u20e30\ufe0f\u20e3\u2b1b1\ufe0f\u20e31\ufe0f\u20e3\n0\ufe0f\u20e35\ufe0f\u20e3\u2b1b1\ufe0f\u20e35\ufe0f\u20e3\n0\ufe0f\u20e33\ufe0f\u20e3\u2b1b1\ufe0f\u20e37\ufe0f\u20e3\nsedecordle.com"
+TD52 📆 2026-11-30 ? ␅
+TD414644 ␆
+TD67 📆 2026-11-30 ? 
