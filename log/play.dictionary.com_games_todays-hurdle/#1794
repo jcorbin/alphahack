@@ -1,0 +1,262 @@
+T206.27433477097657 now: 2026-11-30T10:08:26EST
+TD78 site: https://play.dictionary.com/games/todays-hurdle
+TD13 wordlist: nwl2023.txt
+TD21  ...␅
+TD574400 ␆
+TD129  ...
+TD170 1.1> ␅
+TD9167010 ␆
+TD76 1.1> 
+TD99 1.1> ␅
+TD1793719 ␆* -bot 10
+TD64 1.1> * -bot 10
+TD226551 1.1 ? ␅
+TD1151162 ␄
+TD135 <EOF>
+TD395 1.1> ␅
+TD643372 ␆*
+TD104 1.1> *
+TD148997 1.1 ? ␅
+TD830542 ␆1
+TD66 1.1 ? 1
+TD191 1.1 📋 "tesla" ? ␅
+TD4510468 ␆nMnnn
+TD62 1.1 📋 "tesla" ? nMnnn
+TD113 tried: TESLA n m n n n
+TD240 1.2> ␅
+TD539535 ␆*
+TD76 1.2> *
+TD146860 1.2 ? ␅
+TD851054 ␆1
+TD72 1.2 ? 1
+TD156 1.2 📋 "cored" ? ␅
+TD7391141 ␆nYMYn
+TD130 1.2 📋 "cored" ? nYMYn
+TD271 tried: CORED n Y m Y n
+TD603 1.3> ␅
+TD556015 ␆*
+TD65 1.3> *
+TD117630 1.3 ? ␅
+TD3285147 ␆1
+TD96 1.3 ? 1
+TD197 1.3 📋 "mower" ? ␅
+TD4064005 ␆nYnYY
+TD135 1.3 📋 "mower" ? nYnYY
+TD191 tried: MOWER n Y n Y Y
+TD182 1.4> ␅
+TD3702081 ␆*
+TD98 1.4> *
+TD110588 1.4 ? ␅
+TD5637220 ␄
+TD111 <EOF>
+TD172 1.4> ␅
+TD6695356 ␆probe hgpzb
+TD161 1.4> probe hgpzb
+TD350258 1.4> ␅
+TD9824203 ␆tried bight Ynnnn
+TD70 1.4> tried bight Ynnnn
+TD136 tried: BIGHT Y n n n n
+TD134 1.5> ␅
+TD630265 ␆*
+TD76 1.5> *
+TD115141 1.5 ? ␅
+TD5048856 ␆2
+TD104 1.5 ? 2
+TD200 1.5 📋 "boxer" ? ␅
+TD1717119 ␆YYYYY
+TD67 1.5 📋 "boxer" ? YYYYY
+TD127 tried: BOXER Y Y Y Y Y
+TD322 2.1 📋 "boxer" ? ␅
+TD6046704 ␆nYnMM
+TD97 2.1 📋 "boxer" ? nYnMM
+TD167 tried: BOXER n Y n m m
+TD506 2.2> ␅
+TD982536 ␆*
+TD55 2.2> *
+TD106860 2.2 ? ␅
+TD1256208 ␆1
+TD108 2.2 ? 1
+TD628 2.2 📋 "goers" ? ␅
+TD4336980 ␆YYMMn
+TD70 2.2 📋 "goers" ? YYMMn
+TD117 tried: GOERS Y Y m m n
+TD122 2.3> ␅
+TD531911 ␆*
+TD258 2.3> *
+TD136870 2.3 📋 "gorge" ? ␅
+TD4037486 ␆YYYYY
+TD120 2.3 📋 "gorge" ? YYYYY
+TD170 tried: GORGE Y Y Y Y Y
+TD610 3.1 📋 "gorge" ? ␅
+TD8899586 ␆nnnnY
+TD93 3.1 📋 "gorge" ? nnnnY
+TD191 tried: GORGE n n n n Y
+TD172 3.2> ␅
+TD635840 ␆*
+TD64 3.2> *
+TD117021 3.2 ? ␅
+TD917308 ␆1
+TD61 3.2 ? 1
+TD131 3.2 📋 "lathe" ? ␅
+TD3601125 ␆MYnMY
+TD75 3.2 📋 "lathe" ? MYnMY
+TD114 tried: LATHE m Y n m Y
+TD142 3.3> ␅
+TD619249 ␆*
+TD104 3.3> *
+TD116924 3.3 📋 "halve" ? ␅
+TD3761414 ␆YYYYY
+TD153 3.3 📋 "halve" ? YYYYY
+TD258 tried: HALVE Y Y Y Y Y
+TD885 4.1 📋 "halve" ? ␅
+TD9501344 ␆nnnnn
+TD141 4.1 📋 "halve" ? nnnnn
+TD286 tried: HALVE n n n n n
+TD785 4.2> ␅
+TD1329242 ␆*
+TD102 4.2> *
+TD111831 4.2 ? ␅
+TD3352667 ␆1
+TD145 4.2 ? 1
+TD716 4.2 📋 "ruins" ? ␅
+TD7392807 ␆nMnYM
+TD139 4.2 📋 "ruins" ? nMnYM
+TD263 tried: RUINS n m n Y m
+TD986 4.3> ␅
+TD2430452 ␆*
+TD77 4.3> *
+TD128094 4.3 ? ␅
+TD2417744 ␄
+TD100 <EOF>
+TD119 4.3> ␅
+TD8336122 ␆probe  kgpwk
+TD84 4.3> probe  kgpwk
+TD288349 4.3> ␅
+TD14233676 ␆tried gopik nnMnY
+TD88 4.3> tried gopik nnMnY
+TD167 tried: GOPIK n n m n Y
+TD176 4.4> ␅
+TD3858169 ␆*
+TD106 4.4> *
+TD95494 4.4 📋 "spunk" ? ␅
+TD6747733 ␆YYYYY
+TD138 4.4 📋 "spunk" ? YYYYY
+TD228 tried: SPUNK Y Y Y Y Y
+TD350 5.1 📋 "boxer" ? ␅
+TD6134504 ␆nYnnn
+TD124 5.1 📋 "boxer" ? nYnnn
+TD270 tried: BOXER n Y n n n
+TD535 5.2 📋 "gorge" ? ␅
+TD1452574 ␆nYnnn
+TD94 5.2 📋 "gorge" ? nYnnn
+TD162 tried: GORGE n Y n n n
+TD238 5.3 📋 "halve" ? ␅
+TD3470173 ␆Mnnnn
+TD71 5.3 📋 "halve" ? Mnnnn
+TD184 tried: HALVE m n n n n
+TD128 5.4 📋 "spunk" ? ␅
+TD1225488 ␆nMnnn
+TD62 5.4 📋 "spunk" ? nMnnn
+TD246 tried: SPUNK n m n n n
+TD160 5.5> ␅
+TD1105057 ␆*
+TD63 5.5> *
+TD131626 5.5 ? ␅
+TD20422005 ␄
+TD138 <EOF>
+TD199 5.5> ␅
+TD5722025 ␆probe chti
+TD136 5.5> probe chti
+TD192060 5.5> ␅
+TD6463238 ␆tried bitch nnnYY
+TD120 5.5> tried bitch nnnYY
+TD267 tried: BITCH n n n Y Y
+TD354 5.6> ␅
+TD501979 ␆*
+TD66 5.6> *
+TD107449 5.6 📋 "pooch" ? ␅
+TD3121457 ␆YYYYY
+TD58 5.6 📋 "pooch" ? YYYYY
+TD104 tried: POOCH Y Y Y Y Y
+TD134 📋> ␅
+TD8048880 ␆Hurdle 1794
+TD71 📋> Hurdle 1794
+TD7 📋> ␅
+TD24 ␆
+TD4 📋> 
+TD3 📋> ␅
+TD5 ␆5/6
+TD2 📋> 5/6
+TD1 📋> ␅
+TD8 ␆⬜🟨⬜⬜⬜
+TD2 📋> ⬜🟨⬜⬜⬜
+TD1 📋> ␅
+TD4 ␆⬜🟩🟨🟩⬜
+TD2 📋> ⬜🟩🟨🟩⬜
+TD1 📋> ␅
+TD10 ␆⬜🟩⬜🟩🟩
+TD9 📋> ⬜🟩⬜🟩🟩
+TD1 📋> ␅
+TD4 ␆🟩⬜⬜⬜⬜
+TD1 📋> 🟩⬜⬜⬜⬜
+TD1 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD3 ␆3/6
+TD2 📋> 3/6
+TD2 📋> ␅
+TD4 ␆⬜🟩⬜🟨🟨
+TD2 📋> ⬜🟩⬜🟨🟨
+TD2 📋> ␅
+TD4 ␆🟩🟩🟨🟨⬜
+TD1 📋> 🟩🟩🟨🟨⬜
+TD1 📋> ␅
+TD3 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD3 📋> ␅
+TD4 ␆3/6
+TD3 📋> 3/6
+TD2 📋> ␅
+TD4 ␆⬜⬜⬜⬜🟩
+TD3 📋> ⬜⬜⬜⬜🟩
+TD2 📋> ␅
+TD4 ␆🟨🟩⬜🟨🟩
+TD2 📋> 🟨🟩⬜🟨🟩
+TD2 📋> ␅
+TD5 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD4 ␆4/6
+TD3 📋> 4/6
+TD2 📋> ␅
+TD5 ␆⬜⬜⬜⬜⬜
+TD2 📋> ⬜⬜⬜⬜⬜
+TD1 📋> ␅
+TD5 ␆⬜🟨⬜🟩🟨
+TD3 📋> ⬜🟨⬜🟩🟨
+TD2 📋> ␅
+TD5 ␆⬜⬜🟨⬜🟩
+TD3 📋> ⬜⬜🟨⬜🟩
+TD1 📋> ␅
+TD5 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD4 ␆Final 2/2
+TD3 📋> Final 2/2
+TD2 📋> ␅
+TD5 ␆⬜⬜⬜🟩🟩
+TD2 📋> ⬜⬜⬜🟩🟩
+TD2 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD110961 ␆score: 9,900
+TD70 📋> score: 9,900
+TD10 📋> ␅
+TD336196 ␄
+TD117 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Hurdle 1794\n\n5/6\n\u2b1c\ud83d\udfe8\u2b1c\u2b1c\u2b1c\n\u2b1c\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\u2b1c\n\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\u2b1c\u2b1c\u2b1c\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\u2b1c\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe9\ud83d\udfe8\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 2/2\n\u2b1c\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 9,900"}
+TD393 result: "Hurdle 1794\n\n5/6\n\u2b1c\ud83d\udfe8\u2b1c\u2b1c\u2b1c\n\u2b1c\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\u2b1c\n\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\u2b1c\u2b1c\u2b1c\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\u2b1c\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe9\ud83d\udfe8\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 2/2\n\u2b1c\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 9,900"
+TD139 📆 2026-11-30 ? ␅
+TD516512 ␆
+TD61 📆 2026-11-30 ? 
