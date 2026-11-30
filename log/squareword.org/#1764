@@ -1,0 +1,272 @@
+T2165.1743842500146 now: 2026-11-30T10:41:05EST
+TD75 site: squareword.org
+TD16 wordlist: nwl2023.txt
+TD27  ...␅
+TD796505 ␆
+TD95  ...
+TD67 🧩  ? ␅
+TD7971082 ␆#1764
+TD112 🧩  ? #1764
+TD251 puzzle_id: #1764
+TD174 > ␅
+TD17937035 ␆*
+TD138 > *
+TD349041 try? ␅
+TD1069622 ␆1
+TD113 try? 1
+TD176 questioning: ["aloes", "#5"]
+TD156 #1 <IndexError>  📋 "aloes" ? ␅
+TD7838995 ␆_L___ ~ AE
+TD84 #1 <IndexError>  📋 "aloes" ? _L___ ~ AE
+TD503 attempt 0 ALOES m Y n m n
+TD101 #2 <IndexError>  📋 "aloes" ? ␅
+TD2317048 ␆_____ ~ E
+TD69 #2 <IndexError>  📋 "aloes" ? _____ ~ E
+TD156 attempt 1 ALOES n n n m n
+TD71 #3 <IndexError>  📋 "aloes" ? ␅
+TD2525241 ␆A____ ~ AE
+TD127 #3 <IndexError>  📋 "aloes" ? A____ ~ AE
+TD307 attempt 2 ALOES Y n n m n
+TD137 #4 <IndexError>  📋 "aloes" ? ␅
+TD3165953 ␆___E_ ~ AS
+TD102 #4 <IndexError>  📋 "aloes" ? ___E_ ~ AS
+TD288 attempt 3 ALOES m n n Y m
+TD134 #5 <IndexError>  📋 "aloes" ? ␅
+TD2693355 ␆_L_E_ ~ ES
+TD105 #5 <IndexError>  📋 "aloes" ? _L_E_ ~ ES
+TD283 attempt 4 ALOES n Y n Y m
+TD471 ? ␅
+TD307660 ␆
+TD104 ? 
+TD157 question done
+TD392 > ␅
+TD648459 ␆*
+TD107 > *
+TD773128 try? ␅
+TD4014155 ␄
+TD137 <EOF>
+TD274 > ␅
+TD6012338 ␆* 2
+TD124 > * 2
+TD10456 try? ␅
+TD3605613 ␆4
+TD62 try? 4
+TD184 questioning: ["reign", "#2"]
+TD168 #1 _L___ ~AE -OS  📋 "reign" ? ␅
+TD7176498 ␆_L___ ~ AER
+TD69 #1 _L___ ~AE -OS  📋 "reign" ? _L___ ~ AER
+TD139 attempt 0 REIGN m m n n n
+TD79 #2 _____ ~E -ALOS  📋 "reign" ? ␅
+TD1545446 ␆RE___
+TD150 #2 _____ ~E -ALOS  📋 "reign" ? RE___
+TD725 attempt 1 REIGN Y Y n n n
+TD329 #3 A____ ~E -LOS  📋 "reign" ? ␅
+TD3341418 ␆A____ ~ AEG
+TD105 #3 A____ ~E -LOS  📋 "reign" ? A____ ~ AEG
+TD288 attempt 2 REIGN n m n m n
+TD166 #4 ___E_ ~AS -LO  📋 "reign" ? ␅
+TD7074377 ␆___E_ ~ ASRG
+TD147 #4 ___E_ ~AS -LO  📋 "reign" ? ___E_ ~ ASRG
+TD366 attempt 3 REIGN m n n m n
+TD658 #5 _L_E_ ~S -AO  📋 "reign" ? ␅
+TD3481588 ␆_L_E_ ~ ES
+TD107 #5 _L_E_ ~S -AO  📋 "reign" ? _L_E_ ~ ES
+TD250 attempt 4 REIGN n m n n n
+TD255 ? ␅
+TD359346 ␆
+TD68 ? 
+TD90 question done
+TD178 > ␅
+TD14729189 ␆*
+TD63 > *
+TD763238 questioning: ["sager", "#4"]
+TD261 #1 _L___ ~AER -GINOS  📋 "sager" ? ␅
+TD6121890 ␆.
+TD137 #1 _L___ ~AER -GINOS  📋 "sager" ? .
+TD348 attempt 0 SAGER n m n m m
+TD128 #2 RE___ -AGILNOS  📋 "sager" ? ␅
+TD3860687 ␆.
+TD92 #2 RE___ -AGILNOS  📋 "sager" ? .
+TD225 attempt 1 SAGER n n n n n
+TD150 #3 A____ ~EG -ILNORS  📋 "sager" ? ␅
+TD5200736 ␆A____ ~ AEG
+TD102 #3 A____ ~EG -ILNORS  📋 "sager" ? A____ ~ AEG
+TD194 attempt 2 SAGER n m m m n
+TD115 #4 ___E_ ~AGRS -EILNO  📋 "sager" ? ␅
+TD984533 ␆/it
+TD97 #4 ___E_ ~AGRS -EILNO  📋 "sager" ? /it
+TD224 attempt 3 SAGER Y Y Y Y Y
+TD75 #5 _L_E_ ~S -AGINOR  📋 "sager" ? ␅
+TD3476784 ␆SL_E_ ~ E
+TD104 #5 _L_E_ ~S -AGINOR  📋 "sager" ? SL_E_ ~ E
+TD255 attempt 4 SAGER Y n n Y n
+TD249 ? ␅
+TD716858 ␆
+TD63 ? 
+TD69 question done
+TD165 > ␅
+TD14528271 ␆*
+TD142 > *
+TD902364 try? ␅
+TD5300242 ␆1
+TD86 try? 1
+TD256 questioning: ["blare", "#1"]
+TD311 #1 _L___ ~AER -GINOS  📋 "blare" ? ␅
+TD8549969 ␄
+TD178 question done
+TD461 > ␅
+TD1567918 ␆flare
+TD69 > flare
+TD391 questioning: ["flare", "entered"]
+TD306 #1 _L___ ~AER -GINOS  📋 "flare" ? ␅
+TD2680602 ␆_LARE
+TD62 #1 _L___ ~AER -GINOS  📋 "flare" ? _LARE
+TD134 attempt 0 FLARE n Y Y Y Y
+TD79 #2 RE___ -AEGILNORS  📋 "flare" ? ␅
+TD1707402 ␆.
+TD66 #2 RE___ -AEGILNORS  📋 "flare" ? .
+TD169 attempt 1 FLARE n n n n n
+TD58 #3 A____ ~EG -ILNORS  📋 "flare" ? ␅
+TD8522079 ␆A_A_E ~ G
+TD135 #3 A____ ~EG -ILNORS  📋 "flare" ? A_A_E ~ G
+TD334 attempt 2 FLARE n n Y n Y
+TD218 #5 SL_E_ -AGINOR  📋 "flare" ? ␅
+TD6676775 ␆SL_E_ ~ E
+TD158 #5 SL_E_ -AGINOR  📋 "flare" ? SL_E_ ~ E
+TD253 attempt 4 FLARE n Y n n m
+TD322 ? ␅
+TD393203 ␆
+TD70 ? 
+TD89 question done
+TD182 > ␅
+TD29418777 ␆*
+TD94 > *
+TD2331089 questioning: ["blare", "#1"]
+TD226 #1 _LARE -FGINOS  📋 "blare" ? ␅
+TD4429551 ␄
+TD165 question done
+TD227 > ␅
+TD2934783 ␆* 2
+TD61 > * 2
+TD440033 questioning: ["redux", "#2"]
+TD268 #1 _LARE -FGINOS  📋 "redux" ? ␅
+TD6547991 ␆.
+TD85 #1 _LARE -FGINOS  📋 "redux" ? .
+TD228 attempt 0 REDUX n n n n n
+TD93 #2 RE___ -AEFGILNORS  📋 "redux" ? ␅
+TD1117348 ␆/it
+TD57 #2 RE___ -AEFGILNORS  📋 "redux" ? /it
+TD207 attempt 1 REDUX Y Y Y Y Y
+TD51 #3 A_A_E ~G -FILNORS  📋 "redux" ? ␅
+TD5416717 ␆.
+TD126 #3 A_A_E ~G -FILNORS  📋 "redux" ? .
+TD362 attempt 2 REDUX n n n n n
+TD165 #5 SL_E_ -AFGINOR  📋 "redux" ? ␅
+TD6074960 ␆SL_E_ ~ E
+TD116 #5 SL_E_ -AFGINOR  📋 "redux" ? SL_E_ ~ E
+TD291 attempt 4 REDUX n m n n n
+TD422 ? ␅
+TD415122 ␆
+TD61 ? 
+TD70 question done
+TD155 > ␅
+TD5252141 ␆*
+TD117 > *
+TD2507006 questioning: ["blare", "#1"]
+TD231 #1 _LARE -DEFGINORSUX  📋 "blare" ? ␅
+TD871901 ␄
+TD123 question done
+TD246 > ␅
+TD1260264 ␆* 5
+TD67 > * 5
+TD521064 questioning: ["sleet", "#5"]
+TD200 #1 _LARE -DEFGINORSUX  📋 "sleet" ? ␅
+TD5614341 ␆.
+TD120 #1 _LARE -DEFGINORSUX  📋 "sleet" ? .
+TD1566 attempt 0 SLEET n Y n n n
+TD259 #3 A_A_E ~G -DEFILNORSUX  📋 "sleet" ? ␅
+TD2304389 ␆.
+TD79 #3 A_A_E ~G -DEFILNORSUX  📋 "sleet" ? .
+TD180 attempt 2 SLEET n n n n n
+TD75 #5 SL_E_ -ADFGINORUX  📋 "sleet" ? ␅
+TD643474 ␆/it
+TD103 #5 SL_E_ -ADFGINORUX  📋 "sleet" ? /it
+TD192 attempt 4 SLEET Y Y Y Y Y
+TD157 ? ␅
+TD224887 ␆
+TD61 ? 
+TD65 question done
+TD165 > ␅
+TD1558922 ␆* 3
+TD59 > * 3
+TD548319 questioning: ["agape", "#3"]
+TD247 #1 _LARE -DEFGINORSTUX  📋 "agape" ? ␅
+TD9705021 ␆.
+TD85 #1 _LARE -DEFGINORSTUX  📋 "agape" ? .
+TD224 attempt 0 AGAPE n n Y n Y
+TD95 #3 A_A_E ~G -DEFILNORSTUX  📋 "agape" ? ␅
+TD1234604 ␆/it
+TD102 #3 A_A_E ~G -DEFILNORSTUX  📋 "agape" ? /it
+TD242 attempt 2 AGAPE Y Y Y Y Y
+TD228 ? ␅
+TD649965 ␆
+TD118 ? 
+TD137 question done
+TD405 > ␅
+TD10736639 ␆*
+TD86 > *
+TD1398091 questioning: ["blare", "#1"]
+TD260 #1 _LARE -DFGINOPRSTUX  📋 "blare" ? ␅
+TD1461789 ␆/it
+TD67 #1 _LARE -DFGINOPRSTUX  📋 "blare" ? /it
+TD147 attempt 0 BLARE Y Y Y Y Y
+TD145 ? ␅
+TD309682 ␆
+TD63 ? 
+TD62 question done
+TD21775 📋> ␅
+TD7744383 ␆
+TD107 📋> 
+TD11 📋> ␅
+TD412363 ␆
+TD61 📋> 
+TD7 📋> ␅
+TD6966617 ␄
+TD158 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\n"}
+TD594 📋> ␅
+TD87332119 ␆squareword.org 1764: 8 guesses
+TD97 📋> squareword.org 1764: 8 guesses
+TD17 📋> ␅
+TD40 ␆
+TD9 📋> 
+TD8 📋> ␅
+TD19 ␆🟨🟩🟩🟩🟩
+TD7 📋> 🟨🟩🟩🟩🟩
+TD6 📋> ␅
+TD16 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD6 📋> ␅
+TD16 ␆🟩🟨🟩🟨🟩
+TD6 📋> 🟩🟨🟩🟨🟩
+TD6 📋> ␅
+TD14 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD7 📋> ␅
+TD14 ␆🟩🟩🟨🟩🟨
+TD7 📋> 🟩🟩🟨🟩🟨
+TD6 📋> ␅
+TD14 ␆
+TD7 📋> 
+TD6 📋> ␅
+TD15 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD25 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD7 📋> ␅
+TD146186 ␆#squareword #squareword1764
+TD64 📋> #squareword #squareword1764
+TD7 📋> ␅
+TD481541 ␄
+TD116 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1764: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1764"}
+TD318 result: "squareword.org 1764: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1764"
+TD53 📆 2026-11-30 ? ␅
+TD423543 ␆
+TD95 📆 2026-11-30 ? 
