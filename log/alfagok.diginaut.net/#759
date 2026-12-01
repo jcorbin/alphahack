@@ -1,0 +1,98 @@
+T28.122929144999944 now: 2026-12-01T09:22:00EST
+TD187 site: alfagok.diginaut.net
+TD341943 loaded 399410 words from opentaal-wordlist.txt 12e5fb5e3c73840b583b30016926d1f63a75e9bf1652a3a6634b2ba7c49ad7be (1442 words excluded) asof 4173658edf99e3c961a8ab03a36a32ac9a7c79dc
+TD82  ...␅
+TD3959397 ␆
+TD82  ...
+TD209 [0 : 199623 : 399410] lijk? ␅
+TD3232897 ␆b
+TD56 [0 : 199623 : 399410] lijk? b
+TD183 progress: -1 199623 lijk
+TD64 [0 : 99672 : 199623] ex? ␅
+TD1526387 ␆b
+TD80 [0 : 99672 : 199623] ex? b
+TD99 progress: -1 99672 ex
+TD94 [0 : 49802 : 99672] boks? ␅
+TD1494338 ␆b
+TD93 [0 : 49802 : 99672] boks? b
+TD104 progress: -1 49802 boks
+TD103 [0 : 24874 : 49802] bad? ␅
+TD1438629 ␆a
+TD81 [0 : 24874 : 49802] bad? a
+TD95 progress: 1 24874 bad
+TD123 [24875 : 37335 : 49802] beschermen? ␅
+TD1335436 ␆a
+TD62 [24875 : 37335 : 49802] beschermen? a
+TD70 progress: 1 37335 beschermen
+TD68 [37336 : 43024 : 49802] bij? ␅
+TD1441750 ␆a
+TD93 [37336 : 43024 : 49802] bij? a
+TD123 progress: 1 43024 bij
+TD168 [43025 : 46411 : 49802] blief? ␅
+TD1612198 ␆b
+TD128 [43025 : 46411 : 49802] blief? b
+TD139 progress: -1 46411 blief
+TD161 [43025 : 44540 : 46411] binnen? ␅
+TD1541054 ␆b
+TD59 [43025 : 44540 : 46411] binnen? b
+TD65 progress: -1 44540 binnen
+TD106 [43025 : 43782 : 44540] bijplaats? ␅
+TD1565766 ␆a
+TD64 [43025 : 43782 : 44540] bijplaats? a
+TD72 progress: 1 43782 bijplaats
+TD179 [43783 : 44161 : 44540] bijvrouw? ␅
+TD1442219 ␆a
+TD83 [43783 : 44161 : 44540] bijvrouw? a
+TD95 progress: 1 44161 bijvrouw
+TD105 [44162 : 44324 : 44540] biljart? ␅
+TD2267806 ␆b
+TD138 [44162 : 44324 : 44540] biljart? b
+TD111 progress: -1 44324 biljart
+TD155 [44162 : 44241 : 44324] bijzon? ␅
+TD1442618 ␆a
+TD138 [44162 : 44241 : 44324] bijzon? a
+TD153 progress: 1 44241 bijzon
+TD162 [44242 : 44253 : 44324] bik? ␅
+TD2121215 ␆b
+TD101 [44242 : 44253 : 44324] bik? b
+TD109 progress: -1 44253 bik
+TD263 [44242 : 44247 : 44253] bijzonderheid? ␅
+TD1576153 ␆b
+TD152 [44242 : 44247 : 44253] bijzonderheid? b
+TD133 progress: -1 44247 bijzonderheid
+TD250 [44242 : 44244 : 44247] bijzonderders? ␅
+TD1681780 ␆b
+TD94 [44242 : 44244 : 44247] bijzonderders? b
+TD108 progress: -1 44244 bijzonderders
+TD232 [44242 : 44243 : 44244] bijzonderder? ␅
+TD1490156 ␆b
+TD136 [44242 : 44243 : 44244] bijzonderder? b
+TD320 progress: -1 44243 bijzonderder
+TD183 [44242 : 44242 : 44243] bijzonder? ␅
+TD1665938 ␆it
+TD69 [44242 : 44242 : 44243] bijzonder? it
+TD59 progress: 0 44242 bijzonder
+TD12 [44242 : 44242 : 44243] <Done>.
+TD57 📋> ␅
+TD2539689 ␆🧩 Puzzel #759
+TD137 📋> 🧩 Puzzel #759
+TD25 📋> ␅
+TD83 ␆🤔 17 gokken
+TD10 📋> 🤔 17 gokken
+TD10 📋> ␅
+TD19 ␆⏱️ 26s
+TD9 📋> ⏱️ 26s
+TD9 📋> ␅
+TD166622 ␆🔗 alfagok.diginaut.net
+TD80 📋> 🔗 alfagok.diginaut.net
+TD14 📋> ␅
+TD187141 ␄
+TD175 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzel #759\n\ud83e\udd14 17 gokken\n\u23f1\ufe0f 26s\n\ud83d\udd17 alfagok.diginaut.net"}
+TD891 result: "\ud83e\udde9 Puzzel #759\n\ud83e\udd14 17 gokken\n\u23f1\ufe0f 26s\n\ud83d\udd17 alfagok.diginaut.net"
+TD26 result puzzle: 759
+TD13 result guesses: 17
+TD9 result time: 26s
+TD9 result link: alfagok.diginaut.net
+TD96 📆 2026-12-01 ? ␅
+TD446407 ␆
+TD113 📆 2026-12-01 ? 
