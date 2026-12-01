@@ -1,0 +1,158 @@
+T2696.3977797629996 now: 2026-12-01T10:06:29EST
+TD75 site: https://www.merriam-webster.com/games/quordle/#/
+TD10 wordlist: nwl2023.txt
+TD3 num_words: 4
+TD100  ...␅
+TD527912 ␆
+TD60  ...
+TD349615 > ␅
+TD12084703 ␆*
+TD99 > *
+TD44584 ? ␅
+TD1081199 ␆1
+TD59 ? 1
+TD103 questioning: aures
+TD107 Classic #1 _____? ␅
+TD3121300 ␆MnMnn
+TD55 Classic #1 _____? MnMnn
+TD208 attempt: 0 AURES m n m n n
+TD49 Classic #2 _____? ␅
+TD2484372 ␆MnnMn
+TD61 Classic #2 _____? MnnMn
+TD130 attempt: 1 AURES m n n m n
+TD58 Classic #3 _____? ␅
+TD1621296 ␆MnnnM
+TD55 Classic #3 _____? MnnnM
+TD105 attempt: 2 AURES m n n n m
+TD48 Classic #4 _____? ␅
+TD1418427 ␆Mnnnn
+TD53 Classic #4 _____? Mnnnn
+TD103 attempt: 3 AURES m n n n n
+TD409914 > ␅
+TD1043786 ␆*
+TD89 > *
+TD4182 ? ␅
+TD3834469 ␆9
+TD79 ? 9
+TD156 questioning: clank
+TD171 Classic #1 _____ ~AR -ESU? ␅
+TD3698820 ␆MnYnn
+TD61 Classic #1 _____ ~AR -ESU? MnYnn
+TD107 attempt: 0 CLANK m n Y n n
+TD50 Classic #2 _____ ~AE -RSU? ␅
+TD1249076 ␆nnMnn
+TD58 Classic #2 _____ ~AE -RSU? nnMnn
+TD113 attempt: 1 CLANK n n m n n
+TD52 Classic #3 _____ ~AS -ERU? ␅
+TD1373051 ␆nnYnM
+TD82 Classic #3 _____ ~AS -ERU? nnYnM
+TD165 attempt: 2 CLANK n n Y n m
+TD53 Classic #4 _____ ~A -ERSU? ␅
+TD1367246 ␆nnMMn
+TD72 Classic #4 _____ ~A -ERSU? nnMMn
+TD104 attempt: 3 CLANK n n m m n
+TD383817 > ␅
+TD744874 ␆*
+TD105 > *
+TD770 ? ␅
+TD1572506 ␆2
+TD62 ? 2
+TD85 questioning: shaky
+TD87 Classic #1 __A__ ~CR -EKLNSU? ␅
+TD3196911 ␆nMYnn
+TD57 Classic #1 __A__ ~CR -EKLNSU? nMYnn
+TD111 attempt: 0 SHAKY n m Y n n
+TD57 Classic #2 _____ ~AE -CKLNRSU? ␅
+TD1285818 ␆nnMnn
+TD52 Classic #2 _____ ~AE -CKLNRSU? nnMnn
+TD110 attempt: 1 SHAKY n n m n n
+TD53 Classic #3 __A__ ~KS -CELNRU? ␅
+TD1982676 ␆YYYYY
+TD53 Classic #3 __A__ ~KS -CELNRU? YYYYY
+TD102 attempt: 2 SHAKY Y Y Y Y Y
+TD49 Classic #4 _____ ~AN -CEKLRSU? ␅
+TD1248727 ␆nnMnn
+TD91 Classic #4 _____ ~AN -CEKLRSU? nnMnn
+TD159 attempt: 3 SHAKY n n m n n
+TD355203 > ␅
+TD714110 ␆*
+TD111 > *
+TD957 ? ␅
+TD3174844 ␆2
+TD53 ? 2
+TD89 questioning: roach
+TD86 Classic #1 __A__ ~CHR -EKLNSUY? ␅
+TD2865767 ␆YYYYY
+TD55 Classic #1 __A__ ~CHR -EKLNSUY? YYYYY
+TD103 attempt: 0 ROACH Y Y Y Y Y
+TD57 Classic #2 _____ ~AE -CHKLNRSUY? ␅
+TD1104090 ␆nnMnn
+TD103 Classic #2 _____ ~AE -CHKLNRSUY? nnMnn
+TD200 attempt: 1 ROACH n n m n n
+TD82 Classic #4 _____ ~AN -CEHKLRSUY? ␅
+TD1155034 ␆nnMnn
+TD53 Classic #4 _____ ~AN -CEHKLRSUY? nnMnn
+TD101 attempt: 3 ROACH n n m n n
+TD181446 > ␅
+TD327131 ␆*
+TD84 > *
+TD751 ? ␅
+TD1085577 ␆1
+TD65 ? 1
+TD91 questioning: pinta
+TD85 Classic #2 _____ ~AE -CHKLNORSUY? ␅
+TD3738555 ␆nMnnM
+TD106 Classic #2 _____ ~AE -CHKLNORSUY? nMnnM
+TD154 attempt: 1 PINTA n m n n m
+TD79 Classic #4 _____ ~AN -CEHKLORSUY? ␅
+TD2509787 ␆nnYnY
+TD70 Classic #4 _____ ~AN -CEHKLORSUY? nnYnY
+TD113 attempt: 3 PINTA n n Y n Y
+TD218512 > ␅
+TD778120 ␆*
+TD84 > *
+TD417 ? ␅
+TD4996685 ␆3
+TD88 ? 3
+TD114 questioning: manga
+TD115 Classic #2 _____ ~AEI -CHKLNOPRSTUY? ␅
+TD3803305 ␆YYnnn
+TD77 Classic #2 _____ ~AEI -CHKLNOPRSTUY? YYnnn
+TD212 attempt: 1 MANGA Y Y n n n
+TD105 Classic #4 __N_A -CEHIKLOPRSTUY? ␅
+TD1573211 ␆YYYYY
+TD48 Classic #4 __N_A -CEHIKLOPRSTUY? YYYYY
+TD97 attempt: 3 MANGA Y Y Y Y Y
+TD78470 > ␅
+TD702464 ␆*
+TD53 > *
+TD267 ? ␅
+TD4037384 ␆1
+TD110 ? 1
+TD196 questioning: maize
+TD199 Classic #2 MA___ ~EI -CGHKLNOPRSTUY? ␅
+TD3578737 ␆YYYYY
+TD196 Classic #2 MA___ ~EI -CGHKLNOPRSTUY? YYYYY
+TD156 attempt: 1 MAIZE Y Y Y Y Y
+TD46 📋> ␅
+TD3796031 ␆🙂 Daily Quordle 1772
+TD89 📋> 🙂 Daily Quordle 1772
+TD7 📋> ␅
+TD33 ␆4️⃣7️⃣
+TD4 📋> 4️⃣7️⃣
+TD3 📋> ␅
+TD7 ␆3️⃣6️⃣
+TD3 📋> 3️⃣6️⃣
+TD2 📋> ␅
+TD7 ␆m-w.com/games/quordle/
+TD3 📋> m-w.com/games/quordle/
+TD3 📋> ␅
+TD58696 ␆
+TD93 📋> 
+TD7 📋> ␅
+TD169187 ␄
+TD99 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1772\n4\ufe0f\u20e37\ufe0f\u20e3\n3\ufe0f\u20e36\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD890 result: "\ud83d\ude42 Daily Quordle 1772\n4\ufe0f\u20e37\ufe0f\u20e3\n3\ufe0f\u20e36\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD60 📆 2026-12-01 ? ␅
+TD367640 ␆
+TD53 📆 2026-12-01 ? 
