@@ -1,0 +1,224 @@
+T3145.623542778001 now: 2026-12-01T10:13:58EST
+TD93 site: squareword.org
+TD21 wordlist: nwl2023.txt
+TD29  ...␅
+TD390330 ␆
+TD108  ...
+TD73 🧩  ? ␅
+TD1874075 ␆
+TD259 🧩  ? 
+TD299  ...␅
+TD4729091 ␆
+TD64  ...
+TD36 🧩  ? ␅
+TD5046188 ␆#1765
+TD79 🧩  ? #1765
+TD240 puzzle_id: #1765
+TD298 > ␅
+TD1912791 ␆*
+TD53 > *
+TD184940 try? ␅
+TD682670 ␆1
+TD109 try? 1
+TD326 questioning: ["neats", "#5"]
+TD351 #1 <IndexError>  📋 "neats" ? ␅
+TD6072380 ␆_____ ~ EAT
+TD112 #1 <IndexError>  📋 "neats" ? _____ ~ EAT
+TD662 attempt 0 NEATS n m m m n
+TD95 #2 <IndexError>  📋 "neats" ? ␅
+TD1968153 ␆_____ ~ E
+TD379 #2 <IndexError>  📋 "neats" ? _____ ~ E
+TD656 attempt 1 NEATS n m n n n
+TD228 #3 <IndexError>  📋 "neats" ? ␅
+TD1818096 ␆_____ ~ NT
+TD117 #3 <IndexError>  📋 "neats" ? _____ ~ NT
+TD258 attempt 2 NEATS m n n m n
+TD122 #4 <IndexError>  📋 "neats" ? ␅
+TD2042083 ␆_____ ~ E
+TD72 #4 <IndexError>  📋 "neats" ? _____ ~ E
+TD197 attempt 3 NEATS n m n n n
+TD101 #5 <IndexError>  📋 "neats" ? ␅
+TD1979528 ␆___TS ~ A
+TD87 #5 <IndexError>  📋 "neats" ? ___TS ~ A
+TD176 attempt 4 NEATS n n m Y Y
+TD214 ? ␅
+TD347504 ␆
+TD114 ? 
+TD219 question done
+TD359 > ␅
+TD1109947 ␆* 4
+TD107 > * 4
+TD253212 try? ␅
+TD1291979 ␆1
+TD90 try? 1
+TD319 questioning: ["oiled", "#4"]
+TD412 #1 _____ ~AET -NS  📋 "oiled" ? ␅
+TD4856222 ␆___ED ~ AT
+TD127 #1 _____ ~AET -NS  📋 "oiled" ? ___ED ~ AT
+TD272 attempt 0 OILED n n n Y Y
+TD185 #2 _____ ~E -ANST  📋 "oiled" ? ␅
+TD3220522 ␆_____ ~ ELD
+TD116 #2 _____ ~E -ANST  📋 "oiled" ? _____ ~ ELD
+TD294 attempt 1 OILED n n m m m
+TD277 #3 _____ ~NT -AES  📋 "oiled" ? ␅
+TD3656686 ␆_____ ~ NTOI
+TD121 #3 _____ ~NT -AES  📋 "oiled" ? _____ ~ NTOI
+TD267 attempt 2 OILED m m n n n
+TD173 #4 _____ ~E -ANST  📋 "oiled" ? ␅
+TD1325663 ␆.
+TD129 #4 _____ ~E -ANST  📋 "oiled" ? .
+TD267 attempt 3 OILED n n n m n
+TD75 #5 ___TS ~A -EN  📋 "oiled" ? ␅
+TD1411300 ␆.
+TD128 #5 ___TS ~A -EN  📋 "oiled" ? .
+TD284 attempt 4 OILED n n n n n
+TD289 ? ␅
+TD171577 ␆
+TD94 ? 
+TD86 question done
+TD221 > ␅
+TD543035 ␆*
+TD124 > *
+TD641861 try? ␅
+TD2941948 ␆2
+TD54 try? 2
+TD143 questioning: ["elude", "#2"]
+TD819 #1 ___ED ~AT -ILNOS  📋 "elude" ? ␅
+TD3413615 ␆.
+TD112 #1 ___ED ~AT -ILNOS  📋 "elude" ? .
+TD305 attempt 0 ELUDE n n n n n
+TD116 #2 _____ ~DEL -AINOST  📋 "elude" ? ␅
+TD673543 ␆/it
+TD59 #2 _____ ~DEL -AINOST  📋 "elude" ? /it
+TD125 attempt 1 ELUDE Y Y Y Y Y
+TD47 #3 _____ ~INOT -ADELS  📋 "elude" ? ␅
+TD1193359 ␆.
+TD116 #3 _____ ~INOT -ADELS  📋 "elude" ? .
+TD265 attempt 2 ELUDE n n n n n
+TD106 #4 _____ ~E -ADILNOST  📋 "elude" ? ␅
+TD943275 ␆.
+TD100 #4 _____ ~E -ADILNOST  📋 "elude" ? .
+TD277 attempt 3 ELUDE m n n n m
+TD149 #5 ___TS ~A -DEILNO  📋 "elude" ? ␅
+TD841460 ␆.
+TD110 #5 ___TS ~A -DEILNO  📋 "elude" ? .
+TD276 attempt 4 ELUDE n n n n n
+TD350 ? ␅
+TD157793 ␆
+TD112 ? 
+TD88 question done
+TD197 > ␅
+TD440010 ␆*
+TD107 > *
+TD728963 try? ␅
+TD3010416 ␆1
+TD75 try? 1
+TD225 questioning: ["tonic", "#3"]
+TD311 #1 ___ED ~AT -DEILNOSU  📋 "tonic" ? ␅
+TD3422321 ␆.
+TD108 #1 ___ED ~AT -DEILNOSU  📋 "tonic" ? .
+TD186 attempt 0 TONIC m n n n n
+TD68 #3 _____ ~INOT -ADELSU  📋 "tonic" ? ␅
+TD660491 ␆/it
+TD85 #3 _____ ~INOT -ADELSU  📋 "tonic" ? /it
+TD256 attempt 2 TONIC Y Y Y Y Y
+TD108 #4 _____ ~E -ADILNOSTU  📋 "tonic" ? ␅
+TD3214542 ␆_____ ~ EC
+TD86 #4 _____ ~E -ADILNOSTU  📋 "tonic" ? _____ ~ EC
+TD268 attempt 3 TONIC n n n n m
+TD145 #5 ___TS ~A -DEILNOU  📋 "tonic" ? ␅
+TD717943 ␆.
+TD57 #5 ___TS ~A -DEILNOU  📋 "tonic" ? .
+TD145 attempt 4 TONIC n n n n n
+TD185 ? ␅
+TD172757 ␆
+TD70 ? 
+TD66 question done
+TD198 > ␅
+TD465618 ␆*
+TD94 > *
+TD1029018 questioning: ["check", "#4"]
+TD174 #1 ___ED ~AT -CDEILNOSU  📋 "check" ? ␅
+TD3684001 ␆.
+TD94 #1 ___ED ~AT -CDEILNOSU  📋 "check" ? .
+TD250 attempt 0 CHECK n n n n n
+TD88 #4 _____ ~CE -ADILNOSTU  📋 "check" ? ␅
+TD649500 ␆/it
+TD54 #4 _____ ~CE -ADILNOSTU  📋 "check" ? /it
+TD195 attempt 3 CHECK Y Y Y Y Y
+TD127 #5 ___TS ~A -CDEILNOTU  📋 "check" ? ␅
+TD366498 ␆
+TD100 #5 ___TS ~A -CDEILNOTU  📋 "check" ? 
+TD231 #5 ___TS ~A -CDEILNOTU  ? ␅
+TD4022192 ␆___TS ~ AH
+TD111 #5 ___TS ~A -CDEILNOTU  ? ___TS ~ AH
+TD275 attempt 4 CHECK n m n n n
+TD401 ? ␅
+TD271500 ␆
+TD64 ? 
+TD65 question done
+TD139 > ␅
+TD505104 ␆*
+TD69 > *
+TD1284077 questioning: ["harts", "#5"]
+TD168 #1 ___ED ~AT -CDEHIKLNOSU  📋 "harts" ? ␅
+TD4494230 ␆_A_ED ~ T
+TD77 #1 ___ED ~AT -CDEHIKLNOSU  📋 "harts" ? _A_ED ~ T
+TD230 attempt 0 HARTS n Y n m n
+TD142 #5 ___TS ~AH -CDEIKLNOTU  📋 "harts" ? ␅
+TD669600 ␆/it
+TD109 #5 ___TS ~AH -CDEIKLNOTU  📋 "harts" ? /it
+TD290 attempt 4 HARTS Y Y Y Y Y
+TD444 ? ␅
+TD269737 ␆
+TD125 ? 
+TD114 question done
+TD306 > ␅
+TD570766 ␆*
+TD88 > *
+TD853882 questioning: ["fated", "#1"]
+TD160 #1 _A_ED ~T -CDEHIKLNORSU  📋 "fated" ? ␅
+TD2533171 ␆/it
+TD56 #1 _A_ED ~T -CDEHIKLNORSU  📋 "fated" ? /it
+TD136 attempt 0 FATED Y Y Y Y Y
+TD150 ? ␅
+TD369230 ␆
+TD82 ? 
+TD56 question done
+TD21163 📋> ␅
+TD5522678 ␆squareword.org 1765: 7 guesses
+TD59 📋> squareword.org 1765: 7 guesses
+TD5 📋> ␅
+TD23 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD7 ␆🟨🟨🟨🟩🟩
+TD2 📋> 🟨🟨🟨🟩🟩
+TD2 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆🟨🟨🟨🟩🟩
+TD1 📋> 🟨🟨🟨🟩🟩
+TD2 📋> ␅
+TD5 ␆
+TD1 📋> 
+TD1 📋> ␅
+TD5 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD116281 ␆#squareword #squareword1765
+TD54 📋> #squareword #squareword1765
+TD5 📋> ␅
+TD166341 ␄
+TD151 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1765: 7 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1765"}
+TD788 result: "squareword.org 1765: 7 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1765"
+TD69 📆 2026-12-01 ? ␅
+TD635015 ␆
+TD76 📆 2026-12-01 ? 
