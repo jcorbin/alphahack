@@ -1,0 +1,80 @@
+T1439.5511616440053 now: 2026-12-02T08:56:02EST
+TD158 site: alphaguess.com
+TD151648 loaded 196501 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (103 words excluded) asof 02c48e2ee46dec563a00a3f36ac9398c5b63eda2
+TD97  ...␅
+TD2198420 ␆
+TD56  ...
+TD88 [0 : 98136 : 196501] mac? ␅
+TD166893 ␆
+TD79 [0 : 98136 : 196501] mac? 
+TD98 [0 : 98136 : 196501] mac? ␅
+TD3295147 ␆
+TD115 [0 : 98136 : 196501] mac? 
+TD163 [0 : 98136 : 196501] mac? ␅
+TD5335794 ␆a
+TD136 [0 : 98136 : 196501] mac? a
+TD160 progress: 1 98136 mac
+TD150 [98137 : 147297 : 196501] rho? ␅
+TD1906726 ␆b
+TD95 [98137 : 147297 : 196501] rho? b
+TD133 progress: -1 147297 rho
+TD140 [98137 : 122712 : 147297] parol? ␅
+TD1722438 ␆b
+TD94 [98137 : 122712 : 147297] parol? b
+TD106 progress: -1 122712 parol
+TD158 [98137 : 109918 : 122712] ne? ␅
+TD1652239 ␆a
+TD137 [98137 : 109918 : 122712] ne? a
+TD181 progress: 1 109918 ne
+TD141 [109919 : 116312 : 122712] orb? ␅
+TD2579449 ␆b
+TD130 [109919 : 116312 : 122712] orb? b
+TD137 progress: -1 116312 orb
+TD306 [109919 : 111468 : 116312] no? ␅
+TD1529669 ␆a
+TD213 [109919 : 111468 : 116312] no? a
+TD107 progress: 1 111468 no
+TD89 [111469 : 113831 : 116312] nu? ␅
+TD1823240 ␆a
+TD53 [111469 : 113831 : 116312] nu? a
+TD54 progress: 1 113831 nu
+TD54 [113832 : 115061 : 116312] odor? ␅
+TD1732271 ␆a
+TD81 [113832 : 115061 : 116312] odor? a
+TD90 progress: 1 115061 odor
+TD110 [115062 : 115663 : 116312] on? ␅
+TD3302089 ␆b
+TD71 [115062 : 115663 : 116312] on? b
+TD75 progress: -1 115663 on
+TD119 [115062 : 115332 : 115663] oil? ␅
+TD1807541 ␆b
+TD70 [115062 : 115332 : 115663] oil? b
+TD69 progress: -1 115332 oil
+TD81 [115062 : 115191 : 115332] office? ␅
+TD2866758 ␆it
+TD70 [115062 : 115191 : 115332] office? it
+TD61 progress: 0 115191 office
+TD14 [115062 : 115191 : 115332] <Done>.
+TD46 📋> ␅
+TD3586058 ␆🧩 Puzzle #1227
+TD86 📋> 🧩 Puzzle #1227
+TD8 📋> ␅
+TD32 ␆🤔 11 guesses
+TD3 📋> 🤔 11 guesses
+TD2 📋> ␅
+TD4 ␆⏱️ 23s
+TD2 📋> ⏱️ 23s
+TD2 📋> ␅
+TD112342 ␆🔗 alphaguess.com/1227
+TD64 📋> 🔗 alphaguess.com/1227
+TD5 📋> ␅
+TD161687 ␄
+TD128 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1227\n\ud83e\udd14 11 guesses\n\u23f1\ufe0f 23s\n\ud83d\udd17 alphaguess.com/1227"}
+TD86 result: "\ud83e\udde9 Puzzle #1227\n\ud83e\udd14 11 guesses\n\u23f1\ufe0f 23s\n\ud83d\udd17 alphaguess.com/1227"
+TD10 result puzzle: 1227
+TD3 result guesses: 11
+TD3 result time: 23s
+TD2 result link: alphaguess.com/1227
+TD84 📆 2026-12-02 ? ␅
+TD211867 ␆
+TD55 📆 2026-12-02 ? 
