@@ -1,0 +1,149 @@
+T1796.4823714780068 now: 2026-12-02T09:01:59EST
+TD113 site: https://www.merriam-webster.com/games/quordle/#/
+TD20 wordlist: nwl2023.txt
+TD4 num_words: 4
+TD110  ...␅
+TD535678 ␆
+TD101  ...
+TD343741 > ␅
+TD8595847 ␆*
+TD112 > *
+TD44313 ? ␅
+TD689099 ␆1
+TD59 ? 1
+TD94 questioning: seral
+TD97 Classic #1 _____? ␅
+TD3050924 ␆nnMMn
+TD74 Classic #1 _____? nnMMn
+TD243 attempt: 0 SERAL n n m m n
+TD60 Classic #2 _____? ␅
+TD1917525 ␆MnnMn
+TD49 Classic #2 _____? MnnMn
+TD127 attempt: 1 SERAL m n n m n
+TD48 Classic #3 _____? ␅
+TD1715717 ␆YMYnn
+TD57 Classic #3 _____? YMYnn
+TD117 attempt: 2 SERAL Y m Y n n
+TD48 Classic #4 _____? ␅
+TD1188613 ␆nnnnM
+TD110 Classic #4 _____? nnnnM
+TD271 attempt: 3 SERAL n n n n m
+TD413350 > ␅
+TD465122 ␆*
+TD54 > *
+TD1483 ? ␅
+TD1141810 ␆1
+TD53 ? 1
+TD97 questioning: wants
+TD88 Classic #1 _____ ~AR -ELS? ␅
+TD2646478 ␆nYnnn
+TD59 Classic #1 _____ ~AR -ELS? nYnnn
+TD118 attempt: 0 WANTS n Y n n n
+TD60 Classic #2 _____ ~AS -ELR? ␅
+TD1839309 ␆nMnYM
+TD61 Classic #2 _____ ~AS -ELR? nMnYM
+TD136 attempt: 1 WANTS n m n Y m
+TD65 Classic #3 S_R__ ~E -AL? ␅
+TD1597853 ␆nnnnM
+TD52 Classic #3 S_R__ ~E -AL? nnnnM
+TD109 attempt: 2 WANTS n n n n m
+TD52 Classic #4 _____ ~L -AERS? ␅
+TD1144819 ␆nnnnn
+TD53 Classic #4 _____ ~L -AERS? nnnnn
+TD110 attempt: 3 WANTS n n n n n
+TD394911 > ␅
+TD773742 ␆*
+TD111 > *
+TD982 ? ␅
+TD2783148 ␆3
+TD52 ? 3
+TD92 questioning: vista
+TD85 Classic #1 _A___ ~R -ELNSTW? ␅
+TD3827118 ␆YnnnM
+TD64 Classic #1 _A___ ~R -ELNSTW? YnnnM
+TD113 attempt: 0 VISTA Y n n n m
+TD52 Classic #2 ___T_ ~AS -ELNRW? ␅
+TD2294298 ␆YYYYY
+TD56 Classic #2 ___T_ ~AS -ELNRW? YYYYY
+TD113 attempt: 1 VISTA Y Y Y Y Y
+TD59 Classic #3 S_R__ ~E -ALNTW? ␅
+TD1324918 ␆nnMnn
+TD80 Classic #3 S_R__ ~E -ALNTW? nnMnn
+TD210 attempt: 2 VISTA n n m n n
+TD107 Classic #4 _____ ~L -AENRSTW? ␅
+TD1323400 ␆nMnnn
+TD54 Classic #4 _____ ~L -AENRSTW? nMnnn
+TD111 attempt: 3 VISTA n m n n n
+TD270161 > ␅
+TD1175926 ␆*
+TD54 > *
+TD197 questioning: vapor
+TD68 Classic #1 VA___ ~R -EILNSTW? ␅
+TD3526480 ␆YYYYY
+TD105 Classic #1 VA___ ~R -EILNSTW? YYYYY
+TD242 attempt: 0 VAPOR Y Y Y Y Y
+TD134 Classic #3 S_R__ ~E -AILNTVW? ␅
+TD1369901 ␆nnnnM
+TD123 Classic #3 S_R__ ~E -AILNTVW? nnnnM
+TD331 attempt: 2 VAPOR n n n n m
+TD174 Classic #4 _____ ~IL -AENRSTVW? ␅
+TD1804825 ␆nnnMn
+TD112 Classic #4 _____ ~IL -AENRSTVW? nnnMn
+TD261 attempt: 3 VAPOR n n n m n
+TD238203 > ␅
+TD631763 ␆*
+TD57 > *
+TD295 ? ␅
+TD2708254 ␆1
+TD78 ? 1
+TD144 questioning: shred
+TD162 Classic #3 S_R__ ~E -AILNOPTVW? ␅
+TD3455485 ␆YnYMn
+TD82 Classic #3 S_R__ ~E -AILNOPTVW? YnYMn
+TD162 attempt: 2 SHRED Y n Y m n
+TD76 Classic #4 _____ ~ILO -AENPRSTVW? ␅
+TD1557000 ␆nnnnn
+TD104 Classic #4 _____ ~ILO -AENPRSTVW? nnnnn
+TD222 attempt: 3 SHRED n n n n n
+TD271771 > ␅
+TD527586 ␆*
+TD87 > *
+TD514 questioning: surge
+TD160 Classic #3 S_R__ ~E -ADHILNOPTVW? ␅
+TD2794056 ␆YYYYY
+TD54 Classic #3 S_R__ ~E -ADHILNOPTVW? YYYYY
+TD106 attempt: 2 SURGE Y Y Y Y Y
+TD58 Classic #4 _____ ~ILO -ADEHNPRSTVW? ␅
+TD1074251 ␆nnnMn
+TD83 Classic #4 _____ ~ILO -ADEHNPRSTVW? nnnMn
+TD268 attempt: 3 SURGE n n n m n
+TD174136 > ␅
+TD687755 ␆*
+TD53 > *
+TD187 questioning: logic
+TD71 Classic #4 _____ ~GILO -ADEHNPRSTUVW? ␅
+TD2805815 ␆YYYYY
+TD64 Classic #4 _____ ~GILO -ADEHNPRSTUVW? YYYYY
+TD117 attempt: 3 LOGIC Y Y Y Y Y
+TD65 📋> ␅
+TD19626934 ␆🙂 Daily Quordle 1773
+TD97 📋> 🙂 Daily Quordle 1773
+TD8 📋> ␅
+TD35 ␆4️⃣3️⃣
+TD5 📋> 4️⃣3️⃣
+TD4 📋> ␅
+TD6 ␆6️⃣7️⃣
+TD4 📋> 6️⃣7️⃣
+TD3 📋> ␅
+TD5 ␆m-w.com/games/quordle/
+TD5 📋> m-w.com/games/quordle/
+TD4 📋> ␅
+TD111252 ␆
+TD89 📋> 
+TD16 📋> ␅
+TD227697 ␄
+TD96 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1773\n4\ufe0f\u20e33\ufe0f\u20e3\n6\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD795 result: "\ud83d\ude42 Daily Quordle 1773\n4\ufe0f\u20e33\ufe0f\u20e3\n6\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD74 📆 2026-12-02 ? ␅
+TD301377 ␆
+TD81 📆 2026-12-02 ? 
