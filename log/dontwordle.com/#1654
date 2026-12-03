@@ -1,0 +1,172 @@
+T584.5699880469983 now: 2026-12-03T10:43:38EST
+TD218 site: dontwordle.com
+TD58 wordlist: nwl2023.txt
+TD68  ...␅
+TD583859 ␆
+TD117  ...
+TD131 1> ␅
+TD6783734 ␆
+TD121 1> 
+TD134 1> ␅
+TD4607215 ␆* -bot 10
+TD95 1> * -bot 10
+TD353355 ? ␅
+TD1171186 ␆1
+TD207 ? 1
+TD428 📋 "arise" ? ␅
+TD4093222 ␆nnYnn
+TD115 📋 "arise" ? nnYnn
+TD249 tried: ARISE n n Y n n
+TD240 2> ␅
+TD793544 ␆*
+TD187 2> *
+TD172652 ? ␅
+TD1783749 ␆2
+TD82 ? 2
+TD209 📋 "onion" ? ␅
+TD3963529 ␆nnYnn
+TD111 📋 "onion" ? nnYnn
+TD242 tried: ONION n n Y n n
+TD176 3> ␅
+TD618336 ␆*
+TD134 3> *
+TD172134 ? ␅
+TD13858056 ␄
+TD180 <EOF>
+TD202 3> ␅
+TD850673 ␆undo
+TD222 3> undo
+TD328 undo
+TD286 2> ␅
+TD716898 ␆undo
+TD107 2> undo
+TD306 undo
+TD225 1> ␅
+TD3914063 ␆* 1
+TD112 1> * 1
+TD229369 📋 "boffo" ? ␅
+TD4168898 ␆Mnnnn
+TD122 📋 "boffo" ? Mnnnn
+TD258 tried: BOFFO m n n n n
+TD193 2> ␅
+TD4485248 ␆undo
+TD118 2> undo
+TD151 undo
+TD138 1> ␅
+TD2234654 ␆* 1
+TD83 1> * 1
+TD230261 📋 "hollo" ? ␅
+TD5082753 ␆nnMnn
+TD80 📋 "hollo" ? nnMnn
+TD166 tried: HOLLO n n m n n
+TD179 2> ␅
+TD1738235 ␆undo
+TD116 2> undo
+TD154 undo
+TD169 1> ␅
+TD2694388 ␆* 1
+TD118 1> * 1
+TD210700 📋 "mamma" ? ␅
+TD5589096 ␆nnnYn
+TD197 📋 "mamma" ? nnnYn
+TD295 tried: MAMMA n n n Y n
+TD282 2> ␅
+TD939210 ␆undo
+TD110 2> undo
+TD149 undo
+TD182 1> ␅
+TD2808243 ␆* 1
+TD188 1> * 1
+TD213257 📋 "fuggy" ? ␅
+TD4716547 ␆nnnnn
+TD117 📋 "fuggy" ? nnnnn
+TD239 tried: FUGGY n n n n n
+TD228 2> ␅
+TD521990 ␆*
+TD115 2> *
+TD190296 ? ␅
+TD833480 ␆1
+TD77 ? 1
+TD208 📋 "tests" ? ␅
+TD24058170 ␆nnnnn
+TD139 📋 "tests" ? nnnnn
+TD617 tried: TESTS n n n n n
+TD281 3> ␅
+TD870375 ␆*
+TD111 3> *
+TD164900 ? ␅
+TD1943380 ␆1
+TD118 ? 1
+TD271 📋 "wanna" ? ␅
+TD3978389 ␆nnnnn
+TD113 📋 "wanna" ? nnnnn
+TD216 tried: WANNA n n n n n
+TD183 4> ␅
+TD1006693 ␆*
+TD81 4> *
+TD170659 ? ␅
+TD1039635 ␆1
+TD110 ? 1
+TD267 📋 "cooch" ? ␅
+TD5339207 ␆Ynnnn
+TD114 📋 "cooch" ? Ynnnn
+TD224 tried: COOCH Y n n n n
+TD239 5> ␅
+TD1604489 ␆*
+TD113 5> *
+TD323618 ? ␅
+TD5394242 ␆1
+TD78 ? 1
+TD190 📋 "cirri" ? ␅
+TD4375355 ␆nMnnn
+TD109 📋 "cirri" ? nMnnn
+TD226 tried: CIRRI n m n n n
+TD242 6> ␅
+TD2466424 ␆*
+TD137 6> *
+TD332004 📋 "climb" ? ␅
+TD673514 ␄
+TD289 <EOF>
+TD296 6> ␅
+TD1494702 ␆/res
+TD137 6> /res
+TD264 📋> ␅
+TD3032929 ␆Don't Wordle 1654 - ELIMINATED
+TD259 📋> Don't Wordle 1654 - ELIMINATED
+TD16 📋> ␅
+TD90 ␆Well technically I didn't Wordle!
+TD8 📋> Well technically I didn't Wordle!
+TD6 📋> ␅
+TD21 ␆⬜⬜⬜⬜⬜7181
+TD8 📋> ⬜⬜⬜⬜⬜7181
+TD5 📋> ␅
+TD11 ␆⬜⬜⬜⬜⬜1065
+TD7 📋> ⬜⬜⬜⬜⬜1065
+TD4 📋> ␅
+TD11 ␆⬜⬜⬜⬜⬜205
+TD6 📋> ⬜⬜⬜⬜⬜205
+TD4 📋> ␅
+TD11 ␆🟩⬜⬜⬜⬜5
+TD6 📋> 🟩⬜⬜⬜⬜5
+TD4 📋> ␅
+TD11 ␆🟩🟨⬜⬜⬜1
+TD5 📋> 🟩🟨⬜⬜⬜1
+TD4 📋> ␅
+TD10 ␆⬛⬛⬛⬛⬛
+TD6 📋> ⬛⬛⬛⬛⬛
+TD4 📋> ␅
+TD9 ␆Undos used: 5
+TD6 📋> Undos used: 5
+TD5 📋> ␅
+TD9 ␆
+TD5 📋> 
+TD4 📋> ␅
+TD9 ␆https://dontwordle.com
+TD6 📋> https://dontwordle.com
+TD5 📋> ␅
+TD198495 ␄
+TD200 pasted: {"subject": "content", "method": "read:must:stdin", "content": "Don't Wordle 1654 - ELIMINATED\nWell technically I didn't Wordle!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c7181\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1065\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c205\n\ud83d\udfe9\u2b1c\u2b1c\u2b1c\u2b1c5\n\ud83d\udfe9\ud83d\udfe8\u2b1c\u2b1c\u2b1c1\n\u2b1b\u2b1b\u2b1b\u2b1b\u2b1b\nUndos used: 5\n\nhttps://dontwordle.com"}
+TD1601 result: "Don't Wordle 1654 - ELIMINATED\nWell technically I didn't Wordle!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c7181\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1065\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c205\n\ud83d\udfe9\u2b1c\u2b1c\u2b1c\u2b1c5\n\ud83d\udfe9\ud83d\udfe8\u2b1c\u2b1c\u2b1c1\n\u2b1b\u2b1b\u2b1b\u2b1b\u2b1b\nUndos used: 5\n\nhttps://dontwordle.com"
+TD154 📆 2026-12-03 ? ␅
+TD373670 ␆
+TD118 📆 2026-12-03 ? 
