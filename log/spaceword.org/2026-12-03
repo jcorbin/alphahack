@@ -1,0 +1,439 @@
+T4113.793114747001 now: 2026-12-03T11:42:27EST
+TD197 site: spaceword.org
+TD43 wordlist: nwl2023.txt
+TD107  ...␅
+TD789480 ␆
+TD83  ...
+TD98 🧩  ? ␅
+TD7356716 ␆daily 2026-12-03
+TD131 🧩  ? daily 2026-12-03
+TD872 puzzle_id: 2026-12-03
+TD45 num letters (default: 21) ? ␅
+TD473854 ␆
+TD78 num letters (default: 21) ? 
+TD131 num_letters: 21
+TD236 letters? ␅
+TD4839746 ␆aaeeeef
+TD77 letters? aaeeeef
+TD249 letters: |AAEEEEF|
+TD183 letters? ␅
+TD2259198 ␆giijoor
+TD94 letters? giijoor
+TD132 letters: |AAEEEEFGIIJOOR|
+TD118 letters? ␅
+TD3466353 ␆sssswyz
+TD79 letters? sssswyz
+TD128 letters: |AAEEEEFGIIJOORSSSSWYZ|
+TD110 letters. ␅
+TD271086 ␆
+TD92 letters. 
+TD166735 [doit:100]> ␅
+TD1336105 ␆/sea -cap 512
+TD78 [doit:100]> /sea -cap 512
+TD65661705 search d9a387 [ 512 cap:512 may:6153 prune:40 done:2 dead:3 ]> ␅
+TD697301243 ␆show done
+TD107 search d9a387 [ 512 cap:512 may:6153 prune:40 done:2 dead:3 ]> show done
+TD2898 search d9a387 [ 512 cap:512 may:6153 prune:40 done:2 dead:3 ]> ␅
+TD2895996 ␆show 1
+TD126 search d9a387 [ 512 cap:512 may:6153 prune:40 done:2 dead:3 ]> show 1
+TD2604 search d9a387 [ 512 cap:512 may:6153 prune:40 done:2 dead:3 ]> ␅
+TD582256 ␆ret
+TD129 search d9a387 [ 512 cap:512 may:6153 prune:40 done:2 dead:3 ]> ret
+TD728 change: 26 S
+TD36 change: 32 Z
+TD7 change: 33 O
+TD5 change: 34 W
+TD4 change: 35 I
+TD4 change: 36 E
+TD4 change: 46 E
+TD4 change: 56 R
+TD4 change: 64 J
+TD4 change: 66 E
+TD4 change: 73 F
+TD4 change: 74 O
+TD4 change: 75 S
+TD4 change: 76 S
+TD4 change: 77 A
+TD4 change: 78 E
+TD4 change: 82 Y
+TD4 change: 83 A
+TD4 change: 84 G
+TD4 change: 85 I
+TD4 change: 86 S
+TD42165 [doit:2151]> ␅
+TD1422710 ␆/sea -cap 1024
+TD89 [doit:2151]> /sea -cap 1024
+TD2835969 Z c$_Lq%}Px!Q7Fz#u`)_AN=~*=NXpMkwK6oYQosp<!DN(wxTh;z48aP5(q1qzH~-*ZM-V&G(cKfG7cT$+00960
+TD1222 Z Dk9rS2#26Lj$$VP00030{{
+TD89 Z BHl?f4jTjj00030{{
+TD1876955 Z 8iY;)00030{{
+TD215 Z B0u727G3}V00960
+TD59 Z 8iZ*H00030{{
+TD31987 search 2d2cc8 [ 1023 cap:1024 may:1545 prune:771 dead:1 reject:3 done:1 ]> ␅
+TD3286777 ␆show done
+TD79 search 2d2cc8 [ 1023 cap:1024 may:1545 prune:771 dead:1 reject:3 done:1 ]> show done
+TD1988 search 2d2cc8 [ 1023 cap:1024 may:1545 prune:771 dead:1 reject:3 done:1 ]> ␅
+TD4241738 ␆show 1
+TD119 search 2d2cc8 [ 1023 cap:1024 may:1545 prune:771 dead:1 reject:3 done:1 ]> show 1
+TD1491 search 2d2cc8 [ 1023 cap:1024 may:1545 prune:771 dead:1 reject:3 done:1 ]> ␅
+TD972298 ␆ret
+TD75 search 2d2cc8 [ 1023 cap:1024 may:1545 prune:771 dead:1 reject:3 done:1 ]> ret
+TD306 change: 34 
+TD30 change: 26 W
+TD9 change: 34 
+TD9 change: 32 
+TD7 change: 34 
+TD8 change: 33 
+TD7 change: 64 
+TD7 change: 34 J
+TD6 change: 64 
+TD8 change: 35 
+TD5 change: 36 I
+TD6 change: 46 S
+TD8 change: 75 E
+TD7 change: 56 S
+TD5 change: 64 
+TD6 change: 64 
+TD5 change: 73 R
+TD7 change: 43 F
+TD7 change: 77 
+TD6 change: 44 O
+TD7 change: 78 
+TD5 change: 45 
+TD6 change: 82 
+TD5 change: 45 
+TD6 change: 83 
+TD5 change: 45 
+TD6 change: 84 
+TD5 change: 45 
+TD6 change: 85 
+TD5 change: 45 
+TD9 change: 86 
+TD4 change: 45 S
+TD4 change: 47 A
+TD4 change: 48 E
+TD4 change: 52 Y
+TD4 change: 53 A
+TD4 change: 54 G
+TD4 change: 55 I
+TD4 change: 71 Z
+TD4 change: 72 E
+TD44758 [doit:2152]> ␅
+TD3145892 ␆/sea -cap 1024
+TD159 [doit:2152]> /sea -cap 1024
+TD3939025 Z LUK}yfw`G!3K5|c4o^3pc+(9yRYkc5`MZ*omH+?%0RR6
+TD2253903 Z 8iY;)00030{{
+TD2582035 Z 8iY;)00030{{
+TD288 Z BF9Poa8@Kd3emHE5M~rAgnLF26NLZ(00960
+TD79 Z BF9NI&T#+$00960
+TD54 Z BHu{}-&48t1^@s6|Nj
+TD54 Z qHbEk5?%h0u0%x_0ssI20RR6
+TD33074 search d0765d [ 1023 cap:1024 may:1171 prune:736 reject:5 done:4 dead:10 ]> ␅
+TD37517361 ␆show done
+TD99 search d0765d [ 1023 cap:1024 may:1171 prune:736 reject:5 done:4 dead:10 ]> show done
+TD1121 search d0765d [ 1023 cap:1024 may:1171 prune:736 reject:5 done:4 dead:10 ]> ␅
+TD1418325 ␆show 1
+TD108 search d0765d [ 1023 cap:1024 may:1171 prune:736 reject:5 done:4 dead:10 ]> show 1
+TD2669 search d0765d [ 1023 cap:1024 may:1171 prune:736 reject:5 done:4 dead:10 ]> ␅
+TD793263 ␆ret
+TD88 search d0765d [ 1023 cap:1024 may:1171 prune:736 reject:5 done:4 dead:10 ]> ret
+TD392 change: 38 
+TD49 change: 26 
+TD27 change: 72 
+TD12 change: 36 E
+TD6 change: 72 
+TD9 change: 71 
+TD5 change: 72 Z
+TD7 change: 74 
+TD10 change: 73 O
+TD5 change: 74 R
+TD5 change: 75 I
+TD4 change: 38 E
+TD4 change: 58 W
+TD44771 [doit:2165]> ␅
+TD2191606 ␆/sea -cap 1024
+TD128 [doit:2165]> /sea -cap 1024
+TD2825491 Z LUNLsX^KT!DiKbC0Z<A8TZ>i*z?=*V!ywWs6aWAK0RR6
+TD174 Z BF{+>OK~{~C6q{a5&!@I|Nj
+TD61 Z qBNAijze=2tTHCkNdN!<0RR6
+TD53 Z BF{+>%Wye~!cYPL00960
+TD2620806 Z 8iZ*H00030{{
+TD187 Z 8iZ*H00030{{
+TD54 Z 8iZ*H00030{{
+TD46 Z 8iZ*H00030{{
+TD44 Z BFjn8O3q8c71F-No4kpv*$@B#00960
+TD68 Z A}^F6E&=5@u<NMnBme*a0RR6
+TD55 Z BF{;XU;;S_>^SN=2><{9|Nj
+TD53 Z BEd;fSR&39Te$?S`Ctx4si=tn00000|Nj
+TD2038309 Z 8ieH%00030{{
+TD149 Z 8ieH%00030{{
+TD56 Z 8ieH%00030{{
+TD45 Z 8ieH%00030{{
+TD42 Z 8iY9x00030{{
+TD42 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD42 Z 8ieH%00030{{
+TD42 Z qA17tyFv;<w4xGPra~K+;jW&r5|cOp00030{{
+TD1724776 Z 8iYk900030{{
+TD175 Z 8iYk900030{{
+TD52 Z 8iYk900030{{
+TD44 Z 8iYk900030{{
+TD41 Z 8iYk900030{{
+TD40 Z 8ieH%00030{{
+TD41 Z 8ib`c00030{{
+TD41 Z 8iYk900030{{
+TD40 Z 8iYk900030{{
+TD1614144 Z 8iYk900030{{
+TD187 Z 8iYk900030{{
+TD52 Z 8iYk900030{{
+TD44 Z 8iYk900030{{
+TD43 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD41 Z 8iYk900030{{
+TD41 Z 8iYk900030{{
+TD41 Z 8iYk900030{{
+TD1661701 Z 8iYk900030{{
+TD308 Z 8iYk900030{{
+TD53 Z 8iYk900030{{
+TD45 Z 8iYk900030{{
+TD43 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD43 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD1692238 Z 8iYk900030{{
+TD179 Z 8iYk900030{{
+TD51 Z 8iYk900030{{
+TD46 Z 8iYk900030{{
+TD43 Z 8iYk900030{{
+TD41 Z 8iYk900030{{
+TD41 Z 8iYk900030{{
+TD41 Z 8iYk900030{{
+TD41 Z 8iYk900030{{
+TD1883377 Z 8iYk900030{{
+TD188 Z 8iYk900030{{
+TD55 Z 8iYk900030{{
+TD46 Z 8iYk900030{{
+TD44 Z 8iYk900030{{
+TD44 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD1785776 Z 8iYk900030{{
+TD178 Z 8iYk900030{{
+TD52 Z 8iYk900030{{
+TD44 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD42 Z 8iYk900030{{
+TD44 Z 8iYk900030{{
+TD1751239 Z 8ieH%00030{{
+TD165 Z 8ieH%00030{{
+TD54 Z 8ieH%00030{{
+TD44 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD1773734 Z 8ieH%00030{{
+TD177 Z 8ieH%00030{{
+TD51 Z 8ieH%00030{{
+TD44 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD1752307 Z 8ieH%00030{{
+TD362 Z 8ieH%00030{{
+TD52 Z 8ieH%00030{{
+TD44 Z 8ieH%00030{{
+TD43 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD1761991 Z 8ieH%00030{{
+TD193 Z 8ieH%00030{{
+TD53 Z 8ieH%00030{{
+TD45 Z 8ieH%00030{{
+TD43 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD1956920 Z 8ieH%00030{{
+TD182 Z 8ieH%00030{{
+TD57 Z 8ieH%00030{{
+TD53 Z 8ieH%00030{{
+TD43 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD1841941 Z 8ieH%00030{{
+TD141 Z 8ieH%00030{{
+TD50 Z 8ieH%00030{{
+TD43 Z 8ieH%00030{{
+TD44 Z 8ieH%00030{{
+TD57 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD1804592 Z 8ieH%00030{{
+TD151 Z 8ieH%00030{{
+TD52 Z 8ieH%00030{{
+TD43 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD63 Z 8ieH%00030{{
+TD72 Z 8ieH%00030{{
+TD1745410 Z 8ieH%00030{{
+TD178 Z 8ieH%00030{{
+TD51 Z 8ieH%00030{{
+TD44 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD41 Z 8ieH%00030{{
+TD42 Z 8ieH%00030{{
+TD1920034 Z 8ia)a00030{{
+TD167 Z 8ia)a00030{{
+TD50 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD1842019 Z 8ia)a00030{{
+TD175 Z 8ia)a00030{{
+TD51 Z 8ia)a00030{{
+TD44 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD1800151 Z 8ia)a00030{{
+TD169 Z 8ia)a00030{{
+TD50 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD1945432 Z 8ia)a00030{{
+TD170 Z 8ia)a00030{{
+TD50 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD1851296 Z 8ia)a00030{{
+TD187 Z 8ia)a00030{{
+TD51 Z 8ia)a00030{{
+TD44 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD1809271 Z 8ia)a00030{{
+TD138 Z 8ia)a00030{{
+TD50 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD50 Z 8ia)a00030{{
+TD51 Z 8ia)a00030{{
+TD45 Z 8ia)a00030{{
+TD1985093 Z 8ia)a00030{{
+TD135 Z 8ia)a00030{{
+TD50 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD40 Z 8ia)a00030{{
+TD1904787 Z 8ia)a00030{{
+TD136 Z 8ia)a00030{{
+TD51 Z 8ia)a00030{{
+TD44 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD2061429 Z 8ia)a00030{{
+TD165 Z 8ia)a00030{{
+TD51 Z 8ia)a00030{{
+TD44 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD1887894 Z 8ia)a00030{{
+TD182 Z 8ia)a00030{{
+TD51 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD2115363 Z 8ia)a00030{{
+TD170 Z 8ia)a00030{{
+TD51 Z 8ia)a00030{{
+TD44 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD1894343 Z 8ia)a00030{{
+TD171 Z 8ia)a00030{{
+TD54 Z 8ia)a00030{{
+TD45 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD40 Z 8ia)a00030{{
+TD1840394 Z 8ia)a00030{{
+TD167 Z 8ia)a00030{{
+TD52 Z 8ia)a00030{{
+TD45 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD1982561 Z 8ia)a00030{{
+TD164 Z 8ia)a00030{{
+TD51 Z 8ia)a00030{{
+TD43 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD40 Z 8ia)a00030{{
+TD40 Z 8ia)a00030{{
+TD1845718 Z 8ia)a00030{{
+TD139 Z 8ia)a00030{{
+TD52 Z 8ia)a00030{{
+TD44 Z 8ia)a00030{{
+TD42 Z 8ia)a00030{{
+TD41 Z 8ia)a00030{{
+TD46 Z 8ia)a00030{{
+TD34452 search 65d8fe [ 1023 cap:1024 prune:422 dead:19 reject:7 ]> ␅
+TD9008917 ␄
+TD46996 [doit:2165]> ␅
+TD900164 ␆/res
+TD88 [doit:2165]> /res
+TD383 📋> ␅
+TD1551614 ␆✨ Spaceword.org Daily 2026-12-03 ✨
+TD117 📋> ✨ Spaceword.org Daily 2026-12-03 ✨
+TD12 📋> ␅
+TD40 ␆
+TD6 📋> 
+TD5 📋> ␅
+TD17 ␆🏆 Score: 2165
+TD7 📋> 🏆 Score: 2165
+TD7 📋> ␅
+TD10 ␆🏅 Rank: 83/181 🎈
+TD5 📋> 🏅 Rank: 83/181 🎈
+TD5 📋> ␅
+TD12 ␆🧩 Tiles: 21/21 ✅
+TD4 📋> 🧩 Tiles: 21/21 ✅
+TD4 📋> ␅
+TD12 ␆📏 Space Bonus: +65
+TD4 📋> 📏 Space Bonus: +65
+TD4 📋> ␅
+TD8 ␆
+TD5 📋> 
+TD6 📋> ␅
+TD8 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD10 ␆Play at https://spaceword.org
+TD7 📋> Play at https://spaceword.org
+TD7 📋> ␅
+TD142541 ␆#spaceword
+TD114 📋> #spaceword
+TD13 📋> ␅
+TD196368 ␄
+TD141 pasted: {"subject": "content", "method": "read:must:stdin", "content": "\u2728 Spaceword.org Daily 2026-12-03 \u2728\n\n\ud83c\udfc6 Score: 2165\n\ud83c\udfc5 Rank: 83/181 \ud83c\udf88\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +65\n\n\nPlay at https://spaceword.org\n#spaceword"}
+TD1384 result: "\u2728 Spaceword.org Daily 2026-12-03 \u2728\n\n\ud83c\udfc6 Score: 2165\n\ud83c\udfc5 Rank: 83/181 \ud83c\udf88\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +65\n\n\nPlay at https://spaceword.org\n#spaceword"
+TD45490 [prior:2165]> ␅
+TD830447 ␆/store
+TD95 [prior:2165]> /store
