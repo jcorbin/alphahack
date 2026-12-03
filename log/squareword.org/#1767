@@ -1,0 +1,231 @@
+T1231.900707767003 now: 2026-12-03T10:54:25EST
+TD122 site: squareword.org
+TD28 wordlist: nwl2023.txt
+TD37  ...␅
+TD671215 ␆
+TD310  ...
+TD278 🧩  ? ␅
+TD10114740 ␆#1767
+TD135 🧩  ? #1767
+TD392 puzzle_id: #1767
+TD404 > ␅
+TD608524 ␆
+TD234 > 
+TD664 > ␅
+TD786815 ␆*
+TD98 > *
+TD453527 try? ␅
+TD824844 ␆1
+TD252 try? 1
+TD699 questioning: ["tesla", "#5"]
+TD473 #1 <IndexError>  📋 "tesla" ? ␅
+TD5529890 ␆T____ ~ SA
+TD244 #1 <IndexError>  📋 "tesla" ? T____ ~ SA
+TD1482 attempt 0 TESLA Y n m n m
+TD547 #2 <IndexError>  📋 "tesla" ? ␅
+TD2824324 ␆_____ ~ TS
+TD233 #2 <IndexError>  📋 "tesla" ? _____ ~ TS
+TD431 attempt 1 TESLA m n m n n
+TD164 #3 <IndexError>  📋 "tesla" ? ␅
+TD2743231 ␆_____ ~ TEA
+TD99 #3 <IndexError>  📋 "tesla" ? _____ ~ TEA
+TD282 attempt 2 TESLA m m n n m
+TD141 #4 <IndexError>  📋 "tesla" ? ␅
+TD1921719 ␆_____ ~ E
+TD135 #4 <IndexError>  📋 "tesla" ? _____ ~ E
+TD334 attempt 3 TESLA n m n n n
+TD172 #5 <IndexError>  📋 "tesla" ? ␅
+TD2981494 ␆_____ ~ S
+TD136 #5 <IndexError>  📋 "tesla" ? _____ ~ S
+TD352 attempt 4 TESLA n n m n n
+TD620 ? ␅
+TD376924 ␆
+TD105 ? 
+TD163 question done
+TD414 > ␅
+TD747807 ␆*
+TD118 > *
+TD1201296 try? ␅
+TD3214805 ␆2
+TD90 try? 2
+TD249 questioning: ["trans", "#1"]
+TD286 #1 T____ ~AS -EL  📋 "trans" ? ␅
+TD3316633 ␄
+TD151 question done
+TD2017 > ␅
+TD902487 ␆*
+TD88 > *
+TD45024 try? ␅
+TD1257507 ␄
+TD145 <EOF>
+TD348 > ␅
+TD1117229 ␆* 5
+TD123 > * 5
+TD18338 try? ␅
+TD6761684 ␆8
+TD109 try? 8
+TD305 questioning: ["sonic", "#5"]
+TD337 #1 T____ ~AS -EL  📋 "sonic" ? ␅
+TD5491943 ␆.
+TD79 #1 T____ ~AS -EL  📋 "sonic" ? .
+TD224 attempt 0 SONIC m n n n n
+TD81 #2 _____ ~ST -AEL  📋 "sonic" ? ␅
+TD3603180 ␆_____ ~ TSI
+TD115 #2 _____ ~ST -AEL  📋 "sonic" ? _____ ~ TSI
+TD287 attempt 1 SONIC m n n m n
+TD184 #3 _____ ~AET -LS  📋 "sonic" ? ␅
+TD4159174 ␆_____ ~ TEAI
+TD127 #3 _____ ~AET -LS  📋 "sonic" ? _____ ~ TEAI
+TD340 attempt 2 SONIC n n n m n
+TD185 #4 _____ ~E -ALST  📋 "sonic" ? ␅
+TD2585614 ␆_ON__ ~ E
+TD110 #4 _____ ~E -ALST  📋 "sonic" ? _ON__ ~ E
+TD285 attempt 3 SONIC n Y Y n n
+TD155 #5 _____ ~S -AELT  📋 "sonic" ? ␅
+TD3900271 ␆S____ ~ ON
+TD129 #5 _____ ~S -AELT  📋 "sonic" ? S____ ~ ON
+TD304 attempt 4 SONIC Y m m n n
+TD495 ? ␅
+TD449362 ␆
+TD99 ? 
+TD184 question done
+TD414 > ␅
+TD544059 ␆*
+TD113 > *
+TD1564394 try? ␅
+TD2867456 ␆2
+TD251 try? 2
+TD528 questioning: ["irate", "#3"]
+TD451 #1 T____ ~AS -CEILNO  📋 "irate" ? ␅
+TD4053854 ␆.
+TD332 #1 T____ ~AS -CEILNO  📋 "irate" ? .
+TD820 attempt 0 IRATE n n m n n
+TD240 #2 _____ ~IST -ACELNO  📋 "irate" ? ␅
+TD3379946 ␆_R___ ~ TSI
+TD139 #2 _____ ~IST -ACELNO  📋 "irate" ? _R___ ~ TSI
+TD341 attempt 1 IRATE m Y n m n
+TD199 #3 _____ ~AEIT -CLNOS  📋 "irate" ? ␅
+TD1738419 ␆/it
+TD139 #3 _____ ~AEIT -CLNOS  📋 "irate" ? /it
+TD351 attempt 2 IRATE Y Y Y Y Y
+TD133 #4 _ON__ ~E -ACILST  📋 "irate" ? ␅
+TD4145922 ␆_ON__ ~ ER
+TD99 #4 _ON__ ~E -ACILST  📋 "irate" ? _ON__ ~ ER
+TD289 attempt 3 IRATE n m n n m
+TD274 #5 S____ ~NO -ACEILT  📋 "irate" ? ␅
+TD3290076 ␆S____ ~ ONR
+TD75 #5 S____ ~NO -ACEILT  📋 "irate" ? S____ ~ ONR
+TD213 attempt 4 IRATE n m n n n
+TD302 ? ␅
+TD240008 ␆
+TD115 ? 
+TD141 question done
+TD450 > ␅
+TD479539 ␆*
+TD115 > *
+TD1442896 questioning: ["wrist", "#2"]
+TD362 #1 T____ ~AS -CEILNORT  📋 "wrist" ? ␅
+TD5077019 ␆.
+TD114 #1 T____ ~AS -CEILNORT  📋 "wrist" ? .
+TD345 attempt 0 WRIST n n n m n
+TD141 #2 _R___ ~IST -ACELNO  📋 "wrist" ? ␅
+TD905154 ␆/it
+TD116 #2 _R___ ~IST -ACELNO  📋 "wrist" ? /it
+TD275 attempt 1 WRIST Y Y Y Y Y
+TD102 #4 _ON__ ~ER -ACILST  📋 "wrist" ? ␅
+TD1396592 ␆.
+TD130 #4 _ON__ ~ER -ACILST  📋 "wrist" ? .
+TD287 attempt 3 WRIST n m n n n
+TD119 #5 S____ ~NOR -ACEILT  📋 "wrist" ? ␅
+TD3297945 ␆S____ ~ ONRW
+TD88 #5 S____ ~NOR -ACEILT  📋 "wrist" ? S____ ~ ONRW
+TD227 attempt 4 WRIST m m n n n
+TD386 ? ␅
+TD262252 ␆
+TD76 ? 
+TD98 question done
+TD272 > ␅
+TD556995 ␆*
+TD81 > *
+TD3641566 questioning: ["goner", "#4"]
+TD376 #1 T____ ~AS -CEILNORTW  📋 "goner" ? ␅
+TD4224791 ␆.
+TD127 #1 T____ ~AS -CEILNORTW  📋 "goner" ? .
+TD273 attempt 0 GONER n n n n n
+TD106 #4 _ON__ ~ER -ACILSTW  📋 "goner" ? ␅
+TD863704 ␆/it
+TD127 #4 _ON__ ~ER -ACILSTW  📋 "goner" ? /it
+TD622 attempt 3 GONER Y Y Y Y Y
+TD281 #5 S____ ~NORW -ACEILST  📋 "goner" ? ␅
+TD1822390 ␆.
+TD120 #5 S____ ~NORW -ACEILST  📋 "goner" ? .
+TD284 attempt 4 GONER n m m n m
+TD306 ? ␅
+TD168088 ␆
+TD112 ? 
+TD121 question done
+TD440 > ␅
+TD459045 ␆*
+TD110 > *
+TD2943456 questioning: ["sworn", "#5"]
+TD397 #1 T____ ~AS -CEGILNORTW  📋 "sworn" ? ␅
+TD3847551 ␆.
+TD123 #1 T____ ~AS -CEGILNORTW  📋 "sworn" ? .
+TD278 attempt 0 SWORN m n n n n
+TD110 #5 S____ ~NORW -ACEGILST  📋 "sworn" ? ␅
+TD836605 ␆/it
+TD98 #5 S____ ~NORW -ACEGILST  📋 "sworn" ? /it
+TD280 attempt 4 SWORN Y Y Y Y Y
+TD821 ? ␅
+TD309712 ␆
+TD118 ? 
+TD124 question done
+TD312 > ␅
+TD698045 ␆*
+TD110 > *
+TD1924294 questioning: ["tapas", "#1"]
+TD416 #1 T____ ~AS -CEGILNORTW  📋 "tapas" ? ␅
+TD3366381 ␆/it
+TD92 #1 T____ ~AS -CEGILNORTW  📋 "tapas" ? /it
+TD274 attempt 0 TAPAS Y Y Y Y Y
+TD332 ? ␅
+TD332616 ␆
+TD89 ? 
+TD99 question done
+TD39116 📋> ␅
+TD7737074 ␆squareword.org 1767: 7 guesses
+TD202 📋> squareword.org 1767: 7 guesses
+TD20 📋> ␅
+TD78 ␆
+TD7 📋> 
+TD7 📋> ␅
+TD20 ␆🟩🟨🟨🟨🟨
+TD6 📋> 🟩🟨🟨🟨🟨
+TD5 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD9 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD9 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD9 ␆🟩🟨🟨🟨🟨
+TD4 📋> 🟩🟨🟨🟨🟨
+TD3 📋> ␅
+TD9 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD13 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> ␅
+TD132802 ␆#squareword #squareword1767
+TD74 📋> #squareword #squareword1767
+TD10 📋> ␅
+TD253312 ␄
+TD337 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1767: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1767"}
+TD1200 result: "squareword.org 1767: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1767"
+TD158 📆 2026-12-03 ? ␅
+TD434534 ␆
+TD111 📆 2026-12-03 ? 
