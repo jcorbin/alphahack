@@ -1,0 +1,196 @@
+T33573.657766567005 now: 2026-12-04T16:07:19EST
+TD137 site: https://www.merriam-webster.com/games/quordle/#/
+TD23 wordlist: nwl2023.txt
+TD7 num_words: 4
+TD145  ...␅
+TD780164 ␆
+TD80  ...
+TD829296 > ␅
+TD16264650 ␆*
+TD84 > *
+TD99223 ? ␅
+TD899505 ␆1
+TD83 ? 1
+TD147 questioning: orals
+TD171 Classic #1 _____? ␅
+TD3914915 ␆MnnnM
+TD88 Classic #1 _____? MnnnM
+TD352 attempt: 0 ORALS m n n n m
+TD86 Classic #2 _____? ␅
+TD1594007 ␆Mnnnn
+TD93 Classic #2 _____? Mnnnn
+TD193 attempt: 1 ORALS m n n n n
+TD79 Classic #3 _____? ␅
+TD1353912 ␆nnnMn
+TD81 Classic #3 _____? nnnMn
+TD188 attempt: 2 ORALS n n n m n
+TD81 Classic #4 _____? ␅
+TD1632848 ␆MMnnn
+TD88 Classic #4 _____? MMnnn
+TD229 attempt: 3 ORALS m m n n n
+TD900565 > ␅
+TD3646389 ␆*
+TD110 > *
+TD8365 ? ␅
+TD944426 ␆1
+TD87 ? 1
+TD152 questioning: monie
+TD169 Classic #1 _____ ~OS -ALR? ␅
+TD5458342 ␆nMnnn
+TD104 Classic #1 _____ ~OS -ALR? nMnnn
+TD198 attempt: 0 MONIE n m n n n
+TD94 Classic #2 _____ ~O -ALRS? ␅
+TD3123976 ␆MMnnM
+TD102 Classic #2 _____ ~O -ALRS? MMnnM
+TD256 attempt: 1 MONIE m m n n m
+TD215 Classic #3 _____ ~L -AORS? ␅
+TD1794451 ␆nnnnM
+TD93 Classic #3 _____ ~L -AORS? nnnnM
+TD248 attempt: 2 MONIE n n n n m
+TD112 Classic #4 _____ ~OR -ALS? ␅
+TD1596717 ␆nMnnY
+TD109 Classic #4 _____ ~OR -ALS? nMnnY
+TD246 attempt: 3 MONIE n m n n Y
+TD928441 > ␅
+TD1134189 ␆*
+TD86 > *
+TD441 ? ␅
+TD10709174 ␆1
+TD106 ? 1
+TD175 questioning: chore
+TD190 Classic #1 _____ ~OS -AEILMNR? ␅
+TD3521348 ␆nnYnn
+TD87 Classic #1 _____ ~OS -AEILMNR? nnYnn
+TD229 attempt: 0 CHORE n n Y n n
+TD111 Classic #2 _____ ~EMO -AILNRS? ␅
+TD1646877 ␆nnMnM
+TD84 Classic #2 _____ ~EMO -AILNRS? nnMnM
+TD206 attempt: 1 CHORE n n m n m
+TD114 Classic #3 _____ ~EL -AIMNORS? ␅
+TD1520075 ␆nnnnM
+TD79 Classic #3 _____ ~EL -AIMNORS? nnnnM
+TD185 attempt: 2 CHORE n n n n m
+TD94 Classic #4 ____E ~OR -AILMNS? ␅
+TD1575787 ␆YYYYY
+TD76 Classic #4 ____E ~OR -AILMNS? YYYYY
+TD174 attempt: 3 CHORE Y Y Y Y Y
+TD660486 > ␅
+TD1450378 ␆*
+TD108 > *
+TD1010 ? ␅
+TD5406209 ␆5
+TD123 ? 5
+TD218 questioning: glued
+TD203 Classic #1 __O__ ~S -ACEHILMNR? ␅
+TD3241660 ␆nnnnn
+TD74 Classic #1 __O__ ~S -ACEHILMNR? nnnnn
+TD172 attempt: 0 GLUED n n n n n
+TD88 Classic #2 _____ ~EMO -ACHILNRS? ␅
+TD1819921 ␆nnnMn
+TD77 Classic #2 _____ ~EMO -ACHILNRS? nnnMn
+TD184 attempt: 1 GLUED n n n m n
+TD90 Classic #3 _____ ~EL -ACHIMNORS? ␅
+TD1578710 ␆nMnYn
+TD84 Classic #3 _____ ~EL -ACHIMNORS? nMnYn
+TD184 attempt: 2 GLUED n m n Y n
+TD621846 > ␅
+TD877795 ␆*
+TD82 > *
+TD521 ? ␅
+TD2140848 ␆2
+TD84 ? 2
+TD142 questioning: tempo
+TD162 Classic #1 __O__ ~S -ACDEGHILMNRU? ␅
+TD6863477 ␆nnnMM
+TD77 Classic #1 __O__ ~S -ACDEGHILMNRU? nnnMM
+TD182 attempt: 0 TEMPO n n n m m
+T17.288589707008214 now: 2026-12-04T16:09:15EST
+TD130 questioning: tempo
+TD130 Classic #2 _____ ~EMO -ACDGHILNRSU? ␅
+TD2991836 ␆YYYYY
+TD84 Classic #2 _____ ~EMO -ACDGHILNRSU? YYYYY
+TD369 attempt: 1 TEMPO Y Y Y Y Y
+TD112 Classic #3 ___E_ ~L -ACDGHIMNORSU? ␅
+TD1758066 ␆nYnnn
+TD121 Classic #3 ___E_ ~L -ACDGHIMNORSU? nYnnn
+TD313 attempt: 2 TEMPO n Y n n n
+TD435338 > ␅
+TD1856211 ␆*
+TD129 > *
+TD6945 ? ␅
+TD3562339 ␆1
+TD77 ? 1
+TD182 questioning: spoof
+TD154 Classic #1 __O__ ~PS -ACDEGHILMNRTU? ␅
+TD5731199 ␆YMYYn
+TD116 Classic #1 __O__ ~PS -ACDEGHILMNRTU? YMYYn
+TD257 attempt: 0 SPOOF Y m Y Y n
+TD127 Classic #3 _E_E_ ~L -ACDGHIMNOPRSTU? ␅
+TD1789424 ␆nnnnn
+TD75 Classic #3 _E_E_ ~L -ACDGHIMNOPRSTU? nnnnn
+TD175 attempt: 2 SPOOF n n n n n
+TD364415 > ␅
+TD1864176 ␆*
+TD80 > *
+TD386 questioning: swoop
+TD118 Classic #1 S_OO_ ~P -ACDEFGHILMNRTU? ␅
+TD4309698 ␆YYYYY
+TD78 Classic #1 S_OO_ ~P -ACDEFGHILMNRTU? YYYYY
+TD172 attempt: 0 SWOOP Y Y Y Y Y
+TD96 Classic #3 _E_E_ ~L -ACDFGHIMNOPRSTU? ␅
+TD1596820 ␆nnnnn
+TD79 Classic #3 _E_E_ ~L -ACDFGHIMNOPRSTU? nnnnn
+TD180 attempt: 2 SWOOP n n n n n
+TD182820 > ␅
+TD1167616 ␆*
+TD87 > *
+TD630 ? ␅
+TD6225456 ␄
+TD124 <EOF>
+TD183311 > ␅
+TD4603468 ␆probe bjkzv
+TD99 > probe bjkzv
+TD835008 > ␅
+TD11106925 ␆probe bjl
+TD76 > probe bjl
+TD371795 > ␅
+TD30292946 ␆tried jebel
+TD91 > tried jebel
+TD318 questioning: JEBEL
+TD155 Classic #3 _E_E_ ~L -ACDFGHIMNOPRSTUW? ␅
+TD2376291 ␆nYnYY
+TD81 Classic #3 _E_E_ ~L -ACDFGHIMNOPRSTUW? nYnYY
+TD188 attempt: 2 JEBEL n Y n Y Y
+TD185844 > ␅
+TD5777342 ␆*
+TD78 > *
+TD430 ? ␅
+TD3912871 ␆2
+TD85 ? 2
+TD145 questioning: level
+TD145 Classic #3 _E_EL -ABCDFGHIJMNOPRSTUW? ␅
+TD2498671 ␆YYYYY
+TD84 Classic #3 _E_EL -ABCDFGHIJMNOPRSTUW? YYYYY
+TD166 attempt: 2 LEVEL Y Y Y Y Y
+TD88 📋> ␅
+TD39930790 ␆🙂 Daily Quordle 1775
+TD210 📋> 🙂 Daily Quordle 1775
+TD31 📋> ␅
+TD68 ␆7️⃣5️⃣
+TD9 📋> 7️⃣5️⃣
+TD10 📋> ␅
+TD11 ␆9️⃣3️⃣
+TD6 📋> 9️⃣3️⃣
+TD7 📋> ␅
+TD9 ␆m-w.com/games/quordle/
+TD8 📋> m-w.com/games/quordle/
+TD6 📋> ␅
+TD135304 ␆
+TD95 📋> 
+TD11 📋> ␅
+TD484652 ␄
+TD149 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1775\n7\ufe0f\u20e35\ufe0f\u20e3\n9\ufe0f\u20e33\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1806 result: "\ud83d\ude42 Daily Quordle 1775\n7\ufe0f\u20e35\ufe0f\u20e3\n9\ufe0f\u20e33\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD106 📆 2026-12-04 ? ␅
+TD487601 ␆
+TD85 📆 2026-12-04 ? 
