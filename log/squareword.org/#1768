@@ -1,0 +1,258 @@
+T980.9384734550113 now: 2026-12-04T16:25:18EST
+TD116 site: squareword.org
+TD25 wordlist: nwl2023.txt
+TD37  ...␅
+TD1112948 ␆
+TD76  ...
+TD59 🧩  ? ␅
+TD13262788 ␆#1768
+TD83 🧩  ? #1768
+TD229 puzzle_id: #1768
+TD342 > ␅
+TD3646155 ␆*
+TD111 > *
+TD441899 try? ␅
+TD4604975 ␆1
+TD115 try? 1
+TD327 questioning: ["elans", "#5"]
+TD309 #1 <IndexError>  📋 "elans" ? ␅
+TD8002309 ␆_L___ ~ S
+TD77 #1 <IndexError>  📋 "elans" ? _L___ ~ S
+TD605 attempt 0 ELANS n Y n n m
+TD104 #2 <IndexError>  📋 "elans" ? ␅
+TD4650795 ␆_____ ~ E
+TD135 #2 <IndexError>  📋 "elans" ? _____ ~ E
+TD298 attempt 1 ELANS m n n n n
+TD136 #3 <IndexError>  📋 "elans" ? ␅
+TD2732232 ␆_____ ~ E
+TD81 #3 <IndexError>  📋 "elans" ? _____ ~ E
+TD231 attempt 2 ELANS m n n n n
+TD133 #4 <IndexError>  📋 "elans" ? ␅
+TD2178369 ␆_____ ~ E
+TD107 #4 <IndexError>  📋 "elans" ? _____ ~ E
+TD280 attempt 3 ELANS m n n n n
+TD136 #5 <IndexError>  📋 "elans" ? ␅
+TD18295633 ␆___NS ~ E
+TD114 #5 <IndexError>  📋 "elans" ? ___NS ~ E
+TD293 attempt 4 ELANS m n n Y Y
+TD341 ? ␅
+TD13356670 ␆
+TD127 ? 
+TD162 question done
+TD297 > ␅
+TD1316587 ␆* 3
+TD157 > * 3
+TD690679 try? ␅
+TD5370572 ␆7
+TD77 try? 7
+TD272 questioning: ["crude", "#3"]
+TD478 #1 _L___ ~S -AEN  📋 "crude" ? ␅
+TD4532698 ␆.
+TD101 #1 _L___ ~S -AEN  📋 "crude" ? .
+TD295 attempt 0 CRUDE n n n n n
+TD110 #2 _____ ~E -ALNS  📋 "crude" ? ␅
+TD2645153 ␆____E
+TD142 #2 _____ ~E -ALNS  📋 "crude" ? ____E
+TD316 attempt 1 CRUDE n n n n Y
+TD200 #3 _____ ~E -ALNS  📋 "crude" ? ␅
+TD5166608 ␆_____ ~ ERU
+TD131 #3 _____ ~E -ALNS  📋 "crude" ? _____ ~ ERU
+TD327 attempt 2 CRUDE n m m n m
+TD202 #4 _____ ~E -ALNS  📋 "crude" ? ␅
+TD2978473 ␆_R___ ~ ED
+TD130 #4 _____ ~E -ALNS  📋 "crude" ? _R___ ~ ED
+TD674 attempt 3 CRUDE n Y n m m
+TD165 #5 ___NS ~E -AL  📋 "crude" ? ␅
+TD4860217 ␆___NS ~ ER
+TD99 #5 ___NS ~E -AL  📋 "crude" ? ___NS ~ ER
+TD279 attempt 4 CRUDE n m n n m
+TD591 ? ␅
+TD850860 ␆
+TD104 ? 
+TD158 question done
+TD429 > ␅
+TD645328 ␆*
+TD109 > *
+TD1285816 try? ␅
+TD3063873 ␄
+TD120 <EOF>
+TD312 > ␅
+TD1352735 ␆* 3
+TD113 > * 3
+TD5567 try? ␅
+TD1495126 ␄
+TD154 <EOF>
+TD410 > ␅
+TD902830 ␆* 2
+TD93 > * 2
+TD6818 try? ␅
+TD2786682 ␆2
+TD78 try? 2
+TD261 questioning: ["biome", "#2"]
+TD295 #1 _L___ ~S -ACDENRU  📋 "biome" ? ␅
+TD8352920 ␆_LO__ ~ S
+TD78 #1 _L___ ~S -ACDENRU  📋 "biome" ? _LO__ ~ S
+TD218 attempt 0 BIOME n n Y n n
+TD124 #2 ____E -ACDLNRSU  📋 "biome" ? ␅
+TD3747790 ␆_I__E
+TD83 #2 ____E -ACDLNRSU  📋 "biome" ? _I__E
+TD201 attempt 1 BIOME n Y n n Y
+TD123 #3 _____ ~ERU -ACDLNS  📋 "biome" ? ␅
+TD3972425 ␆.
+TD114 #3 _____ ~ERU -ACDLNS  📋 "biome" ? .
+TD315 attempt 2 BIOME n n n n m
+TD106 #4 _R___ ~DE -ACLNSU  📋 "biome" ? ␅
+TD2410565 ␆.
+TD106 #4 _R___ ~DE -ACLNSU  📋 "biome" ? .
+TD296 attempt 3 BIOME n n n n m
+TD123 #5 ___NS ~ER -ACDLU  📋 "biome" ? ␅
+TD1753933 ␆.
+TD103 #5 ___NS ~ER -ACDLU  📋 "biome" ? .
+TD325 attempt 4 BIOME n n n n m
+TD425 ? ␅
+TD149223 ␆
+TD95 ? 
+TD115 question done
+TD380 > ␅
+TD420997 ␆*
+TD95 > *
+TD1279557 try? ␅
+TD1914592 ␆2
+TD75 try? 2
+TD231 questioning: ["utter", "#3"]
+TD290 #1 _LO__ ~S -ABCDEIMNRU  📋 "utter" ? ␅
+TD3655200 ␆.
+TD85 #1 _LO__ ~S -ABCDEIMNRU  📋 "utter" ? .
+TD206 attempt 0 UTTER n n n n n
+TD84 #2 _I__E -ABCDLMNORSU  📋 "utter" ? ␅
+TD4425589 ␆_IT_E ~ T
+TD77 #2 _I__E -ABCDLMNORSU  📋 "utter" ? _IT_E ~ T
+TD204 attempt 1 UTTER n m Y n n
+TD128 #3 _____ ~ERU -ABCDILMNOS  📋 "utter" ? ␅
+TD1262623 ␆/it
+TD80 #3 _____ ~ERU -ABCDILMNOS  📋 "utter" ? /it
+TD212 attempt 2 UTTER Y Y Y Y Y
+TD88 #4 _R___ ~DE -ABCILMNOSU  📋 "utter" ? ␅
+TD3693398 ␆_R_E_ ~ ED
+TD77 #4 _R___ ~DE -ABCILMNOSU  📋 "utter" ? _R_E_ ~ ED
+TD212 attempt 3 UTTER n n n Y n
+TD126 #5 ___NS ~ER -ABCDILMOU  📋 "utter" ? ␅
+TD1232665 ␆.
+TD91 #5 ___NS ~ER -ABCDILMOU  📋 "utter" ? .
+TD230 attempt 4 UTTER n n n m m
+TD292 ? ␅
+TD191467 ␆
+TD111 ? 
+TD91 question done
+TD284 > ␅
+TD644106 ␆*
+TD111 > *
+TD2520805 questioning: ["slosh", "#1"]
+TD326 #1 _LO__ ~S -ABCDEIMNRTU  📋 "slosh" ? ␅
+TD3278201 ␆/it
+TD95 #1 _LO__ ~S -ABCDEIMNRTU  📋 "slosh" ? /it
+TD222 attempt 0 SLOSH Y Y Y Y Y
+TD90 #2 _IT_E -ABCDELMNORSU  📋 "slosh" ? ␅
+TD3940867 ␆_IT_E ~ TH
+TD113 #2 _IT_E -ABCDELMNORSU  📋 "slosh" ? _IT_E ~ TH
+TD301 attempt 1 SLOSH n n n n m
+TD179 #4 _R_E_ ~D -ABCILMNORSTU  📋 "slosh" ? ␅
+TD4810103 ␆_R_E_ ~ ED
+TD142 #4 _R_E_ ~D -ABCILMNORSTU  📋 "slosh" ? _R_E_ ~ ED
+TD335 attempt 3 SLOSH n n n n n
+TD213 #5 ___NS ~ER -ABCDILMOTU  📋 "slosh" ? ␅
+TD1432483 ␆.
+TD104 #5 ___NS ~ER -ABCDILMOTU  📋 "slosh" ? .
+TD289 attempt 4 SLOSH n n n n n
+TD458 ? ␅
+TD324163 ␆
+TD134 ? 
+TD131 question done
+TD341 > ␅
+TD660805 ␆*
+TD81 > *
+TD3991088 try? ␅
+TD2662182 ␆1
+TD99 try? 1
+TD300 questioning: ["ferns", "#5"]
+TD337 #2 _IT_E ~H -ABCDELMNORSU  📋 "ferns" ? ␅
+TD7108628 ␆_IT_E ~ TH
+TD133 #2 _IT_E ~H -ABCDELMNORSU  📋 "ferns" ? _IT_E ~ TH
+TD335 attempt 1 FERNS n n n n n
+TD224 #4 _R_E_ ~D -ABCHILMNORSTU  📋 "ferns" ? ␅
+TD3629891 ␆FR_E_ ~ ED
+TD108 #4 _R_E_ ~D -ABCHILMNORSTU  📋 "ferns" ? FR_E_ ~ ED
+TD218 attempt 3 FERNS Y m n n n
+TD133 #5 ___NS ~ER -ABCDHILMOSTU  📋 "ferns" ? ␅
+TD908062 ␆/it
+TD84 #5 ___NS ~ER -ABCDHILMOSTU  📋 "ferns" ? /it
+TD230 attempt 4 FERNS Y Y Y Y Y
+TD408 ? ␅
+TD480915 ␆
+TD125 ? 
+TD139 question done
+TD386 > ␅
+TD1310270 ␆*
+TD118 > *
+TD2992708 questioning: ["tithe", "#2"]
+TD343 #2 _IT_E ~H -ABCDEFLMNORSU  📋 "tithe" ? ␅
+TD4350524 ␆/it
+TD84 #2 _IT_E ~H -ABCDEFLMNORSU  📋 "tithe" ? /it
+TD215 attempt 1 TITHE Y Y Y Y Y
+TD92 #4 FR_E_ ~D -ABCHILMNORSTU  📋 "tithe" ? ␅
+TD5649360 ␆FR_E_ ~ ED
+TD111 #4 FR_E_ ~D -ABCHILMNORSTU  📋 "tithe" ? FR_E_ ~ ED
+TD259 attempt 3 TITHE n n n n m
+TD360 ? ␅
+TD314793 ␆
+TD99 ? 
+TD119 question done
+TD366 > ␅
+TD8093171 ␆*
+TD85 > *
+TD2065019 questioning: ["freed", "#4"]
+TD364 #4 FR_E_ ~D -ABCHILMNORSTU  📋 "freed" ? ␅
+TD6871316 ␆/it
+TD220 #4 FR_E_ ~D -ABCHILMNORSTU  📋 "freed" ? /it
+TD488 attempt 3 FREED Y Y Y Y Y
+TD395 ? ␅
+TD760715 ␆
+TD96 ? 
+TD111 question done
+TD41970 📋> ␅
+TD6644863 ␆squareword.org 1768: 8 guesses
+TD148 📋> squareword.org 1768: 8 guesses
+TD11 📋> ␅
+TD39 ␆
+TD6 📋> 
+TD5 📋> ␅
+TD14 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD9 ␆🟨🟩🟩🟨🟩
+TD4 📋> 🟨🟩🟩🟨🟩
+TD4 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD9 ␆🟨🟩🟨🟩🟨
+TD4 📋> 🟨🟩🟨🟩🟨
+TD4 📋> ␅
+TD9 ␆🟨🟨🟨🟩🟩
+TD4 📋> 🟨🟨🟨🟩🟩
+TD3 📋> ␅
+TD8 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD10 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> ␅
+TD100353 ␆#squareword #squareword1768
+TD85 📋> #squareword #squareword1768
+TD10 📋> ␅
+TD179294 ␄
+TD177 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1768: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1768"}
+TD918 result: "squareword.org 1768: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1768"
+TD103 📆 2026-12-04 ? ␅
+TD243103 ␆
+TD83 📆 2026-12-04 ? 
