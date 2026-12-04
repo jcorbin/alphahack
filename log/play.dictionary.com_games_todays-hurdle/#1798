@@ -1,0 +1,307 @@
+T30337.972592815 now: 2026-12-04T11:38:38EST
+TD177 site: https://play.dictionary.com/games/todays-hurdle
+TD29 wordlist: nwl2023.txt
+TD57  ...␅
+TD238371 ␆
+TD97  ...
+TD137 1.1> ␅
+TD6584002 ␆*
+TD79 1.1> *
+TD372313 1.1 ? ␅
+TD665574 ␆1
+TD97 1.1 ? 1
+TD236 1.1 📋 "tares" ? ␅
+TD3924840 ␆MMnnn
+TD77 1.1 📋 "tares" ? MMnnn
+TD169 tried: TARES m m n n n
+TD403 1.2> ␅
+TD1179826 ␆*
+TD140 1.2> *
+TD246937 1.2 ? ␅
+TD3546249 ␆6
+TD81 1.2 ? 6
+TD206 1.2 📋 "octal" ? ␅
+TD4694803 ␆nnMMn
+TD85 1.2 📋 "octal" ? nnMMn
+TD182 tried: OCTAL n n m m n
+TD235 1.3> ␅
+TD477636 ␆*
+TD92 1.3> *
+TD219451 1.3 ? ␅
+TD1173908 ␆1
+TD78 1.3 ? 1
+TD211 1.3 📋 "giant" ? ␅
+TD3751154 ␆nMYnY
+TD85 1.3 📋 "giant" ? nMYnY
+TD190 tried: GIANT n m Y n Y
+TD273 1.4> ␅
+TD669792 ␆(*
+TD78 1.4> (*
+TD140 1.4> ␅
+TD1493462 ␆*
+TD77 1.4> *
+TD188951 1.4 📋 "await" ? ␅
+TD3281358 ␆YYYYY
+TD107 1.4 📋 "await" ? YYYYY
+TD196 tried: AWAIT Y Y Y Y Y
+TD577 2.1 📋 "await" ? ␅
+TD10328881 ␆MnnMn
+TD98 2.1 📋 "await" ? MnnMn
+TD243 tried: AWAIT m n n m n
+TD308 2.2> ␅
+TD663902 ␆*
+TD85 2.2> *
+TD253206 2.2 ? ␅
+TD973442 ␆1
+TD116 2.2 ? 1
+TD273 2.2 📋 "rails" ? ␅
+TD4986229 ␆nYYnn
+TD100 2.2 📋 "rails" ? nYYnn
+TD222 tried: RAILS n Y Y n n
+TD300 2.3> ␅
+TD588639 ␆*
+TD79 2.3> *
+TD195817 2.3 ? ␅
+TD2713360 ␆4
+TD87 2.3 ? 4
+TD245 2.3 📋 "haiku" ? ␅
+TD3348443 ␆YYYYY
+TD87 2.3 📋 "haiku" ? YYYYY
+TD169 tried: HAIKU Y Y Y Y Y
+TD274 3.1 📋 "haiku" ? ␅
+TD9792125 ␆nnnYn
+TD89 3.1 📋 "haiku" ? nnnYn
+TD179 tried: HAIKU n n n Y n
+TD193 3.2> ␅
+TD648320 ␆*
+TD77 3.2> *
+TD205320 3.2 ? ␅
+TD1059583 ␆1
+TD81 3.2 ? 1
+TD198 3.2 📋 "jerky" ? ␅
+TD5352307 ␆nYnYY
+TD117 3.2 📋 "jerky" ? nYnYY
+TD213 tried: JERKY n Y n Y Y
+TD288 3.3> ␅
+TD626491 ␆*
+TD74 3.3> *
+TD196385 3.3 ? ␅
+TD3264606 ␆2
+TD96 3.3 ? 2
+TD195 3.3 📋 "pesky" ? ␅
+TD6782479 ␆YYYYY
+TD113 3.3 📋 "pesky" ? YYYYY
+TD211 tried: PESKY Y Y Y Y Y
+TD352 4.1 📋 "pesky" ? ␅
+TD135388 ␆
+TD100 4.1 📋 "pesky" ? 
+TD140 4.1 ? ␅
+TD7449739 ␆nnnnn
+TD120 4.1 ? nnnnn
+TD257 tried: PESKY n n n n n
+TD238 4.2> ␅
+TD1524603 ␆*
+TD88 4.2> *
+TD224134 4.2 ? ␅
+TD825138 ␆1
+TD84 4.2 ? 1
+TD233 4.2 📋 "curio" ? ␅
+TD3716925 ␆YnMnM
+TD158 4.2 📋 "curio" ? YnMnM
+TD268 tried: CURIO Y n m n m
+TD583 4.3> ␅
+TD552756 ␆*
+TD80 4.3> *
+TD196985 4.3 ? ␅
+TD1191438 ␆1
+TD78 4.3 ? 1
+TD193 4.3 📋 "crowd" ? ␅
+TD4324249 ␆YMYnY
+TD87 4.3 📋 "crowd" ? YMYnY
+TD193 tried: CROWD Y m Y n Y
+TD428 4.4> ␅
+TD666941 ␆*
+TD86 4.4> *
+TD194168 4.4 📋 "chord" ? ␅
+TD3569642 ␆YYYYY
+TD107 4.4 📋 "chord" ? YYYYY
+TD212 tried: CHORD Y Y Y Y Y
+TD328 5.1 📋 "await" ? ␅
+TD7805497 ␆nnnnn
+TD119 5.1 📋 "await" ? nnnnn
+TD245 tried: AWAIT n n n n n
+TD307 5.2 📋 "haiku" ? ␅
+TD1712031 ␆Mnnnn
+TD126 5.2 📋 "haiku" ? Mnnnn
+TD183 tried: HAIKU m n n n n
+TD266 5.3 📋 "pesky" ? ␅
+TD1666673 ␆YnnnY
+TD134 5.3 📋 "pesky" ? YnnnY
+TD258 tried: PESKY Y n n n Y
+TD265 5.4 📋 "chord" ? ␅
+TD1317854 ␆nYYnn
+TD107 5.4 📋 "chord" ? nYYnn
+TD229 tried: CHORD n Y Y n n
+TD275 5.5> ␅
+TD1348884 ␆*
+TD78 5.5> *
+TD201658 5.5 📋 "phony" ? ␅
+TD14649723 ␆Hurdle 1798
+TD168 5.5 📋 "phony" ? Hurdle 1798
+TD207 5.5 ? ␅
+TD49 ␆
+TD7 5.5 ? 
+TD394 5.5 ? ␅
+TD25 ␆4/6
+TD8 5.5 ? 4/6
+TD71 5.5 ? ␅
+TD30 ␆🟨🟨⬜⬜⬜
+TD8 5.5 ? 🟨🟨⬜⬜⬜
+TD56 5.5 ? ␅
+TD12 ␆⬜⬜🟨🟨⬜
+TD4 5.5 ? ⬜⬜🟨🟨⬜
+TD40 5.5 ? ␅
+TD13 ␆⬜🟨🟩⬜🟩
+TD4 5.5 ? ⬜🟨🟩⬜🟩
+TD37 5.5 ? ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD4 5.5 ? 🟩🟩🟩🟩🟩
+TD35 5.5 ? ␅
+TD10 ␆3/6
+TD4 5.5 ? 3/6
+TD36 5.5 ? ␅
+TD10 ␆🟨⬜⬜🟨⬜
+TD4 5.5 ? 🟨⬜⬜🟨⬜
+TD33 5.5 ? ␅
+TD10 ␆⬜🟩🟩⬜⬜
+TD5 5.5 ? ⬜🟩🟩⬜⬜
+TD47 5.5 ? ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD4 5.5 ? 🟩🟩🟩🟩🟩
+TD34 5.5 ? ␅
+TD9 ␆3/6
+TD4 5.5 ? 3/6
+TD35 5.5 ? ␅
+TD11 ␆⬜⬜⬜🟩⬜
+TD4 5.5 ? ⬜⬜⬜🟩⬜
+TD33 5.5 ? ␅
+TD9 ␆⬜🟩⬜🟩🟩
+TD4 5.5 ? ⬜🟩⬜🟩🟩
+TD33 5.5 ? ␅
+TD21 ␆🟩🟩🟩🟩🟩
+TD6 5.5 ? 🟩🟩🟩🟩🟩
+TD33 5.5 ? ␅
+TD14 ␆4/6
+TD17 5.5 ? 4/6
+TD39 5.5 ? ␅
+TD9 ␆⬜⬜⬜⬜⬜
+TD4 5.5 ? ⬜⬜⬜⬜⬜
+TD42 5.5 ? ␅
+TD9 ␆🟩⬜🟨⬜🟨
+TD4 5.5 ? 🟩⬜🟨⬜🟨
+TD34 5.5 ? ␅
+TD9 ␆🟩🟨🟩⬜🟩
+TD4 5.5 ? 🟩🟨🟩⬜🟩
+TD33 5.5 ? ␅
+TD9 ␆🟩🟩🟩🟩🟩
+TD4 5.5 ? 🟩🟩🟩🟩🟩
+TD34 5.5 ? ␅
+TD9 ␆Final 1/2
+TD5 5.5 ? Final 1/2
+TD38 5.5 ? ␅
+TD9 ␆🟩🟩🟩🟩🟩
+TD5 5.5 ? 🟩🟩🟩🟩🟩
+TD34 5.5 ? ␅
+TD130922 ␆score: 10,100
+TD81 5.5 ? score: 10,100
+TD194 5.5 ? ␅
+TD272298 ␄
+TD110 <EOF>
+TD227 5.5> ␅
+TD1360242 ␆
+TD108 5.5> 
+TD173 5.5> ␅
+TD213122 ␆
+TD85 5.5> 
+TD445 5.5> ␅
+TD160131 ␆
+TD98 5.5> 
+TD363 5.5> ␅
+TD950326 ␆/res
+TD106 5.5> /res
+TD201 📋> ␅
+TD1656564 ␆Hurdle 1798
+TD115 📋> Hurdle 1798
+TD13 📋> ␅
+TD77 ␆
+TD47 📋> 
+TD10 📋> ␅
+TD24 ␆4/6
+TD7 📋> 4/6
+TD5 📋> ␅
+TD15 ␆🟨🟨⬜⬜⬜
+TD5 📋> 🟨🟨⬜⬜⬜
+TD4 📋> ␅
+TD16 ␆⬜⬜🟨🟨⬜
+TD4 📋> ⬜⬜🟨🟨⬜
+TD4 📋> ␅
+TD11 ␆⬜🟨🟩⬜🟩
+TD4 📋> ⬜🟨🟩⬜🟩
+TD4 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD10 ␆3/6
+TD5 📋> 3/6
+TD4 📋> ␅
+TD10 ␆🟨⬜⬜🟨⬜
+TD4 📋> 🟨⬜⬜🟨⬜
+TD4 📋> ␅
+TD10 ␆⬜🟩🟩⬜⬜
+TD4 📋> ⬜🟩🟩⬜⬜
+TD4 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD10 ␆3/6
+TD4 📋> 3/6
+TD4 📋> ␅
+TD10 ␆⬜⬜⬜🟩⬜
+TD4 📋> ⬜⬜⬜🟩⬜
+TD4 📋> ␅
+TD10 ␆⬜🟩⬜🟩🟩
+TD4 📋> ⬜🟩⬜🟩🟩
+TD25 📋> ␅
+TD14 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD20 ␆4/6
+TD12 📋> 4/6
+TD5 📋> ␅
+TD23 ␆⬜⬜⬜⬜⬜
+TD5 📋> ⬜⬜⬜⬜⬜
+TD4 📋> ␅
+TD19 ␆🟩⬜🟨⬜🟨
+TD4 📋> 🟩⬜🟨⬜🟨
+TD7 📋> ␅
+TD17 ␆🟩🟨🟩⬜🟩
+TD4 📋> 🟩🟨🟩⬜🟩
+TD4 📋> ␅
+TD21 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD16 ␆Final 1/2
+TD4 📋> Final 1/2
+TD4 📋> ␅
+TD80 ␆🟩🟩🟩🟩🟩
+TD8 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD140870 ␆score: 10,100
+TD76 📋> score: 10,100
+TD12 📋> ␅
+TD360050 ␄
+TD208 pasted: {"subject": "content", "method": "read:must:stdin", "content": "Hurdle 1798\n\n4/6\n\ud83d\udfe8\ud83d\udfe8\u2b1c\u2b1c\u2b1c\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\n\u2b1c\ud83d\udfe8\ud83d\udfe9\u2b1c\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\ud83d\udfe8\u2b1c\u2b1c\ud83d\udfe8\u2b1c\n\u2b1c\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\u2b1c\u2b1c\ud83d\udfe9\u2b1c\n\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\u2b1c\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 1/2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 10,100"}
+TD1101 result: "Hurdle 1798\n\n4/6\n\ud83d\udfe8\ud83d\udfe8\u2b1c\u2b1c\u2b1c\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\n\u2b1c\ud83d\udfe8\ud83d\udfe9\u2b1c\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\ud83d\udfe8\u2b1c\u2b1c\ud83d\udfe8\u2b1c\n\u2b1c\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\u2b1c\u2b1c\ud83d\udfe9\u2b1c\n\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\u2b1c\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 1/2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 10,100"
+TD239 📆 2026-12-04 ? ␅
+TD460398 ␆
+TD76 📆 2026-12-04 ? 
