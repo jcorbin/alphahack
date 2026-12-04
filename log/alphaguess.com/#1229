@@ -1,0 +1,107 @@
+T30199.620300220005 now: 2026-12-04T11:36:20EST
+TD208 site: alphaguess.com
+TD284597 loaded 196501 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (103 words excluded) asof f1e362462397b0db2d5af358ebcbd188f30ae85d
+TD144  ...␅
+TD534804 ␆
+TD123  ...
+TD188 [0 : 98136 : 196501] mac? ␅
+TD11089680 ␆
+TD91 [0 : 98136 : 196501] mac? 
+TD111 [0 : 98136 : 196501] mac? ␅
+TD1953441 ␆b
+TD114 [0 : 98136 : 196501] mac? b
+TD183 progress: -1 98136 mac
+TD123 [0 : 49063 : 98136] disturb? ␅
+TD1976059 ␆b
+TD184 [0 : 49063 : 98136] disturb? b
+TD126 progress: -1 49063 disturb
+TD121 [0 : 24522 : 49063] carabin? ␅
+TD1984105 ␆
+TD118 [0 : 24522 : 49063] carabin? 
+TD123 [0 : 24522 : 49063] carabin? ␅
+TD450169 ␆a
+TD170 [0 : 24522 : 49063] carabin? a
+TD123 progress: 1 24522 carabin
+TD94 [24523 : 36722 : 49063] cos? ␅
+TD1677544 ␆b
+TD127 [24523 : 36722 : 49063] cos? b
+TD139 progress: -1 36722 cos
+TD525 [24523 : 30622 : 36722] clitorides? ␅
+TD1631800 ␆a
+TD114 [24523 : 30622 : 36722] clitorides? a
+TD108 progress: 1 30622 clitorides
+TD120 [30623 : 33648 : 36722] computer? ␅
+TD1662149 ␆b
+TD74 [30623 : 33648 : 36722] computer? b
+TD81 progress: -1 33648 computer
+TD86 [30623 : 32129 : 33648] col? ␅
+TD1599347 ␆a
+TD128 [30623 : 32129 : 33648] col? a
+TD252 progress: 1 32129 col
+TD275 [32130 : 32887 : 33648] coming? ␅
+TD2015411 ␆a
+TD78 [32130 : 32887 : 33648] coming? a
+TD82 progress: 1 32887 coming
+TD113 [32888 : 33231 : 33648] comp? ␅
+TD1600700 ␆b
+TD119 [32888 : 33231 : 33648] comp? b
+TD126 progress: -1 33231 comp
+TD127 [32888 : 32899 : 33231] comm? ␅
+TD1941349 ␆a
+TD155 [32888 : 32899 : 33231] comm? a
+TD175 progress: 1 32899 comm
+TD202 [32900 : 33057 : 33231] commit? ␅
+TD1786693 ␆lb
+TD80 [32900 : 33057 : 33231] commit? lb
+TD126 [32900 : 33057 : 33231] commit? ␅
+TD1278778 ␆b
+TD204 [32900 : 33057 : 33231] commit? b
+TD212 progress: -1 33057 commit
+TD207 [32900 : 32971 : 33057] comment? ␅
+TD2308527 ␆b
+TD136 [32900 : 32971 : 33057] comment? b
+TD108 progress: -1 32971 comment
+TD300 [32900 : 32932 : 32971] commemorative? ␅
+TD2371613 ␆b
+TD111 [32900 : 32932 : 32971] commemorative? b
+TD108 progress: -1 32932 commemorative
+TD112 [32900 : 32901 : 32932] command? ␅
+TD1743575 ␆a
+TD88 [32900 : 32901 : 32932] command? a
+TD82 progress: 1 32901 command
+TD163 [32902 : 32917 : 32932] commandingly? ␅
+TD1589614 ␆b
+TD210 [32902 : 32917 : 32932] commandingly? b
+TD163 progress: -1 32917 commandingly
+TD229 [32902 : 32906 : 32917] commandeer? ␅
+TD1468930 ␆a
+TD111 [32902 : 32906 : 32917] commandeer? a
+TD114 progress: 1 32906 commandeer
+TD133 [32907 : 32910 : 32917] commander? ␅
+TD3725678 ␆it
+TD73 [32907 : 32910 : 32917] commander? it
+TD82 progress: 0 32910 commander
+TD23 [32907 : 32910 : 32917] <Done>.
+TD69 📋> ␅
+TD4628647 ␆🧩 Puzzle #1229
+TD117 📋> 🧩 Puzzle #1229
+TD12 📋> ␅
+TD42 ␆🤔 17 guesses
+TD6 📋> 🤔 17 guesses
+TD5 📋> ␅
+TD12 ␆⏱️ 30s
+TD5 📋> ⏱️ 30s
+TD4 📋> ␅
+TD134643 ␆🔗 alphaguess.com/1229
+TD111 📋> 🔗 alphaguess.com/1229
+TD12 📋> ␅
+TD187301 ␄
+TD144 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1229\n\ud83e\udd14 17 guesses\n\u23f1\ufe0f 30s\n\ud83d\udd17 alphaguess.com/1229"}
+TD85 result: "\ud83e\udde9 Puzzle #1229\n\ud83e\udd14 17 guesses\n\u23f1\ufe0f 30s\n\ud83d\udd17 alphaguess.com/1229"
+TD14 result puzzle: 1229
+TD7 result guesses: 17
+TD5 result time: 30s
+TD4 result link: alphaguess.com/1229
+TD76 📆 2026-12-04 ? ␅
+TD449841 ␆
+TD94 📆 2026-12-04 ? 
