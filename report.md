@@ -1,16 +1,17 @@
-# 2026-12-05
+# 2026-12-06
 
-- 🔗 spaceword.org 🧩 2026-12-04 🏁 score 2165 ranked 39.9% 108/271 ⏱️ 11:14:22.903403
-- 🔗 alfagok.diginaut.net 🧩 #763 🥳 40 ⏱️ 0:01:04.168486
-- 🔗 alphaguess.com 🧩 #1230 🥳 36 ⏱️ 0:00:46.063863
-- 🔗 dontwordle.com 🧩 #1656 🥳 6 ⏱️ 0:01:48.148405
-- 🔗 dictionary.com hurdle 🧩 #1799 🥳 16 ⏱️ 0:02:55.716441
-- 🔗 Quordle Classic 🧩 #1776 🥳 score:24 ⏱️ 0:01:53.585290
-- 🔗 Octordle Classic 🧩 #1776 🥳 score:61 ⏱️ 0:02:35.680641
-- 🔗 Sedecordle Classic 🧩 #1756 🥳 score:41 ⏱️ 0:03:08.658751
-- 🔗 squareword.org 🧩 #1769 🥳 8 ⏱️ 0:02:28.497683
-- 🔗 cemantle.certitudes.org 🧩 #1706 🥳 90 ⏱️ 0:00:24.846950
-- 🔗 cemantix.certitudes.org 🧩 #1739 🥳 20 ⏱️ 0:00:15.578772
+- 🔗 spaceword.org 🧩 2026-12-05 🏁 score 2170 ranked 30.6% 82/268 ⏱️ 2:55:19.432865
+- 🔗 wordgrid 🧩 #917 🟪 rarity:0.18 ⏱️ 0:02:02.666464
+- 🔗 alfagok.diginaut.net 🧩 #764 🥳 34 ⏱️ 0:00:56.352007
+- 🔗 alphaguess.com 🧩 #1231 🥳 42 ⏱️ 0:00:58.689248
+- 🔗 dontwordle.com 🧩 #1657 🥳 6 ⏱️ 0:01:38.041715
+- 🔗 dictionary.com hurdle 🧩 #1800 🥳 19 ⏱️ 0:03:30.813771
+- 🔗 Quordle Classic 🧩 #1777 😦 score:30 ⏱️ 0:02:09.792334
+- 🔗 Octordle Classic 🧩 #1777 🥳 score:56 ⏱️ 0:04:04.132707
+- 🔗 Sedecordle Classic 🧩 #1757 🥳 score:51 ⏱️ 0:02:56.268996
+- 🔗 squareword.org 🧩 #1770 🥳 8 ⏱️ 0:01:58.925878
+- 🔗 cemantle.certitudes.org 🧩 #1707 🥳 130 ⏱️ 0:00:30.513048
+- 🔗 cemantix.certitudes.org 🧩 #1740 🥳 212 ⏱️ 0:01:18.816735
 
 ## WIP
 
@@ -320,261 +321,274 @@ Rarity: 0.32 🟪
 
 
 
-# [spaceword.org](spaceword.org) 🧩 2026-12-04 🏁 score 2165 ranked 39.9% 108/271 ⏱️ 11:14:22.903403
+
+# [wordgrid](https://wordgrid.clevergoat.com/) 🧩 #917 🟪 rarity:0.18 ⏱️ 0:02:02.666464
+
+📜 2 sessions
+🦄 🦄 🦄
+🌌 🌌 🦄
+🌌 🌌 🌌
+Rarity: 0.18 🟪
+
+# [spaceword.org](spaceword.org) 🧩 2026-12-05 🏁 score 2170 ranked 30.6% 82/268 ⏱️ 2:55:19.432865
 
 📜 3 sessions
 - tiles: 21/21
-- score: 2165 bonus: +65
-- rank: 108/271
+- score: 2170 bonus: +70
+- rank: 82/268
 
-      _ _ _ _ _ _ _ _ _ _   
-      _ _ _ _ _ _ _ _ _ _   
-      _ _ _ _ _ _ _ _ _ _   
-      _ _ M I _ _ _ _ P _   
-      _ _ A _ _ _ R _ R _   
-      _ _ M I S L I V E _   
-      _ _ _ _ O _ O _ Z _   
-      _ _ _ Q U I T E _ _   
-      _ _ _ _ _ _ _ _ _ _   
-      _ _ _ _ _ _ _ _ _ _   
+      _ _ _ _ E W _ _ _ _   
+      _ _ _ _ D E V _ _ _   
+      _ _ _ _ I _ _ _ _ _   
+      _ _ _ _ T A U _ _ _   
+      _ _ _ _ O _ _ _ _ _   
+      _ _ _ _ R A M _ _ _   
+      _ _ _ _ S _ _ _ _ _   
+      _ _ _ _ H E X _ _ _   
+      _ _ _ _ I _ _ _ _ _   
+      _ _ _ _ P U N _ _ _   
 
 
-# [alfagok.diginaut.net](alfagok.diginaut.net) 🧩 #763 🥳 40 ⏱️ 0:01:04.168486
 
-🤔 40 attempts
+# [alfagok.diginaut.net](alfagok.diginaut.net) 🧩 #764 🥳 34 ⏱️ 0:00:56.352007
+
+🤔 34 attempts
 📜 1 sessions
 
-    @        [     0] &-teken  
-    @+199623 [199623] lijk     q0  ? ␅
-    @+199623 [199623] lijk     q1  ? after
-    @+199623 [199623] lijk     q2  ? ␅
-    @+199623 [199623] lijk     q3  ? after
-    @+199623 [199623] lijk     q4  ? ␅
-    @+199623 [199623] lijk     q5  ? after
-    @+299310 [299310] schro    q6  ? ␅
-    @+299310 [299310] schro    q7  ? after
-    @+324237 [324237] subsidie q10 ? ␅
-    @+324237 [324237] subsidie q11 ? after
-    @+329815 [329815] tel      q14 ? ␅
-    @+329815 [329815] tel      q15 ? after
-    @+331104 [331104] tepel    q18 ? ␅
-    @+331104 [331104] tepel    q19 ? after
-    @+331124 [331124] ter      q24 ? ␅
-    @+331124 [331124] ter      q25 ? after
-    @+331238 [331238] tering   q26 ? ␅
-    @+331238 [331238] tering   q27 ? after
-    @+331258 [331258] terloops q36 ? ␅
-    @+331258 [331258] terloops q37 ? after
-    @+331263 [331263] term     q38 ? ␅
-    @+331263 [331263] term     q39 ? it
-    @+331263 [331263] term     done. it
-    @+331273 [331273] termijn  q28 ? ␅
-    @+331273 [331273] termijn  q29 ? before
-    @+331373 [331373] terp     q22 ? ␅
-    @+331373 [331373] terp     q23 ? before
-    @+331656 [331656] terug    q20 ? ␅
-    @+331656 [331656] terug    q21 ? before
-    @+332395 [332395] test     q17 ? before
+    @        [     0] &-teken         
+    @+199623 [199623] lijk            q0  ? ␅
+    @+199623 [199623] lijk            q1  ? after
+    @+199623 [199623] lijk            q2  ? ␅
+    @+199623 [199623] lijk            q3  ? after
+    @+199623 [199623] lijk            q4  ? ␅
+    @+199623 [199623] lijk            q5  ? after
+    @+223481 [223481] molen           q10 ? ␅
+    @+223481 [223481] molen           q11 ? after
+    @+235487 [235487] octrooi         q12 ? ␅
+    @+235487 [235487] octrooi         q13 ? after
+    @+235605 [235605] oefen           q22 ? ␅
+    @+235605 [235605] oefen           q23 ? after
+    @+235628 [235628] oefende         q28 ? ␅
+    @+235628 [235628] oefende         q29 ? after
+    @+235640 [235640] oefengewonden   q30 ? ␅
+    @+235640 [235640] oefengewonden   q31 ? after
+    @+235644 [235644] oefening        q32 ? ␅
+    @+235644 [235644] oefening        q33 ? it
+    @+235644 [235644] oefening        done. it
+    @+235651 [235651] oefeninterlands q26 ? ␅
+    @+235651 [235651] oefeninterlands q27 ? before
+    @+235697 [235697] oefent          q24 ? ␅
+    @+235697 [235697] oefent          q25 ? before
+    @+235792 [235792] oer             q20 ? ␅
+    @+235792 [235792] oer             q21 ? before
+    @+236248 [236248] ogen            q18 ? ␅
+    @+236248 [236248] ogen            q19 ? before
+    @+237041 [237041] ombouw          q16 ? ␅
+    @+237041 [237041] ombouw          q17 ? before
+    @+238601 [238601] on              q15 ? before
 
-# [alphaguess.com](alphaguess.com) 🧩 #1230 🥳 36 ⏱️ 0:00:46.063863
+# [alphaguess.com](alphaguess.com) 🧩 #1231 🥳 42 ⏱️ 0:00:58.689248
 
-🤔 36 attempts
+🤔 42 attempts
 📜 1 sessions
 
-    @       [    0] aa        
-    @+49063 [49063] disturb   q6  ? ␅
-    @+49063 [49063] disturb   q7  ? after
-    @+73594 [73594] guide     q8  ? ␅
-    @+73594 [73594] guide     q9  ? after
-    @+79532 [79532] hos       q12 ? ␅
-    @+79532 [79532] hos       q13 ? after
-    @+79725 [79725] house     q20 ? ␅
-    @+79725 [79725] house     q21 ? after
-    @+79865 [79865] how       q22 ? ␅
-    @+79865 [79865] how       q23 ? after
-    @+79874 [79874] howe      q30 ? ␅
-    @+79874 [79874] howe      q31 ? after
-    @+79876 [79876] however   q34 ? ␅
-    @+79876 [79876] however   q35 ? it
-    @+79876 [79876] however   done. it
-    @+79877 [79877] howf      q32 ? ␅
-    @+79877 [79877] howf      q33 ? before
-    @+79883 [79883] howk      q28 ? ␅
-    @+79883 [79883] howk      q29 ? before
-    @+79898 [79898] hoy       q26 ? ␅
-    @+79898 [79898] hoy       q27 ? before
-    @+79943 [79943] huckster  q24 ? ␅
-    @+79943 [79943] huckster  q25 ? before
-    @+80028 [80028] hum       q18 ? ␅
-    @+80028 [80028] hum       q19 ? before
-    @+80827 [80827] hyper     q16 ? ␅
-    @+80827 [80827] hyper     q17 ? before
-    @+82504 [82504] immunogen q14 ? ␅
-    @+82504 [82504] immunogen q15 ? before
-    @+85487 [85487] ins       q11 ? before
+    @        [     0] aa         
+    @+98136  [ 98136] mac        q0  ? ␅
+    @+98136  [ 98136] mac        q1  ? after
+    @+98136  [ 98136] mac        q2  ? ␅
+    @+98136  [ 98136] mac        q3  ? after
+    @+98136  [ 98136] mac        q4  ? ␅
+    @+98136  [ 98136] mac        q5  ? after
+    @+104000 [104000] minis      q12 ? ␅
+    @+104000 [104000] minis      q13 ? after
+    @+106923 [106923] mora       q14 ? ␅
+    @+106923 [106923] mora       q15 ? after
+    @+108402 [108402] mun        q16 ? ␅
+    @+108402 [108402] mun        q17 ? after
+    @+108909 [108909] my         q18 ? ␅
+    @+108909 [108909] my         q19 ? after
+    @+109082 [109082] myosin     q22 ? ␅
+    @+109082 [109082] myosin     q23 ? after
+    @+109125 [109125] myrtles    q26 ? ␅
+    @+109125 [109125] myrtles    q27 ? after
+    @+109126 [109126] myself     q40 ? ␅
+    @+109126 [109126] myself     q41 ? it
+    @+109126 [109126] myself     done. it
+    @+109127 [109127] mysid      q38 ? ␅
+    @+109127 [109127] mysid      q39 ? before
+    @+109128 [109128] mysids     q36 ? ␅
+    @+109128 [109128] mysids     q37 ? before
+    @+109130 [109130] mysophobia q34 ? ␅
+    @+109130 [109130] mysophobia q35 ? before
+    @+109134 [109134] mysost     q30 ? ␅
+    @+109134 [109134] mysost     q31 ? before
+    @+109143 [109143] mysterious q29 ? before
 
-# [dontwordle.com](dontwordle.com) 🧩 #1656 🥳 6 ⏱️ 0:01:48.148405
+# [dontwordle.com](dontwordle.com) 🧩 #1657 🥳 6 ⏱️ 0:01:38.041715
 
 📜 1 sessions
-💰 score: 6
+💰 score: 7
 
 SURVIVED
 > Hooray! I didn't Wordle today! I didn't even use a hint!
 
-    ⬜⬜⬜⬜⬜ tried:TAZZA n n n n n remain:5598
-    ⬜⬜⬜⬜⬜ tried:CIVIC n n n n n remain:2976
-    ⬜⬜⬜⬜⬜ tried:WUSHU n n n n n remain:688
-    ⬜⬜⬜⬜⬜ tried:PYGMY n n n n n remain:185
-    ⬜🟨⬜⬜⬜ tried:BOFFO n m n n n remain:23
-    🟨⬜🟨🟨⬜ tried:DROLL m n m m n remain:1
+    ⬜⬜⬜⬜⬜ tried:GOGOS n n n n n remain:4103
+    ⬜⬜⬜⬜⬜ tried:IMMIX n n n n n remain:2130
+    ⬜⬜⬜⬜⬜ tried:YUPPY n n n n n remain:932
+    ⬜⬜⬜⬜⬜ tried:TAZZA n n n n n remain:147
+    ⬜🟨⬜⬜⬜ tried:BEDEW n m n n n remain:6
+    🟩⬜🟩⬜🟩 tried:CHECK Y n Y n Y remain:1
 
-    Undos used: 2
+    Undos used: 3
 
       1 words remaining
-    x 6 unused letters
-    = 6 total score
+    x 7 unused letters
+    = 7 total score
 
-# [dictionary.com hurdle](https://play.dictionary.com/games/todays-hurdle) 🧩 #1799 🥳 16 ⏱️ 0:02:55.716441
+# [dictionary.com hurdle](https://play.dictionary.com/games/todays-hurdle) 🧩 #1800 🥳 19 ⏱️ 0:03:30.813771
 
 📜 1 sessions
-💰 score: 10000
+💰 score: 9700
 
+    5/6
+    ASKER ⬜⬜⬜⬜🟨
+    INTRO ⬜⬜⬜🟨🟨
+    PROUD ⬜🟨🟨⬜🟨
+    WORDY 🟨🟩🟨🟩🟩
+    ROWDY 🟩🟩🟩🟩🟩
+    5/6
+    ROWDY ⬜🟩⬜⬜🟩
+    BONEY ⬜🟩⬜⬜🟩
+    LOFTY ⬜🟩🟨⬜🟩
+    COMFY ⬜🟩⬜🟩🟩
+    GOOFY 🟩🟩🟩🟩🟩
     4/6
-    SETAL ⬜🟨⬜⬜⬜
-    DINER ⬜🟨🟨🟨⬜
-    KOINE 🟩⬜🟩🟨🟩
-    KNIFE 🟩🟩🟩🟩🟩
-    3/6
-    KNIFE ⬜🟨⬜⬜🟨
-    NERTS 🟨🟩⬜⬜🟨
-    SEDAN 🟩🟩🟩🟩🟩
-    3/6
-    SEDAN ⬜⬜⬜⬜⬜
-    TORIC ⬜🟨🟨🟩⬜
-    BROIL 🟩🟩🟩🟩🟩
+    GOOFY ⬜⬜🟩⬜⬜
+    SCORN ⬜🟨🟩⬜⬜
+    CLOTH 🟩⬜🟩⬜🟨
+    CHOKE 🟩🟩🟩🟩🟩
     4/6
-    BROIL ⬜⬜⬜⬜⬜
-    DATES ⬜🟩🟨⬜⬜
-    TANGY 🟩🟩⬜⬜🟩
-    TACKY 🟩🟩🟩🟩🟩
-    Final 2/2
-    AJUGA 🟩⬜⬜🟨🟨
-    ALGAL 🟩🟩🟩🟩🟩
+    CHOKE ⬜⬜⬜⬜🟨
+    LARES 🟩🟨⬜🟨⬜
+    LEANT 🟩🟩🟩⬜🟩
+    LEAPT 🟩🟩🟩🟩🟩
+    Final 1/2
+    SKIMP 🟩🟩🟩🟩🟩
 
-# [Quordle Classic](https://www.merriam-webster.com/games/quordle/#/) 🧩 #1776 🥳 score:24 ⏱️ 0:01:53.585290
+# [Quordle Classic](https://www.merriam-webster.com/games/quordle/#/) 🧩 #1777 😦 score:30 ⏱️ 0:02:09.792334
 
 📜 1 sessions
 
 Quordle Classic m-w.com/games/quordle/
 
-1. JOKER attempts:9 score:9
-2. BROKE attempts:8 score:8
-3. POINT attempts:4 score:4
-4. COPSE attempts:3 score:3
+1. _O_ER -ABCDGHIJKLMNPSTVY attempts:9 score:-1
+2. GIVER attempts:7 score:7
+3. GEEKY attempts:8 score:8
+4. CLANG attempts:6 score:6
 
-# [Octordle Classic](https://www.merriam-webster.com/games/octordle/daily) 🧩 #1776 🥳 score:61 ⏱️ 0:02:35.680641
+# [Octordle Classic](https://www.merriam-webster.com/games/octordle/daily) 🧩 #1777 🥳 score:56 ⏱️ 0:04:04.132707
 
 📜 1 sessions
 
 Octordle Classic
 
-1. LOVER attempts:7 score:7
-2. HATCH attempts:13 score:13
-3. EXCEL attempts:8 score:8
-4. VILLA attempts:6 score:6
-5. SLEPT attempts:9 score:9
-6. ASHEN attempts:10 score:10
-7. MEALY attempts:3 score:3
-8. VOICE attempts:5 score:5
+1. SPICE attempts:11 score:12
+2. TIMER attempts:4 score:4
+3. LEMUR attempts:3 score:3
+4. VENOM attempts:5 score:5
+5. VEGAN attempts:7 score:7
+6. BUNCH attempts:11 score:11
+7. CHOKY attempts:8 score:8
+8. NAIVE attempts:6 score:6
 
-# [Sedecordle Classic](https://www.sedecordle.com/?mode=daily) 🧩 #1756 🥳 score:41 ⏱️ 0:03:08.658751
+# [Sedecordle Classic](https://www.sedecordle.com/?mode=daily) 🧩 #1757 🥳 score:51 ⏱️ 0:02:56.268996
 
 📜 1 sessions
 
 Sedecordle Classic sedecordle.com
 
-1. PURSE attempts:3 score:0
-2. KNOCK attempts:18 score:3
-3. IONIC attempts:12 score:1
-4. SMOCK attempts:10 score:2
-5. PEACH attempts:15 score:1
-6. DITCH attempts:8 score:5
-7. PROOF attempts:14 score:1
-8. YOUNG attempts:6 score:4
-9. DOLLY attempts:19 score:1
-10. CHEST attempts:7 score:9
-11. SCALD attempts:17 score:1
-12. ETUDE attempts:9 score:7
-13. BEGIN attempts:13 score:1
-14. FORTE attempts:16 score:3
-15. KEBAB attempts:11 score:1
-16. SINEW attempts:5 score:1
+1. QUALM attempts:6 score:0
+2. JOUST attempts:10 score:6
+3. ROWER attempts:16 score:1
+4. MOWER attempts:18 score:6
+5. THIGH attempts:12 score:1
+6. DECAY attempts:3 score:2
+7. SCOUR attempts:4 score:0
+8. ROGUE attempts:11 score:4
+9. MEDAL attempts:8 score:0
+10. GROVE attempts:15 score:8
+11. USURP attempts:9 score:0
+12. MAJOR attempts:7 score:9
+13. FLACK attempts:18 score:1
+14. HOMER attempts:13 score:8
+15. GULLY attempts:14 score:1
+16. CRANK attempts:5 score:4
 
-# [squareword.org](squareword.org) 🧩 #1769 🥳 8 ⏱️ 0:02:28.497683
+# [squareword.org](squareword.org) 🧩 #1770 🥳 8 ⏱️ 0:01:58.925878
 
-📜 2 sessions
+📜 1 sessions
 
 Guesses:
 
 Score Heatmap:
+    🟩 🟩 🟨 🟨 🟩
+    🟨 🟨 🟩 🟨 🟨
     🟩 🟩 🟩 🟩 🟩
     🟩 🟩 🟩 🟩 🟩
-    🟨 🟩 🟨 🟩 🟨
-    🟨 🟨 🟩 🟩 🟩
-    🟨 🟨 🟨 🟨 🟩
+    🟨 🟩 🟨 🟨 🟨
     🟩:<6 🟨:<11 🟧:<16 🟥:16+
 
 Solution:
-    O F T E N
-    C L O V E
-    T A K E R
-    E M E N D
-    T E N T S
+    A B B O T
+    G R A P E
+    L A S E R
+    O V E N S
+    W O R S E
 
-# [cemantle.certitudes.org](cemantle.certitudes.org) 🧩 #1706 🥳 90 ⏱️ 0:00:24.846950
+# [cemantle.certitudes.org](cemantle.certitudes.org) 🧩 #1707 🥳 130 ⏱️ 0:00:30.513048
 
-🤔 91 attempts
+🤔 131 attempts
 📜 1 sessions
 🫧 3 chat sessions
-⁉️ 9 chat prompts
-🤖 9 glm-5.3-flash:cloud replies
-🔥  1 🥵  8 😎 27 🥶 52 🧊  2
+⁉️ 12 chat prompts
+🤖 12 glm-5.3-flash:cloud replies
+🔥  1 🥵  6 😎 22 🥶 99 🧊  2
 
-     $1 #91 toilet       100.00°C 🥳 1000‰ ~89 used:0 [88]  source:glm
-     $2 #83 bathroom      68.15°C 🔥  998‰  ~1 used:2 [0]   source:glm
-     $3 #71 shower        50.52°C 🥵  987‰  ~9 used:3 [8]   source:glm
-     $4 #77 washbasin     50.45°C 🥵  986‰  ~2 used:1 [1]   source:glm
-     $5 #46 faucet        50.31°C 🥵  985‰  ~8 used:2 [7]   source:glm
-     $6 #79 bathtub       49.00°C 🥵  980‰  ~3 used:0 [2]   source:glm
-     $7 #58 bath          45.52°C 🥵  971‰  ~4 used:0 [3]   source:glm
-     $8 #82 towel         41.33°C 🥵  948‰  ~5 used:0 [4]   source:glm
-     $9 #60 drain         40.95°C 🥵  943‰  ~6 used:0 [5]   source:glm
-    $10 #68 plumbing      39.03°C 🥵  915‰  ~7 used:0 [6]   source:glm
-    $11 #87 hygiene       37.40°C 😎  883‰ ~10 used:0 [9]   source:glm
-    $12 #62 hose          37.26°C 😎  879‰ ~11 used:0 [10]  source:glm
-    $37 #41 cup           26.85°C 🥶       ~32 used:0 [31]  source:glm
-    $90 #17 delicate      -0.09°C 🧊       ~90 used:0 [89]  source:glm
+      $1 #131 exhibit          100.00°C 🥳 1000‰ ~129 used:0 [128]  source:glm
+      $2  #77 curator           45.93°C 🔥  991‰   ~1 used:6 [0]    source:glm
+      $3  #74 vitrine           44.50°C 🥵  986‰   ~7 used:6 [6]    source:glm
+      $4 #126 showcase          41.09°C 🥵  978‰   ~2 used:0 [1]    source:glm
+      $5 #128 collection        36.97°C 🥵  953‰   ~3 used:0 [2]    source:glm
+      $6 #130 docent            36.87°C 🥵  952‰   ~4 used:0 [3]    source:glm
+      $7  #82 artifact          35.61°C 🥵  939‰   ~6 used:4 [5]    source:glm
+      $8  #83 antique           33.40°C 🥵  904‰   ~5 used:1 [4]    source:glm
+      $9 #108 ephemera          31.38°C 😎  862‰   ~8 used:0 [7]    source:glm
+     $10  #73 terrarium         31.36°C 😎  860‰   ~9 used:1 [8]    source:glm
+     $11  #92 paleontology      30.61°C 😎  849‰  ~10 used:0 [9]    source:glm
+     $12 #118 memorabilia       30.26°C 😎  839‰  ~11 used:0 [10]   source:glm
+     $31  #64 sundial           20.84°C 🥶        ~32 used:0 [31]   source:glm
+    $130 #119 no                -2.40°C 🧊       ~130 used:0 [129]  source:glm
 
-# [cemantix.certitudes.org](cemantix.certitudes.org) 🧩 #1739 🥳 20 ⏱️ 0:00:15.578772
+# [cemantix.certitudes.org](cemantix.certitudes.org) 🧩 #1740 🥳 212 ⏱️ 0:01:18.816735
 
-🤔 21 attempts
+🤔 213 attempts
 📜 1 sessions
-🫧 2 chat sessions
-⁉️ 5 chat prompts
-🤖 5 glm-5.3-flash:cloud replies
-🥵  1 😎  2 🥶 14 🧊  3
+🫧 5 chat sessions
+⁉️ 22 chat prompts
+🤖 22 glm-5.3-flash:cloud replies
+🔥   1 🥵  10 😎  24 🥶 142 🧊  35
 
-     $1 #21 blessure      100.00°C 🥳 1000‰ ~18 used:0 [17]  source:glm
-     $2 #16 fracture       40.50°C 🥵  953‰  ~1 used:2 [0]   source:glm
-     $3 #20 attelle        32.85°C 😎  817‰  ~2 used:0 [1]   source:glm
-     $4 #17 cassure        25.63°C 😎  165‰  ~3 used:0 [2]   source:glm
-     $5 #14 os             23.00°C 🥶        ~4 used:0 [3]   source:glm
-     $6  #3 chien          20.70°C 🥶        ~5 used:1 [4]   source:glm
-     $7 #18 plâtre         16.62°C 🥶        ~6 used:0 [5]   source:glm
-     $8 #13 laisse         15.90°C 🥶        ~7 used:0 [6]   source:glm
-     $9 #19 radiographie   12.09°C 🥶        ~8 used:0 [7]   source:glm
-    $10 #12 chiot          11.31°C 🥶        ~9 used:0 [8]   source:glm
-    $11  #8 nuage           9.75°C 🥶       ~10 used:0 [9]   source:glm
-    $12 #11 aboyer          8.63°C 🥶       ~11 used:0 [10]  source:glm
-    $13 #15 calcium         8.41°C 🥶       ~12 used:0 [11]  source:glm
-    $19  #4 croissant      -0.16°C 🧊       ~19 used:0 [18]  source:glm
+      $1 #213 indication      100.00°C 🥳 1000‰ ~178 used:0 [177]  source:glm
+      $2 #165 mention          50.81°C 🔥  991‰   ~1 used:9 [0]    source:glm
+      $3 #184 détailler        47.59°C 🥵  986‰   ~8 used:3 [7]    source:glm
+      $4 #181 spécifier        45.40°C 🥵  979‰   ~9 used:3 [8]    source:glm
+      $5 #209 déterminer       43.91°C 🥵  976‰   ~2 used:0 [1]    source:glm
+      $6 #210 expliciter       41.68°C 🥵  960‰   ~3 used:0 [2]    source:glm
+      $7 #155 référence        41.29°C 🥵  956‰  ~10 used:3 [9]    source:glm
+      $8 #132 appréciation     41.20°C 🥵  955‰  ~11 used:4 [10]   source:glm
+      $9 #135 critère          39.45°C 🥵  931‰   ~7 used:2 [6]    source:glm
+     $10 #169 recommandation   39.31°C 🥵  928‰   ~4 used:0 [3]    source:glm
+     $11 #182 énumérer         39.29°C 🥵  926‰   ~5 used:0 [4]    source:glm
+     $13 #183 définir          37.09°C 😎  891‰  ~12 used:0 [11]   source:glm
+     $37 #143 analyse          25.35°C 🥶        ~44 used:0 [43]   source:glm
+    $179 #189 développer       -0.40°C 🧊       ~179 used:0 [178]  source:glm
