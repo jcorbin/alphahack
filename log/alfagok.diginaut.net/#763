@@ -1,0 +1,105 @@
+T41882.970882594 now: 2026-12-05T11:35:25EST
+TD481 site: alfagok.diginaut.net
+TD638566 loaded 399410 words from opentaal-wordlist.txt 12e5fb5e3c73840b583b30016926d1f63a75e9bf1652a3a6634b2ba7c49ad7be (1442 words excluded) asof f1e362462397b0db2d5af358ebcbd188f30ae85d
+TD127  ...␅
+TD24 ␆
+TD2  ...
+TD825 [0 : 199623 : 399410] lijk? ␅
+TD837009 ␆
+TD143 [0 : 199623 : 399410] lijk? 
+TD723 [0 : 199623 : 399410] lijk? ␅
+TD14808325 ␆
+TD57 [0 : 199623 : 399410] lijk? 
+TD102 [0 : 199623 : 399410] lijk? ␅
+TD2819063 ␆a
+TD71 [0 : 199623 : 399410] lijk? a
+TD423 progress: 1 199623 lijk
+TD239 [199624 : 299310 : 399410] schro? ␅
+TD1618187 ␆a
+TD61 [199624 : 299310 : 399410] schro? a
+TD67 progress: 1 299310 schro
+TD69 [299311 : 349281 : 399410] vakantie? ␅
+TD1955601 ␆b
+TD80 [299311 : 349281 : 399410] vakantie? b
+TD95 progress: -1 349281 vakantie
+TD109 [299311 : 324237 : 349281] subsidie? ␅
+TD2000396 ␆a
+TD57 [299311 : 324237 : 349281] subsidie? a
+TD54 progress: 1 324237 subsidie
+TD59 [324238 : 335425 : 349281] toe? ␅
+TD3576153 ␆b
+TD66 [324238 : 335425 : 349281] toe? b
+TD67 progress: -1 335425 toe
+TD63 [324238 : 329815 : 335425] tel? ␅
+TD4629158 ␆a
+TD79 [324238 : 329815 : 335425] tel? a
+TD57 progress: 1 329815 tel
+TD56 [329816 : 332398 : 335425] test? ␅
+TD3578258 ␆b
+TD134 [329816 : 332398 : 335425] test? b
+TD124 progress: -1 332398 test
+TD107 [329816 : 331104 : 332398] tepel? ␅
+TD1714003 ␆a
+TD55 [329816 : 331104 : 332398] tepel? a
+TD58 progress: 1 331104 tepel
+TD56 [331105 : 331659 : 332398] terug? ␅
+TD2048599 ␆b
+TD66 [331105 : 331659 : 332398] terug? b
+TD73 progress: -1 331659 terug
+TD66 [331105 : 331376 : 331659] terp? ␅
+TD1681984 ␆b
+TD62 [331105 : 331376 : 331659] terp? b
+TD55 progress: -1 331376 terp
+TD58 [331105 : 331124 : 331376] ter? ␅
+TD1419768 ␆a
+TD66 [331105 : 331124 : 331376] ter? a
+TD70 progress: 1 331124 ter
+TD124 [331125 : 331238 : 331376] tering? ␅
+TD1510812 ␆a
+TD80 [331125 : 331238 : 331376] tering? a
+TD69 progress: 1 331238 tering
+TD70 [331239 : 331276 : 331376] termijn? ␅
+TD1526715 ␆b
+TD54 [331239 : 331276 : 331376] termijn? b
+TD55 progress: -1 331276 termijn
+TD126 [331239 : 331257 : 331276] terlet? ␅
+TD2007837 ␆!
+TD65 [331239 : 331257 : 331276] terlet? !
+TD303 [331239 : 331257 : 331275] terlien? ␅
+TD1645980 ␆!
+TD59 [331239 : 331257 : 331275] terlien? !
+TD223 [331239 : 331257 : 331274] terlinden? ␅
+TD2339855 ␆!
+TD70 [331239 : 331257 : 331274] terlinden? !
+TD221 [331239 : 331258 : 331273] terloops? ␅
+TD1926145 ␆a
+TD57 [331239 : 331258 : 331273] terloops? a
+TD54 progress: 1 331258 terloops
+TD55 [331259 : 331263 : 331273] term? ␅
+TD6359680 ␆it
+TD73 [331259 : 331263 : 331273] term? it
+TD61 progress: 0 331263 term
+TD14 [331259 : 331263 : 331273] <Done>.
+TD115 📋> ␅
+TD3111557 ␆🧩 Puzzel #763
+TD83 📋> 🧩 Puzzel #763
+TD13 📋> ␅
+TD47 ␆🤔 15 gokken
+TD7 📋> 🤔 15 gokken
+TD6 📋> ␅
+TD14 ␆⏱️ 41s
+TD6 📋> ⏱️ 41s
+TD5 📋> ␅
+TD115193 ␆🔗 alfagok.diginaut.net
+TD60 📋> 🔗 alfagok.diginaut.net
+TD7 📋> ␅
+TD134772 ␄
+TD102 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzel #763\n\ud83e\udd14 15 gokken\n\u23f1\ufe0f 41s\n\ud83d\udd17 alfagok.diginaut.net"}
+TD653 result: "\ud83e\udde9 Puzzel #763\n\ud83e\udd14 15 gokken\n\u23f1\ufe0f 41s\n\ud83d\udd17 alfagok.diginaut.net"
+TD30 result puzzle: 763
+TD4 result guesses: 15
+TD2 result time: 41s
+TD1 result link: alfagok.diginaut.net
+TD83 📆 2026-12-05 ? ␅
+TD156432 ␆
+TD61 📆 2026-12-05 ? 
