@@ -1,0 +1,243 @@
+T43020.78907466101 now: 2026-12-05T11:54:23EST
+TD68 site: squareword.org
+TD26 wordlist: nwl2023.txt
+TD20  ...␅
+TD457973 ␆
+TD81  ...
+TD74 🧩  ? ␅
+TD7436265 ␆#1769
+TD97 🧩  ? #1769
+TD306 puzzle_id: #1769
+TD673 > ␅
+TD1025577 ␆*
+TD94 > *
+TD147084 try? ␅
+TD682450 ␆1
+TD212 try? 1
+TD826 questioning: ["rales", "#5"]
+TD389 #1 <IndexError>  📋 "rales" ? ␅
+TD3809991 ␆___E_
+TD65 #1 <IndexError>  📋 "rales" ? ___E_
+TD441 attempt 0 RALES n n n Y n
+TD189 #2 <IndexError>  📋 "rales" ? ␅
+TD3215086 ␆_____ ~ LE
+TD125 #2 <IndexError>  📋 "rales" ? _____ ~ LE
+TD303 attempt 1 RALES n n m m n
+TD154 #3 <IndexError>  📋 "rales" ? ␅
+TD2666055 ␆_A_E_ ~ R
+TD64 #3 <IndexError>  📋 "rales" ? _A_E_ ~ R
+TD147 attempt 2 RALES m Y n Y n
+TD118 #4 <IndexError>  📋 "rales" ? ␅
+TD5106783 ␆_____ ~ E
+TD95 #4 <IndexError>  📋 "rales" ? _____ ~ E
+TD210 attempt 3 RALES n n n m n
+TD92 #5 <IndexError>  📋 "rales" ? ␅
+TD2986259 ␆____S ~ E
+TD126 #5 <IndexError>  📋 "rales" ? ____S ~ E
+TD299 attempt 4 RALES n n n m Y
+TD580 ? ␅
+TD270646 ␆
+TD114 ? 
+TD184 question done
+TD698 > ␅
+TD535556 ␆
+TD101 > 
+TD660 > ␅
+TD2854178 ␆* 4
+TD101 > * 4
+TD687858 try? ␅
+TD1833482 ␆1
+TD136 try? 1
+TD435 questioning: ["chine", "#4"]
+TD1220 #1 ___E_ -ALRS  📋 "chine" ? ␅
+TD5342990 ␆___E_ ~ N
+TD94 #1 ___E_ -ALRS  📋 "chine" ? ___E_ ~ N
+TD207 attempt 0 CHINE n n n m n
+TD111 #2 _____ ~EL -ARS  📋 "chine" ? ␅
+TD3021339 ␆C___E ~ L
+TD57 #2 _____ ~EL -ARS  📋 "chine" ? C___E ~ L
+TD135 attempt 1 CHINE Y n n n Y
+TD76 #3 _A_E_ ~R -LS  📋 "chine" ? ␅
+TD2488423 ␆.
+TD62 #3 _A_E_ ~R -LS  📋 "chine" ? .
+TD158 attempt 2 CHINE n n n n n
+TD54 #4 _____ ~E -ALRS  📋 "chine" ? ␅
+TD2918232 ␆___N_ ~ E
+TD61 #4 _____ ~E -ALRS  📋 "chine" ? ___N_ ~ E
+TD175 attempt 3 CHINE n n n Y m
+TD98 #5 ____S ~E -ALR  📋 "chine" ? ␅
+TD3691327 ␆____S ~ EN
+TD59 #5 ____S ~E -ALR  📋 "chine" ? ____S ~ EN
+TD136 attempt 4 CHINE n n n m m
+TD224 ? ␅
+TD258263 ␆
+TD69 ? 
+TD83 question done
+TD194 > ␅
+TD749107 ␆*
+TD54 > *
+TD3811329 questioning: ["clove", "#2"]
+TD202 #1 ___E_ ~N -ACEHILRS  📋 "clove" ? ␅
+TD7163873 ␆___E_ ~ NO
+TD58 #1 ___E_ ~N -ACEHILRS  📋 "clove" ? ___E_ ~ NO
+TD139 attempt 0 CLOVE n n m n n
+TD80 #2 C___E ~L -AHINRS  📋 "clove" ? ␅
+TD759890 ␆/it
+TD124 #2 C___E ~L -AHINRS  📋 "clove" ? /it
+TD281 attempt 1 CLOVE Y Y Y Y Y
+TD86 #3 _A_E_ ~R -CEHILNS  📋 "clove" ? ␅
+TD1117607 ␆.
+TD67 #3 _A_E_ ~R -CEHILNS  📋 "clove" ? .
+TD192 attempt 2 CLOVE n n n n n
+TD145 #4 ___N_ ~E -ACHILRS  📋 "clove" ? ␅
+TD1785541 ␆.
+TD94 #4 ___N_ ~E -ACHILRS  📋 "clove" ? .
+TD233 attempt 3 CLOVE n n n n m
+TD84 #5 ____S ~EN -ACHILR  📋 "clove" ? ␅
+TD1569161 ␆.
+TD113 #5 ____S ~EN -ACHILR  📋 "clove" ? .
+TD302 attempt 4 CLOVE n n n n m
+TD485 ? ␅
+TD1225578 ␆
+TD127 ? 
+TD147 question done
+TD419 > ␅
+TD24159802 ␆*
+TD89 > *
+TD3890842 questioning: ["often", "#1"]
+T7.180655643009231 now: 2026-12-05T11:56:32EST
+TD185 questioning: ["often", "#1"]
+TD228 #1 ___E_ ~NO -ACEHILRSV  📋 "often" ? ␅
+TD2661669 ␆/it
+TD72 #1 ___E_ ~NO -ACEHILRSV  📋 "often" ? /it
+TD252 attempt 0 OFTEN Y Y Y Y Y
+TD64 #3 _A_E_ ~R -CEHILNOSV  📋 "often" ? ␅
+TD2830330 ␆_A_E_ ~ RT
+TD135 #3 _A_E_ ~R -CEHILNOSV  📋 "often" ? _A_E_ ~ RT
+TD836 attempt 2 OFTEN n n m Y n
+TD93 #4 ___N_ ~E -ACHILORSV  📋 "often" ? ␅
+TD1531314 ␆
+TD104 #4 ___N_ ~E -ACHILORSV  📋 "often" ? 
+TD265 #4 ___N_ ~E -ACHILORSV  ? ␅
+TD719058 ␆.
+TD83 #4 ___N_ ~E -ACHILORSV  ? .
+TD254 attempt 3 OFTEN n n n m n
+TD97 #5 ____S ~EN -ACHILORV  📋 "often" ? ␅
+TD2707887 ␆____S ~ ENT
+TD63 #5 ____S ~EN -ACHILORV  📋 "often" ? ____S ~ ENT
+TD146 attempt 4 OFTEN n n m m m
+TD212 ? ␅
+TD1142947 ␆
+TD93 ? 
+TD109 question done
+TD201 > ␅
+TD3406909 ␆*
+TD110 > *
+TD949043 try? ␅
+TD2364433 ␆1
+TD81 try? 1
+TD281 questioning: ["upend", "#4"]
+TD375 #3 _A_E_ ~RT -CFHILNOSV  📋 "upend" ? ␅
+TD3801647 ␆.
+TD115 #3 _A_E_ ~RT -CFHILNOSV  📋 "upend" ? .
+TD330 attempt 2 UPEND n n n n n
+TD108 #4 ___N_ ~E -ACFHILNORSTV  📋 "upend" ? ␅
+TD2060449 ␆__END ~ E
+TD86 #4 ___N_ ~E -ACFHILNORSTV  📋 "upend" ? __END ~ E
+TD192 attempt 3 UPEND n n Y Y Y
+TD112 #5 ____S ~ENT -ACFHILORV  📋 "upend" ? ␅
+TD1325766 ␆.
+TD99 #5 ____S ~ENT -ACFHILORV  📋 "upend" ? .
+TD206 attempt 4 UPEND n n m m n
+TD180 ? ␅
+TD147980 ␆
+TD120 ? 
+TD139 question done
+TD379 > ␅
+TD399378 ␆*
+TD113 > *
+TD440460 questioning: ["emend", "#4"]
+TD202 #3 _A_E_ ~RT -CDEFHILNOPSUV  📋 "emend" ? ␅
+TD4018291 ␆.
+TD109 #3 _A_E_ ~RT -CDEFHILNOPSUV  📋 "emend" ? .
+TD277 attempt 2 EMEND n n n n n
+TD120 #4 __END -ACFHILOPRSTUV  📋 "emend" ? ␅
+TD632996 ␆/it
+TD64 #4 __END -ACFHILOPRSTUV  📋 "emend" ? /it
+TD147 attempt 3 EMEND Y Y Y Y Y
+TD56 #5 ____S ~ENT -ACDFHILOPRUV  📋 "emend" ? ␅
+TD721111 ␆.
+TD101 #5 ____S ~ENT -ACDFHILOPRUV  📋 "emend" ? .
+TD269 attempt 4 EMEND m n m m n
+TD376 ? ␅
+TD153396 ␆
+TD110 ? 
+TD129 question done
+TD340 > ␅
+TD371568 ␆*
+TD127 > *
+TD324160 try? ␅
+TD1627722 ␆1
+TD292 try? 1
+TD392 questioning: ["taker", "#3"]
+TD958 #3 _A_E_ ~RT -CDEFHILMNOPSUV  📋 "taker" ? ␅
+TD1831629 ␆/it
+TD63 #3 _A_E_ ~RT -CDEFHILMNOPSUV  📋 "taker" ? /it
+TD147 attempt 2 TAKER Y Y Y Y Y
+TD57 #5 ____S ~ENT -ACDFHILMOPRUV  📋 "taker" ? ␅
+TD3662191 ␆T___S ~ ENT
+TD78 #5 ____S ~ENT -ACDFHILMOPRUV  📋 "taker" ? T___S ~ ENT
+TD219 attempt 4 TAKER Y n n m n
+TD307 ? ␅
+TD363065 ␆
+TD66 ? 
+TD77 question done
+TD521 > ␅
+TD472181 ␆*
+TD67 > *
+TD377293 questioning: ["tents", "#5"]
+TD196 #5 T___S ~EN -ACDFHIKLMOPRUV  📋 "tents" ? ␅
+TD2506858 ␆/it
+TD59 #5 T___S ~EN -ACDFHIKLMOPRUV  📋 "tents" ? /it
+TD138 attempt 4 TENTS Y Y Y Y Y
+TD131 ? ␅
+TD440476 ␆
+TD63 ? 
+TD66 question done
+TD25636 📋> ␅
+TD5854816 ␆squareword.org 1769: 8 guesses
+TD98 📋> squareword.org 1769: 8 guesses
+TD11 📋> ␅
+TD30 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD5 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD4 ␆🟨🟩🟨🟩🟨
+TD2 📋> 🟨🟩🟨🟩🟨
+TD2 📋> ␅
+TD4 ␆🟨🟨🟩🟩🟩
+TD2 📋> 🟨🟨🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆🟨🟨🟨🟨🟩
+TD2 📋> 🟨🟨🟨🟨🟩
+TD1 📋> ␅
+TD4 ␆
+TD2 📋> 
+TD1 📋> ␅
+TD6 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD3 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD3 📋> ␅
+TD64884 ␆#squareword #squareword1769
+TD89 📋> #squareword #squareword1769
+TD7 📋> ␅
+TD137281 ␄
+TD183 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1769: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1769"}
+TD590 result: "squareword.org 1769: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1769"
+TD70 📆 2026-12-05 ? ␅
+TD725163 ␆
+TD65 📆 2026-12-05 ? 
