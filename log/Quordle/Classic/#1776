@@ -1,0 +1,188 @@
+T42557.03576931401 now: 2026-12-05T11:46:39EST
+TD90 site: https://www.merriam-webster.com/games/quordle/#/
+TD25 wordlist: nwl2023.txt
+TD3 num_words: 4
+TD107  ...␅
+TD834514 ␆
+TD65  ...
+TD548186 > ␅
+TD6626547 ␆*
+TD58 > *
+TD58474 ? ␅
+TD1037967 ␆1
+TD93 ? 1
+TD168 questioning: rales
+TD326 Classic #1 _____? ␅
+TD3084119 ␆MnnYn
+TD73 Classic #1 _____? MnnYn
+TD288 attempt: 0 RALES m n n Y n
+TD99 Classic #2 _____? ␅
+TD1470268 ␆MnnMn
+TD53 Classic #2 _____? MnnMn
+TD116 attempt: 1 RALES m n n m n
+TD51 Classic #3 _____? ␅
+TD1144613 ␆nnnnn
+TD59 Classic #3 _____? nnnnn
+TD118 attempt: 2 RALES n n n n n
+TD51 Classic #4 _____? ␅
+TD1188367 ␆nnnMM
+TD60 Classic #4 _____? nnnMM
+TD126 attempt: 3 RALES n n n m m
+TD582721 > ␅
+TD880433 ␆*
+TD56 > *
+TD4121 ? ␅
+TD3316403 ␆4
+TD63 ? 4
+TD113 questioning: yogic
+TD109 Classic #1 ___E_ ~R -ALS? ␅
+TD3010466 ␆nYnnn
+TD64 Classic #1 ___E_ ~R -ALS? nYnnn
+TD130 attempt: 0 YOGIC n Y n n n
+TD62 Classic #2 _____ ~ER -ALS? ␅
+TD1630140 ␆nMnnn
+TD74 Classic #2 _____ ~ER -ALS? nMnnn
+TD205 attempt: 1 YOGIC n m n n n
+TD107 Classic #3 _____ -AELRS? ␅
+TD1533272 ␆nYnMn
+TD63 Classic #3 _____ -AELRS? nYnMn
+TD112 attempt: 2 YOGIC n Y n m n
+TD58 Classic #4 _____ ~ES -ALR? ␅
+TD1587612 ␆nYnnM
+TD55 Classic #4 _____ ~ES -ALR? nYnnM
+TD118 attempt: 3 YOGIC n Y n n m
+TD574786 > ␅
+TD749261 ␆*
+TD56 > *
+TD230 questioning: copse
+TD81 Classic #1 _O_E_ ~R -ACGILSY? ␅
+TD4039260 ␆nYnnM
+TD106 Classic #1 _O_E_ ~R -ACGILSY? nYnnM
+TD171 attempt: 0 COPSE n Y n n m
+TD80 Classic #2 _____ ~EOR -ACGILSY? ␅
+TD1742130 ␆nMnnY
+TD97 Classic #2 _____ ~EOR -ACGILSY? nMnnY
+TD340 attempt: 1 COPSE n m n n Y
+TD334 Classic #3 _O___ ~I -ACEGLRSY? ␅
+TD3534496 ␆nYMnn
+TD57 Classic #3 _O___ ~I -ACEGLRSY? nYMnn
+TD141 attempt: 2 COPSE n Y m n n
+TD70 Classic #4 _O___ ~CES -AGILRY? ␅
+TD1160000 ␆YYYYY
+TD59 Classic #4 _O___ ~CES -AGILRY? YYYYY
+TD117 attempt: 3 COPSE Y Y Y Y Y
+TD426298 > ␅
+TD12471269 ␆*
+TD135 > *
+TD622 ? ␅
+TD1776440 ␆2
+TD98 ? 2
+TD191 questioning: point
+TD192 Classic #1 _O_E_ ~R -ACGILPSY? ␅
+TD2582327 ␆nYnnn
+TD166 Classic #1 _O_E_ ~R -ACGILPSY? nYnnn
+TD297 attempt: 0 POINT n Y n n n
+TD175 Classic #2 ____E ~OR -ACGILPSY? ␅
+TD1192221 ␆nMnnn
+TD102 Classic #2 ____E ~OR -ACGILPSY? nMnnn
+TD277 attempt: 1 POINT n m n n n
+TD219 Classic #3 _O___ ~IP -ACEGLRSY? ␅
+TD1756009 ␆YYYYY
+TD101 Classic #3 _O___ ~IP -ACEGLRSY? YYYYY
+TD246 attempt: 2 POINT Y Y Y Y Y
+TD259377 > ␅
+TD822907 ␆*
+TD142 > *
+TD1178 ? ␅
+TD3115912 ␆1
+TD114 ? 1
+TD187 questioning: mower
+TD341 Classic #1 _O_E_ ~R -ACGILNPSTY? ␅
+TD3741763 ␆nYnYY
+TD96 Classic #1 _O_E_ ~R -ACGILNPSTY? nYnYY
+TD281 attempt: 0 MOWER n Y n Y Y
+TD238 Classic #2 ____E ~OR -ACGILNPSTY? ␅
+TD1602200 ␆nMnMM
+TD99 Classic #2 ____E ~OR -ACGILNPSTY? nMnMM
+TD248 attempt: 1 MOWER n m n m m
+TD303147 > ␅
+TD680387 ␆*
+TD57 > *
+TD325 ? ␅
+TD2976276 ␆3
+TD69 ? 3
+TD117 questioning: erode
+TD135 Classic #1 _O_ER -ACGILMNPSTWY? ␅
+TD3729481 ␆MMMnn
+TD66 Classic #1 _O_ER -ACGILMNPSTWY? MMMnn
+TD123 attempt: 0 ERODE m m m n n
+TD62 Classic #2 ____E ~OR -ACGILMNPSTWY? ␅
+TD1520079 ␆nYYnY
+TD67 Classic #2 ____E ~OR -ACGILMNPSTWY? nYYnY
+TD144 attempt: 1 ERODE n Y Y n Y
+TD292169 > ␅
+TD759924 ␆*
+TD57 > *
+TD317 ? ␅
+TD4933834 ␄
+TD142 <EOF>
+TD281036 > ␅
+TD1001307 ␆* 1
+TD63 > * 1
+TD142541 ? ␅
+TD2956790 ␆1
+TD102 ? 1
+TD190 questioning: boxer
+TD344 Classic #1 _O_ER -ACDGILMNPSTWY E:1? ␅
+TD4192329 ␆nYnYY
+TD95 Classic #1 _O_ER -ACDGILMNPSTWY E:1? nYnYY
+TD356 attempt: 0 BOXER n Y n Y Y
+TD193 Classic #2 _RO_E -ACDGILMNPSTWY? ␅
+TD488901 ␆*
+TD98 Classic #2 _RO_E -ACDGILMNPSTWY? *
+TD325 Classic #2 _RO_E -ACDGILMNPSTWY? ␅
+TD5426976 ␆YMnMM
+TD106 Classic #2 _RO_E -ACDGILMNPSTWY? YMnMM
+TD245 attempt: 1 BOXER Y m n m m
+TD302464 > ␅
+TD694442 ␆*
+TD63 > *
+TD238 questioning: broke
+TD89 Classic #1 _O_ER -ABCDGILMNPSTWXY? ␅
+TD3172703 ␆nMMMM
+TD60 Classic #1 _O_ER -ABCDGILMNPSTWXY? nMMMM
+TD174 attempt: 0 BROKE n m m m m
+TD69 Classic #2 BRO_E -ACDGILMNPSTWXY? ␅
+TD1407676 ␆YYYYY
+TD61 Classic #2 BRO_E -ACDGILMNPSTWXY? YYYYY
+TD167 attempt: 1 BROKE Y Y Y Y Y
+TD155028 > ␅
+TD645494 ␆*
+TD55 > *
+TD201 questioning: joker
+TD74 Classic #1 _O_ER ~K -ABCDGILMNPSTWXY? ␅
+TD2644044 ␆YYYYY
+TD128 Classic #1 _O_ER ~K -ABCDGILMNPSTWXY? YYYYY
+TD153 attempt: 0 JOKER Y Y Y Y Y
+TD67 📋> ␅
+TD4423787 ␆🙂 Daily Quordle 1776
+TD84 📋> 🙂 Daily Quordle 1776
+TD8 📋> ␅
+TD41 ␆9️⃣8️⃣
+TD4 📋> 9️⃣8️⃣
+TD3 📋> ␅
+TD6 ␆4️⃣3️⃣
+TD2 📋> 4️⃣3️⃣
+TD2 📋> ␅
+TD5 ␆m-w.com/games/quordle/
+TD3 📋> m-w.com/games/quordle/
+TD2 📋> ␅
+TD52116 ␆
+TD59 📋> 
+TD6 📋> ␅
+TD121531 ␄
+TD111 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1776\n9\ufe0f\u20e38\ufe0f\u20e3\n4\ufe0f\u20e33\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1697 result: "\ud83d\ude42 Daily Quordle 1776\n9\ufe0f\u20e38\ufe0f\u20e3\n4\ufe0f\u20e33\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD107 📆 2026-12-05 ? ␅
+TD177244 ␆
+TD66 📆 2026-12-05 ? 
