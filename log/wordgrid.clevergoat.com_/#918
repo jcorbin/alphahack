@@ -1,0 +1,290 @@
+T3013.5399824789783 now: 2026-12-06T14:04:13EST
+TD231 site: https://wordgrid.clevergoat.com/
+TD34 wordlist: nwl2023.txt
+TD92 > ␅
+TD5606576 ␆col 1 ![CSU]
+TD120 > col 1 ![CSU]
+TD1194 rule col: 1 ![CSU]
+TD149 > ␅
+TD4436049 ␆col 2 ~^M
+TD56 > col 2 ~^M
+TD186 rule col: 2 ~^M
+TD51 > ␅
+TD3175498 ␆col 3 ~IN
+TD67 > col 3 ~IN
+TD199 rule col: 3 ~IN
+TD54 > ␅
+TD4347750 ␆row 1 #5
+TD55 > row 1 #5
+TD176 rule row: 1 #5
+TD46 > ␅
+TD4923230 ␆row 2 ~ER$
+TD68 > row 2 ~ER$
+TD211 rule row: 2 ~ER$
+TD51 > ␅
+TD3316421 ␆row 3 ~AL
+TD110 > row 3 ~AL
+TD455 rule row: 3 ~AL
+TD123 > ␅
+TD485441 ␆
+TD111 > 
+TD233 > ␅
+TD2937521 ␆*
+TD101 > *
+TD408512 ? ␅
+TD2627046 ␆1
+TD88 ? 1
+TD137 questioning: 0 trade
+TD44 🌡️ trade 📋 ? ␅
+TD3295925 ␆.12
+TD84 🌡️ trade 📋 ? .12
+TD344 word: 0 trade 0.12
+TD28 questioning: -1 
+TD97 > ␅
+TD459416 ␆*
+TD65 > *
+TD327416 ? ␅
+TD8843294 ␆7
+TD56 ? 7
+TD85 questioning: 1 maids
+TD27 🌡️ maids 📋 ? ␅
+TD2866571 ␆.18
+TD71 🌡️ maids 📋 ? .18
+TD71 word: 1 maids 0.18
+TD15 questioning: -1 
+TD73 > ␅
+TD542959 ␆*
+TD65 > *
+TD335135 ? ␅
+TD1086783 ␆1
+TD58 ? 1
+TD94 questioning: 2 eosin
+TD28 🌡️ eosin 📋 ? ␅
+TD2475000 ␆.03
+TD80 🌡️ eosin 📋 ? .03
+TD75 word: 2 eosin 0.03
+TD15 questioning: -1 
+TD79 > ␅
+TD787796 ␆* 1 1
+TD70 > * 1 1
+TD378992 ? ␅
+TD3823954 ␆9
+TD95 ? 9
+TD187 questioning: 0 haole
+TD45 🌡️ haole 📋 ? ␅
+TD2683555 ␆0
+TD68 🌡️ haole 📋 ? 0
+TD59 word: 0 haole 0.0
+TD12 questioning: -1 
+TD66 > ␅
+TD1688420 ␆* 2 1
+TD82 > * 2 1
+TD304146 ? ␅
+TD1891270 ␆7
+TD67 ? 7
+TD91 questioning: 1 morae
+TD29 🌡️ morae 📋 ? ␅
+TD2748864 ␆.03
+TD69 🌡️ morae 📋 ? .03
+TD67 word: 1 morae 0.03
+TD12 questioning: -1 
+TD74 > ␅
+TD613087 ␆*
+TD119 > *
+TD406055 ? ␅
+TD3971762 ␆2
+TD58 ? 2
+TD97 questioning: 3 gloater
+TD28 🌡️ gloater 📋 ? ␅
+TD2735560 ␆0
+TD67 🌡️ gloater 📋 ? 0
+TD61 word: 3 gloater 0.0
+TD13 questioning: -1 
+TD69 > ␅
+TD464480 ␆*
+TD66 > *
+TD358203 ? ␅
+TD18343911 ␆10
+TD58 ? 10
+TD95 questioning: 4 mankier
+TD31 🌡️ mankier 📋 ? ␅
+TD2692040 ␆.2
+TD91 🌡️ mankier 📋 ? .2
+TD80 word: 4 mankier 0.2
+TD16 questioning: -1 
+TD91 > ␅
+TD471655 ␆*
+TD103 > *
+TD378974 ? ␅
+TD6097640 ␆10
+TD100 ? 10
+TD177 questioning: 5 pinaster
+TD57 🌡️ pinaster 📋 ? ␅
+TD3253296 ␆0
+TD100 🌡️ pinaster 📋 ? 0
+TD99 word: 5 pinaster 0.0
+TD25 questioning: -1 
+TD144 > ␅
+TD2375665 ␆* 2 2 -bot 10
+TD108 > * 2 2 -bot 10
+TD403615 ? ␅
+TD8688533 ␆8
+TD65 ? 8
+TD115 questioning: 4 member
+TD37 🌡️ member 📋 ? ␅
+TD2932522 ␆.31
+TD100 🌡️ member 📋 ? .31
+TD106 word: 4 member 0.31
+TD25 questioning: -1 
+TD129 > ␅
+TD3455147 ␆* 2 2 -bot 10
+TD95 > * 2 2 -bot 10
+TD387078 ? ␅
+TD6951618 ␆1
+TD89 ? 1
+TD119 questioning: 4 merer
+TD35 🌡️ merer 📋 ? ␅
+TD4741497 ␆.17
+TD66 🌡️ merer 📋 ? .17
+TD64 word: 4 merer 0.17
+TD12 questioning: -1 
+TD68 > ␅
+TD2342015 ␆* 2 2 -bot 10
+TD71 > * 2 2 -bot 10
+TD449376 ? ␅
+TD13419558 ␆10
+TD59 ? 10
+TD89 questioning: 4 midfielder
+TD29 🌡️ midfielder 📋 ? ␅
+TD3561855 ␆.1
+TD64 🌡️ midfielder 📋 ? .1
+TD60 word: 4 midfielder 0.1
+TD12 questioning: -1 
+TD70 > ␅
+TD3035197 ␆* 2 2 -bot 10
+TD199 > * 2 2 -bot 10
+TD369047 ? ␅
+TD7679903 ␆7
+TD71 ? 7
+TD88 questioning: 4 milliammeter
+TD28 🌡️ milliammeter 📋 ? ␅
+TD4328775 ␆!
+TD92 🌡️ milliammeter 📋 ? !
+TD97 🌡️ milliammeter 📋 ? ␅
+TD1392182 ␆
+TD60 🌡️ milliammeter 📋 ? 
+TD36 questioning: -1 
+TD70 > ␅
+TD2007976 ␆* 2 2 -bot 10
+TD56 > * 2 2 -bot 10
+TD339296 ? ␅
+TD5351227 ␆6
+TD75 ? 6
+TD105 questioning: 4 mountainboarder
+TD31 🌡️ mountainboarder 📋 ? ␅
+TD5398829 ␆.05
+TD61 🌡️ mountainboarder 📋 ? .05
+TD59 word: 4 mountainboarder 0.05
+TD12 questioning: -1 
+TD64 > ␅
+TD627165 ␆*
+TD79 > *
+TD416691 ? ␅
+TD3857853 ␆2
+TD99 ? 2
+TD167 questioning: 6 nopal
+TD57 🌡️ nopal 📋 ? ␅
+TD3873000 ␆.02
+TD102 🌡️ nopal 📋 ? .02
+TD101 word: 6 nopal 0.02
+TD25 questioning: -1 
+TD134 > ␅
+TD879043 ␆*
+TD99 > *
+TD334131 ? ␅
+TD2718817 ␆7
+TD134 ? 7
+TD187 questioning: 7 mitral
+TD59 🌡️ mitral 📋 ? ␅
+TD2833455 ␆.1
+TD126 🌡️ mitral 📋 ? .1
+TD126 word: 7 mitral 0.1
+TD31 questioning: -1 
+TD253 > ␅
+TD552460 ␆*
+TD114 > *
+TD495697 ? ␅
+TD2241438 ␆9
+TD59 ? 9
+TD95 questioning: 8 altcoin
+TD28 🌡️ altcoin 📋 ? ␅
+TD3604621 ␆
+TD104 🌡️ altcoin 📋 ? 
+TD45 questioning: -1 
+TD84 > ␅
+TD2991596 ␆* 2 3 -bot 10
+TD87 > * 2 3 -bot 10
+TD356527 ? ␅
+TD3250808 ␆1
+TD111 ? 1
+TD117 questioning: 7 malm
+TD32 🌡️ malm 📋 ? ␅
+TD2888033 ␆.19
+TD64 🌡️ malm 📋 ? .19
+TD60 word: 7 malm 0.19
+TD12 questioning: -1 
+TD66 > ␅
+TD6447755 ␆* 2 3 -bot 10
+TD64 > * 2 3 -bot 10
+TD378490 ? ␅
+TD14800806 ␆8
+TD62 ? 8
+TD91 questioning: 7 mechanochemical
+TD31 🌡️ mechanochemical 📋 ? ␅
+TD2982781 ␆0
+TD68 🌡️ mechanochemical 📋 ? 0
+TD60 word: 7 mechanochemical 0.0
+TD13 questioning: -1 
+TD79 > ␅
+TD769084 ␆*
+TD64 > *
+TD386223 ? ␅
+TD4251438 ␆9
+TD70 ? 9
+TD106 questioning: 8 paltering
+TD35 🌡️ paltering 📋 ? ␅
+TD2354456 ␆0
+TD85 🌡️ paltering 📋 ? 0
+TD86 word: 8 paltering 0.0
+TD22 questioning: -1 
+TD123 > ␅
+TD5178921 ␆/res
+TD85 > /res
+TD149 📋> ␅
+TD1212162 ␆Word Grid #918
+TD64 📋> Word Grid #918
+TD6 📋> ␅
+TD38 ␆🦄🌌🌌
+TD3 📋> 🦄🌌🌌
+TD2 📋> ␅
+TD6 ␆🦄🌌🦄
+TD2 📋> 🦄🌌🦄
+TD2 📋> ␅
+TD5 ␆🌌🦄🦄
+TD2 📋> 🌌🦄🦄
+TD2 📋> ␅
+TD5 ␆Rarity: 0.13
+TD2 📋> Rarity: 0.13
+TD2 📋> ␅
+TD93509 ␆https://wordgrid.clevergoat.com/s/918-0.13-98-uffufufuu?ref=shared
+TD72 📋> https://wordgrid.clevergoat.com/s/918-0.13-98-uffufufuu?ref=shared
+TD8 📋> ␅
+TD145349 ␄
+TD123 pasted: {"subject": "content", "method": "read:must:stdin", "content": "Word Grid #918\n\ud83e\udd84\ud83c\udf0c\ud83c\udf0c\n\ud83e\udd84\ud83c\udf0c\ud83e\udd84\n\ud83c\udf0c\ud83e\udd84\ud83e\udd84\nRarity: 0.13\nhttps://wordgrid.clevergoat.com/s/918-0.13-98-uffufufuu?ref=shared"}
+TD374 result: "Word Grid #918\n\ud83e\udd84\ud83c\udf0c\ud83c\udf0c\n\ud83e\udd84\ud83c\udf0c\ud83e\udd84\n\ud83c\udf0c\ud83e\udd84\ud83e\udd84\nRarity: 0.13\nhttps://wordgrid.clevergoat.com/s/918-0.13-98-uffufufuu?ref=shared"
+TD67 > ␅
+TD1249900 ␆/store
+TD54 > /store
+TD123 📆 2026-12-06 ? ␅
+TD430129 ␆
+TD57 📆 2026-12-06 ? 
