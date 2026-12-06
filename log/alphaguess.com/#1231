@@ -1,0 +1,111 @@
+T66.79830265199416 now: 2026-12-06T12:45:25EST
+TD74 site: alphaguess.com
+TD193342 loaded 196501 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (103 words excluded) asof 8c218f2e6177c44e5a419b106413d5723d3933f2
+TD124  ...␅
+TD193960 ␆
+TD61  ...
+TD105 [0 : 98136 : 196501] mac? ␅
+TD838185 ␆
+TD63 [0 : 98136 : 196501] mac? 
+TD66 [0 : 98136 : 196501] mac? ␅
+TD143071 ␆
+TD92 [0 : 98136 : 196501] mac? 
+TD130 [0 : 98136 : 196501] mac? ␅
+TD6048588 ␆a
+TD122 [0 : 98136 : 196501] mac? a
+TD128 progress: 1 98136 mac
+TD123 [98137 : 147297 : 196501] rho? ␅
+TD4150702 ␆b
+TD70 [98137 : 147297 : 196501] rho? b
+TD57 progress: -1 147297 rho
+TD55 [98137 : 122712 : 147297] parol? ␅
+TD2175014 ␆b
+TD66 [98137 : 122712 : 147297] parol? b
+TD62 progress: -1 122712 parol
+TD72 [98137 : 109918 : 122712] ne? ␅
+TD1707399 ␆b
+TD65 [98137 : 109918 : 122712] ne? b
+TD92 progress: -1 109918 ne
+TD136 [98137 : 104000 : 109918] minis? ␅
+TD3221304 ␆a
+TD88 [98137 : 104000 : 109918] minis? a
+TD86 progress: 1 104000 minis
+TD85 [104001 : 106923 : 109918] mora? ␅
+TD3513793 ␆a
+TD118 [104001 : 106923 : 109918] mora? a
+TD129 progress: 1 106923 mora
+TD133 [106924 : 108402 : 109918] mun? ␅
+TD1640820 ␆a
+TD67 [106924 : 108402 : 109918] mun? a
+TD64 progress: 1 108402 mun
+TD80 [108403 : 108909 : 109918] my? ␅
+TD3276604 ␆a
+TD61 [108403 : 108909 : 109918] my? a
+TD62 progress: 1 108909 my
+TD57 [108910 : 109254 : 109918] na? ␅
+TD3392972 ␆b
+TD159 [108910 : 109254 : 109918] na? b
+TD146 progress: -1 109254 na
+TD484 [108910 : 109082 : 109254] myosin? ␅
+TD1698921 ␆a
+TD56 [108910 : 109082 : 109254] myosin? a
+TD55 progress: 1 109082 myosin
+TD75 [109083 : 109168 : 109254] myth? ␅
+TD1889545 ␆b
+TD64 [109083 : 109168 : 109254] myth? b
+TD66 progress: -1 109168 myth
+TD156 [109083 : 109125 : 109168] myrtles? ␅
+TD2285414 ␆a
+TD93 [109083 : 109125 : 109168] myrtles? a
+TD85 progress: 1 109125 myrtles
+TD183 [109126 : 109144 : 109168] mysterious? ␅
+TD1576836 ␆b
+TD67 [109126 : 109144 : 109168] mysterious? b
+TD64 progress: -1 109144 mysterious
+TD149 [109126 : 109135 : 109144] mysost? ␅
+TD1455991 ␆b
+TD87 [109126 : 109135 : 109144] mysost? b
+TD84 progress: -1 109135 mysost
+TD230 [109126 : 109130 : 109135] mysophobes? ␅
+TD5283916 ␆!
+TD57 [109126 : 109130 : 109135] mysophobes? !
+TD250 [109126 : 109130 : 109134] mysophobia? ␅
+TD2594655 ␆b
+TD61 [109126 : 109130 : 109134] mysophobia? b
+TD63 progress: -1 109130 mysophobia
+TD147 [109126 : 109128 : 109130] mysids? ␅
+TD1757499 ␆b
+TD55 [109126 : 109128 : 109130] mysids? b
+TD54 progress: -1 109128 mysids
+TD86 [109126 : 109127 : 109128] mysid? ␅
+TD2293018 ␆b
+TD67 [109126 : 109127 : 109128] mysid? b
+TD69 progress: -1 109127 mysid
+TD138 [109126 : 109126 : 109127] myself? ␅
+TD2725567 ␆it
+TD63 [109126 : 109126 : 109127] myself? it
+TD64 progress: 0 109126 myself
+TD14 [109126 : 109126 : 109127] <Done>.
+TD53 📋> ␅
+TD3977006 ␆🧩 Puzzle #1231
+TD61 📋> 🧩 Puzzle #1231
+TD5 📋> ␅
+TD23 ␆🤔 18 guesses
+TD4 📋> 🤔 18 guesses
+TD3 📋> ␅
+TD7 ␆⏱️ 45s
+TD3 📋> ⏱️ 45s
+TD3 📋> ␅
+TD64106 ␆🔗 alphaguess.com/1231
+TD62 📋> 🔗 alphaguess.com/1231
+TD5 📋> ␅
+TD199188 ␄
+TD143 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1231\n\ud83e\udd14 18 guesses\n\u23f1\ufe0f 45s\n\ud83d\udd17 alphaguess.com/1231"}
+TD82 result: "\ud83e\udde9 Puzzle #1231\n\ud83e\udd14 18 guesses\n\u23f1\ufe0f 45s\n\ud83d\udd17 alphaguess.com/1231"
+TD12 result puzzle: 1231
+TD6 result guesses: 18
+TD5 result time: 45s
+TD4 result link: alphaguess.com/1231
+TD79 📆 2026-12-06 ? ␅
+TD384923 ␆
+TD65 📆 2026-12-06 ? 
