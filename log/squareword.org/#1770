@@ -1,0 +1,246 @@
+T1063.2517498150119 now: 2026-12-06T13:02:01EST
+TD77 site: squareword.org
+TD22 wordlist: nwl2023.txt
+TD27  ...␅
+TD364321 ␆
+TD60  ...
+TD40 🧩  ? ␅
+TD1134830 ␆
+TD108 🧩  ? 
+TD168  ...␅
+TD269924 ␆
+TD89  ...
+TD57 🧩  ? ␅
+TD5073150 ␆#1770
+TD65 🧩  ? #1770
+TD167 puzzle_id: #1770
+TD155 > ␅
+TD1268103 ␆*
+TD86 > *
+TD239573 try? ␅
+TD917523 ␆1
+TD59 try? 1
+TD167 questioning: ["lears", "#5"]
+TD139 #1 <IndexError>  📋 "lears" ? ␅
+TD4030442 ␆_____ ~ A
+TD96 #1 <IndexError>  📋 "lears" ? _____ ~ A
+TD510 attempt 0 LEARS n n m n n
+TD91 #2 <IndexError>  📋 "lears" ? ␅
+TD2024904 ␆__A__ ~ ER
+TD60 #2 <IndexError>  📋 "lears" ? __A__ ~ ER
+TD142 attempt 1 LEARS n m Y m n
+TD70 #3 <IndexError>  📋 "lears" ? ␅
+TD3718418 ␆L____ ~ EARS
+TD72 #3 <IndexError>  📋 "lears" ? L____ ~ EARS
+TD173 attempt 2 LEARS Y m m m m
+TD93 #4 <IndexError>  📋 "lears" ? ␅
+TD2418446 ␆____S ~ E
+TD61 #4 <IndexError>  📋 "lears" ? ____S ~ E
+TD149 attempt 3 LEARS n m n n Y
+TD68 #5 <IndexError>  📋 "lears" ? ␅
+TD4473701 ␆_____ ~ ERS
+TD54 #5 <IndexError>  📋 "lears" ? _____ ~ ERS
+TD134 attempt 4 LEARS n m n m m
+TD167 ? ␅
+TD326493 ␆
+TD64 ? 
+TD86 question done
+TD159 > ␅
+TD592847 ␆*
+TD57 > *
+TD841605 questioning: ["laser", "#3"]
+TD191 #1 _____ ~A -ELRS  📋 "laser" ? ␅
+TD5978996 ␆.
+TD127 #1 _____ ~A -ELRS  📋 "laser" ? .
+TD314 attempt 0 LASER n m n n n
+TD124 #2 __A__ ~ER -LS  📋 "laser" ? ␅
+TD1270000 ␆.
+TD139 #2 __A__ ~ER -LS  📋 "laser" ? .
+TD327 attempt 1 LASER n n n m m
+TD428 #3 L____ ~AERS  📋 "laser" ? ␅
+TD1215146 ␆/it
+TD98 #3 L____ ~AERS  📋 "laser" ? /it
+TD312 attempt 2 LASER Y Y Y Y Y
+TD119 #4 ____S ~E -ALR  📋 "laser" ? ␅
+TD1053048 ␆.
+TD100 #4 ____S ~E -ALR  📋 "laser" ? .
+TD261 attempt 3 LASER n n n m n
+TD88 #5 _____ ~ERS -AL  📋 "laser" ? ␅
+TD938019 ␆.
+TD76 #5 _____ ~ERS -AL  📋 "laser" ? .
+TD216 attempt 4 LASER n n m m m
+TD257 ? ␅
+TD125003 ␆
+TD75 ? 
+TD101 question done
+TD206 > ␅
+TD762487 ␆*
+TD89 > *
+TD715752 try? ␅
+TD2892672 ␄
+TD87 <EOF>
+TD200 > ␅
+TD927441 ␆* 1
+TD58 > * 1
+TD2606 try? ␅
+TD1242572 ␆1
+TD104 try? 1
+TD251 questioning: ["monad", "#1"]
+TD797 #1 _____ ~A -ELRS  📋 "monad" ? ␅
+TD4504491 ␆_____ ~ AO
+TD60 #1 _____ ~A -ELRS  📋 "monad" ? _____ ~ AO
+TD156 attempt 0 MONAD n m n m n
+TD127 #2 __A__ ~ER -ALS  📋 "monad" ? ␅
+TD1810940 ␆.
+TD115 #2 __A__ ~ER -ALS  📋 "monad" ? .
+TD224 attempt 1 MONAD n n n n n
+TD89 #4 ____S ~E -ALRS  📋 "monad" ? ␅
+TD4948216 ␆____S ~ EON
+TD88 #4 ____S ~E -ALRS  📋 "monad" ? ____S ~ EON
+TD205 attempt 3 MONAD n m m n n
+TD552 #5 _____ ~ERS -AL  📋 "monad" ? ␅
+TD3090360 ␆_O___ ~ ERS
+TD54 #5 _____ ~ERS -AL  📋 "monad" ? _O___ ~ ERS
+TD129 attempt 4 MONAD n Y n n n
+TD165 ? ␅
+TD297511 ␆
+TD65 ? 
+TD79 question done
+TD168 > ␅
+TD501942 ␆*
+TD62 > *
+TD485106 try? ␅
+TD2558796 ␆2
+TD57 try? 2
+TD155 questioning: ["ovens", "#4"]
+TD283 #1 _____ ~AO -DELMNRS  📋 "ovens" ? ␅
+TD3432331 ␆.
+TD103 #1 _____ ~AO -DELMNRS  📋 "ovens" ? .
+TD215 attempt 0 OVENS m n n n n
+TD77 #2 __A__ ~ER -ADLMNOS  📋 "ovens" ? ␅
+TD2061307 ␆.
+TD61 #2 __A__ ~ER -ADLMNOS  📋 "ovens" ? .
+TD139 attempt 1 OVENS n n m n n
+TD50 #4 ____S ~ENO -ADLMRS  📋 "ovens" ? ␅
+TD890433 ␆/it
+TD87 #4 ____S ~ENO -ADLMRS  📋 "ovens" ? /it
+TD211 attempt 3 OVENS Y Y Y Y Y
+TD66 #5 _O___ ~ERS -ADLMN  📋 "ovens" ? ␅
+TD1849995 ␆.
+TD110 #5 _O___ ~ERS -ADLMN  📋 "ovens" ? .
+TD304 attempt 4 OVENS n n m n m
+TD554 ? ␅
+TD164753 ␆
+TD56 ? 
+TD61 question done
+TD158 > ␅
+TD398281 ␆*
+TD162 > *
+TD1520118 try? ␅
+TD1810629 ␆1
+TD64 try? 1
+TD169 questioning: ["about", "#1"]
+TD229 #1 _____ ~AO -DELMNRSV  📋 "about" ? ␅
+TD6419767 ␆AB__T ~ OB
+TD99 #1 _____ ~AO -DELMNRSV  📋 "about" ? AB__T ~ OB
+TD245 attempt 0 ABOUT Y Y m n Y
+TD165 #2 __A__ ~ER -ADLMNOSV  📋 "about" ? ␅
+TD1357101 ␆.
+TD97 #2 __A__ ~ER -ADLMNOSV  📋 "about" ? .
+TD226 attempt 1 ABOUT n n n n n
+TD88 #5 _O___ ~ERS -ADLMNOV  📋 "about" ? ␅
+TD1490431 ␆.
+TD156 #5 _O___ ~ERS -ADLMNOV  📋 "about" ? .
+TD488 attempt 4 ABOUT n n n n n
+TD518 ? ␅
+TD154387 ␆
+TD71 ? 
+TD75 question done
+TD201 > ␅
+TD433011 ␆*
+TD56 > *
+TD2198866 questioning: ["abbot", "#1"]
+TD247 #1 AB__T ~O -DELMNRSUV  📋 "abbot" ? ␅
+TD3955743 ␆/it
+TD82 #1 AB__T ~O -DELMNRSUV  📋 "abbot" ? /it
+TD247 attempt 0 ABBOT Y Y Y Y Y
+TD98 #2 __A__ ~ER -ABDLMNOSTUV  📋 "abbot" ? ␅
+TD2565705 ␆.
+TD84 #2 __A__ ~ER -ABDLMNOSTUV  📋 "abbot" ? .
+TD369 attempt 1 ABBOT n n n n n
+TD177 #5 _O___ ~ERS -ABDLMNOTUV  📋 "abbot" ? ␅
+TD1448623 ␆.
+TD135 #5 _O___ ~ERS -ABDLMNOTUV  📋 "abbot" ? .
+TD362 attempt 4 ABBOT n n n n n
+TD794 ? ␅
+TD451525 ␆
+TD129 ? 
+TD148 question done
+TD690 > ␅
+TD561841 ␆*
+TD55 > *
+TD1570750 questioning: ["grape", "#2"]
+TD208 #2 __A__ ~ER -ABDLMNOSTUV  📋 "grape" ? ␅
+TD3630638 ␆/it
+TD57 #2 __A__ ~ER -ABDLMNOSTUV  📋 "grape" ? /it
+TD142 attempt 1 GRAPE Y Y Y Y Y
+TD62 #5 _O___ ~ERS -ABDLMNOTUV  📋 "grape" ? ␅
+TD4985178 ␆_O__E ~ RS
+TD84 #5 _O___ ~ERS -ABDLMNOTUV  📋 "grape" ? _O__E ~ RS
+TD220 attempt 4 GRAPE n m n n Y
+TD341 ? ␅
+TD244125 ␆
+TD81 ? 
+TD101 question done
+TD233 > ␅
+TD396860 ␆*
+TD70 > *
+TD1121648 questioning: ["worse", "#5"]
+TD198 #5 _O__E ~RS -ABDGLMNOPTUV  📋 "worse" ? ␅
+TD2937967 ␆/it
+TD64 #5 _O__E ~RS -ABDGLMNOPTUV  📋 "worse" ? /it
+TD155 attempt 4 WORSE Y Y Y Y Y
+TD149 ? ␅
+TD314751 ␆
+TD86 ? 
+TD66 question done
+TD30840 📋> ␅
+TD244422 ␆
+TD69 📋> 
+TD6 📋> ␅
+TD5841935 ␆squareword.org 1770: 8 guesses
+TD68 📋> squareword.org 1770: 8 guesses
+TD7 📋> ␅
+TD25 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD8 ␆🟩🟩🟨🟨🟩
+TD2 📋> 🟩🟩🟨🟨🟩
+TD2 📋> ␅
+TD5 ␆🟨🟨🟩🟨🟨
+TD2 📋> 🟨🟨🟩🟨🟨
+TD2 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD6 ␆🟨🟩🟨🟨🟨
+TD2 📋> 🟨🟩🟨🟨🟨
+TD3 📋> ␅
+TD4 ␆
+TD3 📋> 
+TD3 📋> ␅
+TD5 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD3 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD166544 ␆#squareword #squareword1770
+TD60 📋> #squareword #squareword1770
+TD6 📋> ␅
+TD283413 ␄
+TD108 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\nsquareword.org 1770: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1770"}
+TD423 result: "\nsquareword.org 1770: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1770"
+TD100 📆 2026-12-06 ? ␅
+TD952242 ␆
+TD325 📆 2026-12-06 ? 
