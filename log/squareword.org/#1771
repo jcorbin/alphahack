@@ -1,0 +1,230 @@
+T4872.348324599006 now: 2026-12-07T15:17:05EST
+TD415 site: squareword.org
+TD48 wordlist: nwl2023.txt
+TD64  ...␅
+TD494403 ␆
+TD61  ...
+TD40 🧩  ? ␅
+TD746090 ␆
+TD87 🧩  ? 
+TD154  ...␅
+TD231305 ␆
+TD96  ...
+TD69 🧩  ? ␅
+TD7153412 ␆#1771
+TD126 🧩  ? #1771
+TD287 puzzle_id: #1771
+TD219 > ␅
+TD780633 ␆*
+TD128 > *
+TD223109 try? ␅
+TD526963 ␆1
+TD86 try? 1
+TD290 questioning: ["arise", "#5"]
+TD291 #1 <IndexError>  📋 "arise" ? ␅
+TD3718069 ␆___S_ ~ AS
+TD57 #1 <IndexError>  📋 "arise" ? ___S_ ~ AS
+TD359 attempt 0 ARISE m n n Y n
+TD72 #2 <IndexError>  📋 "arise" ? ␅
+TD1865945 ␆_____ ~ I
+TD58 #2 <IndexError>  📋 "arise" ? _____ ~ I
+TD146 attempt 1 ARISE n n m n n
+TD66 #3 <IndexError>  📋 "arise" ? ␅
+TD2125587 ␆_____ ~ IE
+TD86 #3 <IndexError>  📋 "arise" ? _____ ~ IE
+TD177 attempt 2 ARISE n n m n m
+TD88 #4 <IndexError>  📋 "arise" ? ␅
+TD4514727 ␆_____ ~ S
+TD113 #4 <IndexError>  📋 "arise" ? _____ ~ S
+TD261 attempt 3 ARISE n n n m n
+TD128 #5 <IndexError>  📋 "arise" ? ␅
+TD1686226 ␆_R_S_ 
+TD70 #5 <IndexError>  📋 "arise" ? _R_S_ 
+TD144 attempt 4 ARISE n Y n Y n
+TD176 ? ␅
+TD350897 ␆
+TD56 ? 
+TD71 question done
+TD153 > ␅
+TD2197366 ␆* 4
+TD56 > * 4
+TD350876 try? ␅
+TD1125758 ␄
+TD114 <EOF>
+TD226 > ␅
+TD1040224 ␆* 2
+TD53 > * 2
+TD118188 try? ␅
+TD1005454 ␄
+TD85 <EOF>
+TD178 > ␅
+TD646990 ␆* 4
+TD78 > * 4
+TD5616 try? ␅
+TD1253369 ␆1
+TD121 try? 1
+TD396 questioning: ["lunts", "#4"]
+TD301 #1 ___S_ ~A -EIR  📋 "lunts" ? ␅
+TD7241131 ␆___S_ ~ AS
+TD101 #1 ___S_ ~A -EIR  📋 "lunts" ? ___S_ ~ AS
+TD289 attempt 0 LUNTS n n n n m
+TD251 #2 _____ ~I -AERS  📋 "lunts" ? ␅
+TD2487105 ␆__NT_ ~ I
+TD61 #2 _____ ~I -AERS  📋 "lunts" ? __NT_ ~ I
+TD147 attempt 1 LUNTS n n Y Y n
+TD81 #3 _____ ~EI -ARS  📋 "lunts" ? ␅
+TD4261536 ␆__N__ ~ IEUN
+TD94 #3 _____ ~EI -ARS  📋 "lunts" ? __N__ ~ IEUN
+TD208 attempt 2 LUNTS n m Y n n
+TD298 #4 _____ ~S -AEIR  📋 "lunts" ? ␅
+TD3941300 ␆L___S ~ N
+TD62 #4 _____ ~S -AEIR  📋 "lunts" ? L___S ~ N
+TD233 attempt 3 LUNTS Y n m n Y
+TD152 #5 _R_S_ -AEI  📋 "lunts" ? ␅
+TD847225 ␆
+TD65 #5 _R_S_ -AEI  📋 "lunts" ? 
+TD200 #5 _R_S_ -AEI  ? ␅
+TD3442406 ␆_R_S_ ~ T
+TD94 #5 _R_S_ -AEI  ? _R_S_ ~ T
+TD209 attempt 4 LUNTS n n n m n
+TD440 ? ␅
+TD273987 ␆
+TD63 ? 
+TD72 question done
+TD166 > ␅
+TD656297 ␆*
+TD62 > *
+TD886637 questioning: ["ennui", "#3"]
+TD184 #1 ___S_ ~A -EILNRTU  📋 "ennui" ? ␅
+TD11461094 ␆___S_ ~ AS
+TD132 #1 ___S_ ~A -EILNRTU  📋 "ennui" ? ___S_ ~ AS
+TD286 attempt 0 ENNUI n n n n n
+TD126 #2 __NT_ ~I -AELRSU  📋 "ennui" ? ␅
+TD1565271 ␆.
+TD55 #2 __NT_ ~I -AELRSU  📋 "ennui" ? .
+TD131 attempt 1 ENNUI n n Y n m
+TD45 #3 __N__ ~EIU -ALRST  📋 "ennui" ? ␅
+TD896827 ␆/it
+TD103 #3 __N__ ~EIU -ALRST  📋 "ennui" ? /it
+TD310 attempt 2 ENNUI Y Y Y Y Y
+TD198 #4 L___S ~N -AEIRTU  📋 "ennui" ? ␅
+TD1734591 ␆.
+TD134 #4 L___S ~N -AEIRTU  📋 "ennui" ? .
+TD623 attempt 3 ENNUI n m m n n
+TD150 #5 _R_S_ ~T -AEILNSU  📋 "ennui" ? ␅
+TD1380970 ␆.
+TD126 #5 _R_S_ ~T -AEILNSU  📋 "ennui" ? .
+TD327 attempt 4 ENNUI n n n n n
+TD662 ? ␅
+TD180474 ␆
+TD138 ? 
+TD414 question done
+TD1305 > ␅
+TD426974 ␆*
+TD130 > *
+TD537775 questioning: ["loons", "#4"]
+TD174 #1 ___S_ ~A -EILNRTU  📋 "loons" ? ␅
+TD5946386 ␆___S_ ~ AS
+TD112 #1 ___S_ ~A -EILNRTU  📋 "loons" ? ___S_ ~ AS
+TD737 attempt 0 LOONS n n n n m
+TD672 #2 __NT_ ~I -AELRSU  📋 "loons" ? ␅
+TD3840721 ␆__NT_ ~ IO
+TD86 #2 __NT_ ~I -AELRSU  📋 "loons" ? __NT_ ~ IO
+TD183 attempt 1 LOONS n m m n n
+TD107 #4 L___S ~N -AEIRTU  📋 "loons" ? ␅
+TD1262624 ␆/it
+TD88 #4 L___S ~N -AEIRTU  📋 "loons" ? /it
+TD196 attempt 3 LOONS Y Y Y Y Y
+TD70 #5 _R_S_ ~T -AEILNSU  📋 "loons" ? ␅
+TD1206555 ␆.
+TD80 #5 _R_S_ ~T -AEILNSU  📋 "loons" ? .
+TD261 attempt 4 LOONS n n n n n
+TD397 ? ␅
+TD162672 ␆
+TD96 ? 
+TD113 question done
+TD379 > ␅
+TD444154 ␆*
+TD95 > *
+TD658850 questioning: ["pinto", "#2"]
+TD184 #1 ___S_ ~A -EILNORTU  📋 "pinto" ? ␅
+TD5583114 ␆___S_ ~ AS
+TD83 #1 ___S_ ~A -EILNORTU  📋 "pinto" ? ___S_ ~ AS
+TD236 attempt 0 PINTO n n n n n
+TD280 #2 __NT_ ~IO -AELNRSU  📋 "pinto" ? ␅
+TD1167792 ␆/it
+TD95 #2 __NT_ ~IO -AELNRSU  📋 "pinto" ? /it
+TD217 attempt 1 PINTO Y Y Y Y Y
+TD71 #5 _R_S_ ~T -AEILNOSU  📋 "pinto" ? ␅
+TD1642835 ␆.
+TD82 #5 _R_S_ ~T -AEILNOSU  📋 "pinto" ? .
+TD269 attempt 4 PINTO n n n m n
+TD406 ? ␅
+TD168060 ␆
+TD56 ? 
+TD65 question done
+TD140 > ␅
+TD508248 ␆*
+TD59 > *
+TD1306818 questioning: ["smash", "#1"]
+TD172 #1 ___S_ ~A -EILNOPRTU  📋 "smash" ? ␅
+TD3099087 ␆/it
+TD61 #1 ___S_ ~A -EILNOPRTU  📋 "smash" ? /it
+TD134 attempt 0 SMASH Y Y Y Y Y
+TD59 #5 _R_S_ ~T -AEILNOPSU  📋 "smash" ? ␅
+TD1489795 ␆.
+TD224 #5 _R_S_ ~T -AEILNOPSU  📋 "smash" ? .
+TD1157 attempt 4 SMASH n n n Y n
+TD586 ? ␅
+TD168110 ␆
+TD125 ? 
+TD139 question done
+TD476 > ␅
+TD415637 ␆*
+TD100 > *
+TD1066287 questioning: ["tryst", "#5"]
+TD200 #5 _R_S_ ~T -AEHILMNOPU  📋 "tryst" ? ␅
+TD2905942 ␆/it
+TD81 #5 _R_S_ ~T -AEHILMNOPU  📋 "tryst" ? /it
+TD274 attempt 4 TRYST Y Y Y Y Y
+TD187 ? ␅
+TD460126 ␆
+TD70 ? 
+TD65 question done
+TD38701 📋> ␅
+TD5568340 ␆squareword.org 1771: 7 guesses
+TD60 📋> squareword.org 1771: 7 guesses
+TD6 📋> ␅
+TD26 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD8 ␆🟨🟨🟨🟩🟨
+TD2 📋> 🟨🟨🟨🟩🟨
+TD2 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD5 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆🟨🟩🟨🟩🟨
+TD1 📋> 🟨🟩🟨🟩🟨
+TD1 📋> ␅
+TD5 ␆
+TD1 📋> 
+TD1 📋> ␅
+TD4 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD119648 ␆#squareword #squareword1771
+TD59 📋> #squareword #squareword1771
+TD6 📋> ␅
+TD176202 ␄
+TD104 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1771: 7 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1771"}
+TD400 result: "squareword.org 1771: 7 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1771"
+TD52 📆 2026-12-07 ? ␅
+TD347550 ␆
+TD59 📆 2026-12-07 ? 
