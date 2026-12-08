@@ -1,0 +1,255 @@
+T862.0404239640047 now: 2026-12-08T09:58:07EST
+TD203 site: squareword.org
+TD43 wordlist: nwl2023.txt
+TD62  ...␅
+TD439187 ␆
+TD98  ...
+TD71 🧩  ? ␅
+TD9693578 ␆#1772
+TD159 🧩  ? #1772
+TD360 puzzle_id: #1772
+TD415 > ␅
+TD992273 ␆*
+TD137 > *
+TD232631 try? ␅
+TD662316 ␆1
+TD56 try? 1
+TD158 questioning: ["arose", "#5"]
+TD173 #1 <IndexError>  📋 "arose" ? ␅
+TD3469388 ␆_____ ~ AS
+TD144 #1 <IndexError>  📋 "arose" ? _____ ~ AS
+TD795 attempt 0 AROSE m n n m n
+TD140 #2 <IndexError>  📋 "arose" ? ␅
+TD3885990 ␆A___E ~ RE
+TD83 #2 <IndexError>  📋 "arose" ? A___E ~ RE
+TD252 attempt 1 AROSE Y m n n Y
+TD121 #3 <IndexError>  📋 "arose" ? ␅
+TD2381710 ␆_____ ~ SE
+TD94 #3 <IndexError>  📋 "arose" ? _____ ~ SE
+TD290 attempt 2 AROSE n n n m m
+TD152 #4 <IndexError>  📋 "arose" ? ␅
+TD3444501 ␆____E ~ SE
+TD116 #4 <IndexError>  📋 "arose" ? ____E ~ SE
+TD294 attempt 3 AROSE n n n m Y
+TD141 #5 <IndexError>  📋 "arose" ? ␅
+TD3319896 ␆_____ ~ ASE
+TD116 #5 <IndexError>  📋 "arose" ? _____ ~ ASE
+TD307 attempt 4 AROSE m n n m m
+TD413 ? ␅
+TD654797 ␆
+TD62 ? 
+TD76 question done
+TD140 > ␅
+TD590392 ␆*
+TD83 > *
+TD652278 try? ␅
+TD1552996 ␄
+TD132 <EOF>
+TD381 > ␅
+TD1095046 ␆* 3
+TD57 > * 3
+TD6679 try? ␅
+TD5764706 ␆7
+TD118 try? 7
+TD328 questioning: ["ludes", "#3"]
+TD406 #1 _____ ~AS -EOR  📋 "ludes" ? ␅
+TD4221718 ␆_____ ~ ASL
+TD116 #1 _____ ~AS -EOR  📋 "ludes" ? _____ ~ ASL
+TD258 attempt 0 LUDES m n n n m
+TD161 #2 A___E ~R -OS  📋 "ludes" ? ␅
+TD3520514 ␆A___E ~ RE
+TD58 #2 A___E ~R -OS  📋 "ludes" ? A___E ~ RE
+TD125 attempt 1 LUDES n n n m n
+TD74 #3 _____ ~ES -AOR  📋 "ludes" ? ␅
+TD4118706 ␆___E_ ~ SU
+TD103 #3 _____ ~ES -AOR  📋 "ludes" ? ___E_ ~ SU
+TD226 attempt 2 LUDES n m n Y m
+TD130 #4 ____E ~S -AOR  📋 "ludes" ? ␅
+TD5559018 ␆____E ~ SE
+TD138 #4 ____E ~S -AOR  📋 "ludes" ? ____E ~ SE
+TD295 attempt 3 LUDES n n n m m
+TD603 #5 _____ ~AES -OR  📋 "ludes" ? ␅
+TD4401163 ␆___E_ ~ ASED
+TD89 #5 _____ ~AES -OR  📋 "ludes" ? ___E_ ~ ASED
+TD255 attempt 4 LUDES n n m Y m
+TD342 ? ␅
+TD2165136 ␆
+TD108 ? 
+TD211 question done
+TD430 > ␅
+TD3430553 ␆*
+TD111 > *
+TD701609 try? ␅
+TD2567942 ␄
+TD74 <EOF>
+TD174 > ␅
+TD913850 ␆* 1
+TD108 > * 1
+TD2978 try? ␅
+TD4848684 ␆2
+TD92 try? 2
+TD183 questioning: ["salty", "#1"]
+TD170 #1 _____ ~ALS -DEORU  📋 "salty" ? ␅
+TD4164014 ␆.
+TD80 #1 _____ ~ALS -DEORU  📋 "salty" ? .
+TD234 attempt 0 SALTY m m m n n
+TD104 #2 A___E ~R -DLOSU  📋 "salty" ? ␅
+TD3917040 ␆A___E ~ RE
+TD114 #2 A___E ~R -DLOSU  📋 "salty" ? A___E ~ RE
+TD258 attempt 1 SALTY n n n n n
+TD159 #3 ___E_ ~SU -ADLOR  📋 "salty" ? ␅
+TD2932710 ␆___E_ ~ SUT
+TD55 #3 ___E_ ~SU -ADLOR  📋 "salty" ? ___E_ ~ SUT
+TD127 attempt 2 SALTY m n n m n
+TD77 #4 ____E ~S -ADLORU  📋 "salty" ? ␅
+TD3453686 ␆S___E ~ E
+TD114 #4 ____E ~S -ADLORU  📋 "salty" ? S___E ~ E
+TD297 attempt 3 SALTY Y n n n n
+TD195 #5 ___E_ ~ADS -LORU  📋 "salty" ? ␅
+TD2896322 ␆_A_E_ ~ SED
+TD66 #5 ___E_ ~ADS -LORU  📋 "salty" ? _A_E_ ~ SED
+TD152 attempt 4 SALTY m Y n n n
+TD220 ? ␅
+TD262197 ␆
+TD78 ? 
+TD119 question done
+TD205 > ␅
+TD471478 ␆*
+TD83 > *
+TD618394 questioning: ["psalm", "#1"]
+TD190 #1 _____ ~ALS -DEORTUY  📋 "psalm" ? ␅
+TD3646037 ␆/it
+TD63 #1 _____ ~ALS -DEORTUY  📋 "psalm" ? /it
+TD151 attempt 0 PSALM Y Y Y Y Y
+TD54 #2 A___E ~R -ADLOSTUY  📋 "psalm" ? ␅
+TD4853224 ␆A___E ~ RE
+TD119 #2 A___E ~R -ADLOSTUY  📋 "psalm" ? A___E ~ RE
+TD323 attempt 1 PSALM n n n n n
+TD144 #3 ___E_ ~STU -ADLORY  📋 "psalm" ? ␅
+TD2467054 ␆___E_ ~ SUTP
+TD70 #3 ___E_ ~STU -ADLORY  📋 "psalm" ? ___E_ ~ SUTP
+TD162 attempt 2 PSALM m m n n n
+TD148 #4 S___E -ADLORTUY  📋 "psalm" ? ␅
+TD3081785 ␆S___E ~ E
+TD111 #4 S___E -ADLORTUY  📋 "psalm" ? S___E ~ E
+TD299 attempt 3 PSALM n n n n n
+TD182 #5 _A_E_ ~DS -LORTUY  📋 "psalm" ? ␅
+TD4264678 ␆_A_E_ ~ SED
+TD79 #5 _A_E_ ~DS -LORTUY  📋 "psalm" ? _A_E_ ~ SED
+TD233 attempt 4 PSALM n m n n n
+TD231 ? ␅
+TD247943 ␆
+TD69 ? 
+TD83 question done
+TD147 > ␅
+TD485853 ␆*
+TD57 > *
+TD1811250 questioning: ["aerie", "#2"]
+TD212 #2 A___E ~R -ADLMOPSTUY  📋 "aerie" ? ␅
+TD5471746 ␆/it
+TD105 #2 A___E ~R -ADLMOPSTUY  📋 "aerie" ? /it
+TD224 attempt 1 AERIE Y Y Y Y Y
+TD80 #3 ___E_ ~PSTU -ADLMORY  📋 "aerie" ? ␅
+TD2852857 ␆.
+TD116 #3 ___E_ ~PSTU -ADLMORY  📋 "aerie" ? .
+TD465 attempt 2 AERIE n n n n n
+TD118 #4 S___E -ADLMOPRSTUY  📋 "aerie" ? ␅
+TD6024892 ␆S___E ~ EI
+TD133 #4 S___E -ADLMOPRSTUY  📋 "aerie" ? S___E ~ EI
+TD254 attempt 3 AERIE n m n m Y
+TD160 #5 _A_E_ ~DS -ALMOPRTUY  📋 "aerie" ? ␅
+TD4956572 ␆_A_E_ ~ SED
+TD58 #5 _A_E_ ~DS -ALMOPRTUY  📋 "aerie" ? _A_E_ ~ SED
+TD124 attempt 4 AERIE n m n n m
+TD198 ? ␅
+TD202979 ␆
+TD84 ? 
+TD114 question done
+TD369 > ␅
+TD518353 ␆*
+TD99 > *
+TD1421160 questioning: ["upset", "#3"]
+TD189 #3 ___E_ ~PSTU -ADEILMORY  📋 "upset" ? ␅
+TD2555865 ␆/it
+TD67 #3 ___E_ ~PSTU -ADEILMORY  📋 "upset" ? /it
+TD147 attempt 2 UPSET Y Y Y Y Y
+TD59 #4 S___E ~I -ADLMOPRSTUY  📋 "upset" ? ␅
+TD3336189 ␆S___E ~ EI
+TD79 #4 S___E ~I -ADLMOPRSTUY  📋 "upset" ? S___E ~ EI
+TD202 attempt 3 UPSET n n n m n
+TD91 #5 _A_E_ ~DS -AILMOPRTUY  📋 "upset" ? ␅
+TD2906399 ␆_ASE_ ~ ED
+TD74 #5 _A_E_ ~DS -AILMOPRTUY  📋 "upset" ? _ASE_ ~ ED
+TD230 attempt 4 UPSET n n Y Y n
+TD290 ? ␅
+TD218625 ␆
+TD104 ? 
+TD129 question done
+TD429 > ␅
+TD428646 ␆*
+TD140 > *
+TD1455604 questioning: ["eased", "#5"]
+TD177 #4 S___E ~I -ADLMOPRSTUY  📋 "eased" ? ␅
+TD5789808 ␆S___E ~ EI
+TD119 #4 S___E ~I -ADLMOPRSTUY  📋 "eased" ? S___E ~ EI
+TD275 attempt 3 EASED m n n m n
+TD267 #5 _ASE_ ~D -AILMOPRTUY  📋 "eased" ? ␅
+TD601373 ␆/it
+TD56 #5 _ASE_ ~D -AILMOPRTUY  📋 "eased" ? /it
+TD126 attempt 4 EASED Y Y Y Y Y
+TD130 ? ␅
+TD111053 ␆
+TD66 ? 
+TD65 question done
+TD199 > ␅
+TD425775 ␆*
+TD109 > *
+TD933978 try? ␅
+TD1833771 ␆1
+TD87 try? 1
+TD216 questioning: ["siege", "#4"]
+TD187 #4 S___E ~I -ADLMOPRSTUY  📋 "siege" ? ␅
+TD2507932 ␆/it
+TD74 #4 S___E ~I -ADLMOPRSTUY  📋 "siege" ? /it
+TD155 attempt 3 SIEGE Y Y Y Y Y
+TD170 ? ␅
+TD382323 ␆
+TD62 ? 
+TD59 question done
+TD31941 📋> ␅
+TD5493923 ␆squareword.org 1772: 8 guesses
+TD102 📋> squareword.org 1772: 8 guesses
+TD8 📋> ␅
+TD36 ␆
+TD4 📋> 
+TD3 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD4 ␆🟨🟨🟨🟩🟨
+TD2 📋> 🟨🟨🟨🟩🟨
+TD1 📋> ␅
+TD4 ␆🟩🟨🟨🟨🟩
+TD2 📋> 🟩🟨🟨🟨🟩
+TD1 📋> ␅
+TD4 ␆🟨🟩🟨🟩🟨
+TD1 📋> 🟨🟩🟨🟩🟨
+TD1 📋> ␅
+TD4 ␆
+TD2 📋> 
+TD1 📋> ␅
+TD5 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD108874 ␆#squareword #squareword1772
+TD89 📋> #squareword #squareword1772
+TD14 📋> ␅
+TD179976 ␄
+TD160 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1772: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1772"}
+TD937 result: "squareword.org 1772: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1772"
+TD150 📆 2026-12-08 ? ␅
+TD353478 ␆
+TD66 📆 2026-12-08 ? 
