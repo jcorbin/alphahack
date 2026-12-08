@@ -1,0 +1,161 @@
+T356.9180528940051 now: 2026-12-08T09:49:42EST
+TD137 site: https://www.merriam-webster.com/games/quordle/#/
+TD24 wordlist: nwl2023.txt
+TD7 num_words: 4
+TD129  ...␅
+TD458922 ␆
+TD114  ...
+TD859282 > ␅
+TD6793971 ␆*
+TD117 > *
+TD101956 ? ␅
+TD739211 ␆1
+TD125 ? 1
+TD205 questioning: raise
+TD200 Classic #1 _____? ␅
+TD2359501 ␆MnnYn
+TD140 Classic #1 _____? MnnYn
+TD489 attempt: 0 RAISE m n n Y n
+TD126 Classic #2 _____? ␅
+TD1664418 ␆MnnnY
+TD132 Classic #2 _____? MnnnY
+TD309 attempt: 1 RAISE m n n n Y
+TD126 Classic #3 _____? ␅
+TD1308989 ␆nnnnn
+TD166 Classic #3 _____? nnnnn
+TD277 attempt: 2 RAISE n n n n n
+TD124 Classic #4 _____? ␅
+TD1039578 ␆nnnnn
+TD153 Classic #4 _____? nnnnn
+TD370 attempt: 3 RAISE n n n n n
+TD796255 > ␅
+TD789052 ␆*
+TD209 > *
+TD6722 ? ␅
+TD976619 ␆1
+TD117 ? 1
+TD200 questioning: lynch
+TD197 Classic #1 ___S_ ~R -AEI? ␅
+TD2455191 ␆nnnMn
+TD111 Classic #1 ___S_ ~R -AEI? nnnMn
+TD228 attempt: 0 LYNCH n n n m n
+TD114 Classic #2 ____E ~R -AIS? ␅
+TD1071206 ␆nnnnn
+TD134 Classic #2 ____E ~R -AIS? nnnnn
+TD355 attempt: 1 LYNCH n n n n n
+TD169 Classic #3 _____ -AEIRS? ␅
+TD2144425 ␆nMnMn
+TD238 Classic #3 _____ -AEIRS? nMnMn
+TD321 attempt: 2 LYNCH n m n m n
+TD127 Classic #4 _____ -AEIRS? ␅
+TD1098515 ␆nMnnn
+TD114 Classic #4 _____ -AEIRS? nMnnn
+TD236 attempt: 3 LYNCH n m n n n
+TD880695 > ␅
+TD853359 ␆*
+TD113 > *
+TD670 ? ␅
+TD1299070 ␆1
+TD115 ? 1
+TD187 questioning: crust
+TD210 Classic #1 ___S_ ~CR -AEHILNY? ␅
+TD3527933 ␆YYYYY
+TD108 Classic #1 ___S_ ~CR -AEHILNY? YYYYY
+TD369 attempt: 0 CRUST Y Y Y Y Y
+TD210 Classic #2 ____E ~R -ACHILNSY? ␅
+TD1435623 ␆nMnnn
+TD126 Classic #2 ____E ~R -ACHILNSY? nMnnn
+TD280 attempt: 1 CRUST n m n n n
+TD154 Classic #3 _____ ~CY -AEHILNRS? ␅
+TD1580480 ␆MnMnn
+TD110 Classic #3 _____ ~CY -AEHILNRS? MnMnn
+TD355 attempt: 2 CRUST m n m n n
+TD279 Classic #4 _____ ~Y -ACEHILNRS? ␅
+TD1647805 ␆nnMnn
+TD129 Classic #4 _____ ~Y -ACEHILNRS? nnMnn
+TD330 attempt: 3 CRUST n n m n n
+TD719566 > ␅
+TD860535 ␆*
+TD436 > *
+TD1779 ? ␅
+TD3597068 ␆2
+TD144 ? 2
+TD254 questioning: mucky
+TD271 Classic #2 ____E ~R -ACHILNSTUY? ␅
+TD2819844 ␆nnnnn
+TD135 Classic #2 ____E ~R -ACHILNSTUY? nnnnn
+TD279 attempt: 1 MUCKY n n n n n
+TD148 Classic #3 _____ ~CUY -AEHILNRST? ␅
+TD983520 ␆YYYYY
+TD122 Classic #3 _____ ~CUY -AEHILNRST? YYYYY
+TD271 attempt: 2 MUCKY Y Y Y Y Y
+TD144 Classic #4 _____ ~UY -ACEHILNRST? ␅
+TD2683747 ␆nYnnY
+TD98 Classic #4 _____ ~UY -ACEHILNRST? nYnnY
+TD266 attempt: 3 MUCKY n Y n n Y
+TD398890 > ␅
+TD37697 ␆
+TD118 > 
+TD167 > ␅
+TD974060 ␆*
+TD110 > *
+TD1306 ? ␅
+TD1644284 ␆1
+TD113 ? 1
+TD198 questioning: fudgy
+TD208 Classic #2 ____E ~R -ACHIKLMNSTUY? ␅
+TD2956724 ␆nnnYn
+TD118 Classic #2 ____E ~R -ACHIKLMNSTUY? nnnYn
+TD251 attempt: 1 FUDGY n n n Y n
+TD111 Classic #4 _U__Y -ACEHIKLMNRST? ␅
+TD1594470 ␆MYnnY
+TD98 Classic #4 _U__Y -ACEHIKLMNRST? MYnnY
+TD226 attempt: 3 FUDGY m Y n n Y
+TD421530 > ␅
+TD837223 ␆*
+TD85 > *
+TD469 ? ␅
+TD4176227 ␆2
+TD134 ? 2
+TD244 questioning: verge
+TD328 Classic #2 ___GE ~R -ACDFHIKLMNSTUY? ␅
+TD3135176 ␆YYYYY
+TD133 Classic #2 ___GE ~R -ACDFHIKLMNSTUY? YYYYY
+TD217 attempt: 1 VERGE Y Y Y Y Y
+TD118 Classic #4 _U__Y ~F -ACDEGHIKLMNRST? ␅
+TD1080933 ␆nnnnn
+TD129 Classic #4 _U__Y ~F -ACDEGHIKLMNRST? nnnnn
+TD283 attempt: 3 VERGE n n n n n
+TD199901 > ␅
+TD804028 ␆*
+TD113 > *
+TD732 ? ␅
+TD5705637 ␆2
+TD114 ? 2
+TD186 questioning: puffy
+TD191 Classic #4 _U__Y ~F -ACDEGHIKLMNRSTV? ␅
+TD2302243 ␆YYYYY
+TD109 Classic #4 _U__Y ~F -ACDEGHIKLMNRSTV? YYYYY
+TD230 attempt: 3 PUFFY Y Y Y Y Y
+TD98 📋> ␅
+TD5051913 ␆🙂 Daily Quordle 1779
+TD200 📋> 🙂 Daily Quordle 1779
+TD18 📋> ␅
+TD90 ␆3️⃣6️⃣
+TD10 📋> 3️⃣6️⃣
+TD7 📋> ␅
+TD12 ␆4️⃣7️⃣
+TD5 📋> 4️⃣7️⃣
+TD7 📋> ␅
+TD9 ␆m-w.com/games/quordle/
+TD5 📋> m-w.com/games/quordle/
+TD7 📋> ␅
+TD140177 ␆
+TD128 📋> 
+TD16 📋> ␅
+TD147813 ␄
+TD225 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1779\n3\ufe0f\u20e36\ufe0f\u20e3\n4\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1997 result: "\ud83d\ude42 Daily Quordle 1779\n3\ufe0f\u20e36\ufe0f\u20e3\n4\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD148 📆 2026-12-08 ? ␅
+TD191818 ␆
+TD139 📆 2026-12-08 ? 
