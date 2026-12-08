@@ -1,0 +1,405 @@
+T5.996811802000025 now: 2026-12-08T11:32:33EST
+TD152 site: https://wordgrid.clevergoat.com/
+TD45 wordlist: nwl2023.txt
+TD78 > ␅
+TD5498001 ␆col 1 ~^G
+TD113 > col 1 ~^G
+TD729 rule col: 1 ~^G
+TD123 > ␅
+TD2891760 ␆col 2 ~^L
+TD111 > col 2 ~^L
+TD366 rule col: 2 ~^L
+TD114 > ␅
+TD2628454 ␆col 3 ~^K
+TD75 > col 3 ~^K
+TD252 rule col: 3 ~^K
+TD95 > ␅
+TD2552080 ␆row 1 #5
+TD108 > row 1 #5
+TD359 rule row: 1 #5
+TD98 > ␅
+TD2418162 ␆row 2 +E
+TD128 > row 2 +E
+TD675 rule row: 2 +E
+TD119 > ␅
+TD4102910 ␆row 3 ![ACT]
+TD111 > row 3 ![ACT]
+TD514 rule row: 3 ![ACT]
+TD129 > ␅
+TD615389 ␆*
+TD331 > *
+TD408482 ? ␅
+TD1141610 ␆1
+TD113 ? 1
+TD179 questioning: 0 gorse
+TD70 🌡️ gorse 📋 ? ␅
+TD3406734 ␆.11
+TD114 🌡️ gorse 📋 ? .11
+TD349 word: 0 gorse 0.11
+TD24 questioning: -1 
+TD102 > ␅
+TD1836901 ␆*
+TD108 > *
+TD326488 ? ␅
+TD1781627 ␆1
+TD114 ? 1
+TD178 questioning: 1 lames
+TD64 🌡️ lames 📋 ? ␅
+TD3164426 ␆.34
+TD130 🌡️ lames 📋 ? .34
+TD130 word: 1 lames 0.34
+TD25 questioning: -1 
+TD114 > ␅
+TD2182204 ␆* 1 1 -bot 10
+TD114 > * 1 1 -bot 10
+TD344690 ? ␅
+TD5306601 ␆9
+TD124 ? 9
+TD206 questioning: 0 griff
+TD65 🌡️ griff 📋 ? ␅
+TD3452340 ␆.11
+TD114 🌡️ griff 📋 ? .11
+TD110 word: 0 griff 0.11
+TD22 questioning: -1 
+TD115 > ␅
+TD3601603 ␆* 2 1 -bot 10
+TD112 > * 2 1 -bot 10
+TD345203 ? ␅
+TD2510023 ␆2
+TD114 ? 2
+TD167 questioning: 1 lusus
+TD55 🌡️ lusus 📋 ? ␅
+TD4578055 ␆.03
+TD110 🌡️ lusus 📋 ? .03
+TD114 word: 1 lusus 0.03
+TD23 questioning: -1 
+TD114 > ␅
+TD1223364 ␆*
+TD110 > *
+TD344658 ? ␅
+TD2386589 ␆2
+TD108 ? 2
+TD176 questioning: 2 kaons
+TD60 🌡️ kaons 📋 ? ␅
+TD3996478 ␆.07
+TD152 🌡️ kaons 📋 ? .07
+TD129 word: 2 kaons 0.07
+TD22 questioning: -1 
+TD107 > ␅
+TD4860428 ␆* 1 1 -bot 10
+TD132 > * 1 1 -bot 10
+TD364996 ? ␅
+TD1949062 ␆3
+TD85 ? 3
+TD151 questioning: 0 ghyll
+TD54 🌡️ ghyll 📋 ? ␅
+TD2815047 ␆.13
+TD124 🌡️ ghyll 📋 ? .13
+TD126 word: 0 ghyll 0.13
+TD28 questioning: -1 
+TD138 > ␅
+TD445074 ␆*
+TD111 > *
+TD807743 ? ␅
+TD3192872 ␆4
+TD111 ? 4
+TD185 questioning: 3 gentries
+TD59 🌡️ gentries 📋 ? ␅
+TD2853090 ␆.03
+TD123 🌡️ gentries 📋 ? .03
+TD113 word: 3 gentries 0.03
+TD25 questioning: -1 
+TD149 > ␅
+TD3943130 ␆* 1 1 -bot 10
+TD110 > * 1 1 -bot 10
+TD358522 ? ␅
+TD1929004 ␆2
+TD111 ? 2
+TD171 questioning: 0 gonof
+TD56 🌡️ gonof 📋 ? ␅
+TD5311785 ␄
+TD199 <EOF>
+TD564 > ␅
+TD9596638 ␆* 1 1 -bot 10
+TD182 > * 1 1 -bot 10
+TD360117 ? ␅
+TD5706061 ␆8
+TD78 ? 8
+TD134 questioning: 0 ganja
+TD44 🌡️ ganja 📋 ? ␅
+TD3346550 ␆.13
+TD110 🌡️ ganja 📋 ? .13
+TD115 word: 0 ganja 0.13
+TD24 questioning: -1 
+TD194 > ␅
+TD6202132341 ␆*
+TD99 > *
+TD793272 ? ␅
+TD1845313 ␆2
+TD105 ? 2
+TD157 questioning: 4 lenes
+TD56 🌡️ lenes 📋 ? ␅
+TD4200726 ␆.06
+TD111 🌡️ lenes 📋 ? .06
+TD113 word: 4 lenes 0.06
+TD25 questioning: -1 
+TD164 > ␅
+TD1880258 ␆* 1 1 -bot 10
+TD106 > * 1 1 -bot 10
+TD338216 ? ␅
+TD2532942 ␆6
+TD79 ? 6
+TD139 questioning: 0 gonof
+TD44 🌡️ gonof 📋 ? ␅
+TD2664214 ␆.02
+TD103 🌡️ gonof 📋 ? .02
+TD104 word: 0 gonof 0.02
+TD21 questioning: -1 
+TD121 > ␅
+TD416893 ␆*
+TD118 > *
+TD781700 ? ␅
+TD1513810 ␆8
+TD82 ? 8
+TD121 questioning: 5 kiester
+TD43 🌡️ kiester 📋 ? ␅
+TD2839905 ␆.05
+TD380 🌡️ kiester 📋 ? .05
+TD274 word: 5 kiester 0.05
+TD43 questioning: -1 
+TD266 > ␅
+TD8608424 ␆* 3 1 -bot 10
+TD100 > * 3 1 -bot 10
+TD345212 ? ␅
+TD3549975 ␆9
+TD127 ? 9
+TD174 questioning: 2 kvell
+TD55 🌡️ kvell 📋 ? ␅
+TD3437810 ␆.16
+TD162 🌡️ kvell 📋 ? .16
+TD121 word: 2 kvell 0.16
+TD24 questioning: -1 
+TD125 > ␅
+TD1807922 ␆* 3 1 -bot 10
+TD77 > * 3 1 -bot 10
+TD354960 ? ␅
+TD5805614 ␆6
+TD113 ? 6
+TD155 questioning: 2 kedge
+TD61 🌡️ kedge 📋 ? ␅
+TD3462517 ␆.22
+TD141 🌡️ kedge 📋 ? .22
+TD158 word: 2 kedge 0.22
+TD21 questioning: -1 
+TD116 > ␅
+TD2612208 ␆* 3 1 -bot 10
+TD104 > * 3 1 -bot 10
+TD331253 ? ␅
+TD4807350 ␆8
+TD118 ? 8
+TD185 questioning: 2 keeks
+TD61 🌡️ keeks 📋 ? ␅
+TD2836578 ␆.13
+TD110 🌡️ keeks 📋 ? .13
+TD118 word: 2 keeks 0.13
+TD34 questioning: -1 
+TD108 > ␅
+TD1730841 ␆* 3 1 -bot 10
+TD94 > * 3 1 -bot 10
+TD340582 ? ␅
+TD2348456 ␆8
+TD115 ? 8
+TD174 questioning: 2 kudus
+TD63 🌡️ kudus 📋 ? ␅
+TD3333088 ␆.13
+TD340 🌡️ kudus 📋 ? .13
+TD268 word: 2 kudus 0.13
+TD34 questioning: -1 
+TD127 > ␅
+TD1992118 ␆* 3 1 -bot 10
+TD106 > * 3 1 -bot 10
+TD343318 ? ␅
+TD1448561 ␆8
+TD74 ? 8
+TD116 questioning: 2 kilim
+TD42 🌡️ kilim 📋 ? ␅
+TD2895198 ␆.08
+TD91 🌡️ kilim 📋 ? .08
+TD96 word: 2 kilim 0.08
+TD27 questioning: -1 
+TD118 > ␅
+TD1730512 ␆* 3 1 
+TD102 > * 3 1 
+TD341403 ? ␅
+TD2199707 ␆9
+TD104 ? 9
+TD156 questioning: 2 koris
+TD54 🌡️ koris 📋 ? ␅
+TD3643802 ␄
+TD145 <EOF>
+TD175 > ␅
+TD1179182 ␆* 3 1 
+TD73 > * 3 1 
+TD342716 ? ␅
+TD1536765 ␆7
+TD105 ? 7
+TD153 questioning: 2 kyars
+TD54 🌡️ kyars 📋 ? ␅
+TD3932029 ␆.02
+TD83 🌡️ kyars 📋 ? .02
+TD87 word: 2 kyars 0.02
+TD21 questioning: -1 
+TD116 > ␅
+TD1988056 ␆* 2 2 
+TD124 > * 2 2 
+TD785363 ? ␅
+TD1920613 ␆7
+TD115 ? 7
+TD159 questioning: 4 lethean
+TD60 🌡️ lethean 📋 ? ␅
+TD2521751 ␆0
+TD125 🌡️ lethean 📋 ? 0
+TD117 word: 4 lethean 0.0
+TD26 questioning: -1 
+TD145 > ␅
+TD487893 ␆*
+TD116 > *
+TD385459 ? ␅
+TD3626439 ␆9
+TD124 ? 9
+TD206 questioning: 6 giron
+TD79 🌡️ giron 📋 ? ␅
+TD2549156 ␆.02
+TD75 🌡️ giron 📋 ? .02
+TD75 word: 6 giron 0.02
+TD16 questioning: -1 
+TD91 > ␅
+TD3749715 ␆* 3 2 
+TD115 > * 3 2 
+TD793724 ? ␅
+TD4052769 ␆6
+TD111 ? 6
+TD169 questioning: 5 knaveries
+TD57 🌡️ knaveries 📋 ? ␅
+TD7122735 ␆* 1 2
+TD112 🌡️ knaveries 📋 ? * 1 2
+TD185 🌡️ knaveries 📋 ? ␅
+TD2373862 ␆.03
+TD80 🌡️ knaveries 📋 ? .03
+TD79 word: 5 knaveries 0.03
+TD18 questioning: -1 
+TD100 > ␅
+TD1063550 ␆* 1 2
+TD107 > * 1 2
+TD799058 ? ␅
+TD4083181 ␆2
+TD106 ? 2
+TD167 questioning: 3 geest
+TD55 🌡️ geest 📋 ? ␅
+TD2557594 ␆.1
+TD113 🌡️ geest 📋 ? .1
+TD106 word: 3 geest 0.1
+TD20 questioning: -1 
+TD122 > ␅
+TD1786333 ␆* 1 2
+TD113 > * 1 2
+TD785309 ? ␅
+TD3327963 ␆7
+TD114 ? 7
+TD166 questioning: 3 gatelike
+TD55 🌡️ gatelike 📋 ? ␅
+TD2801632 ␆.01
+TD78 🌡️ gatelike 📋 ? .01
+TD74 word: 3 gatelike 0.01
+TD17 questioning: -1 
+TD97 > ␅
+TD672430 ␆*
+TD83 > *
+TD384820 ? ␅
+TD4887639 ␆8
+TD115 ? 8
+TD180 questioning: 7 lorn
+TD54 🌡️ lorn 📋 ? ␅
+TD2267611 ␆.02
+TD108 🌡️ lorn 📋 ? .02
+TD105 word: 7 lorn 0.02
+TD24 questioning: -1 
+TD138 > ␅
+TD3051603 ␆* 2 1 
+TD132 > * 2 1 
+TD346005 ? ␅
+TD4611601 ␆2
+TD109 ? 2
+TD159 questioning: 1 laris
+TD53 🌡️ laris 📋 ? ␅
+TD3801570 ␆.03
+TD119 🌡️ laris 📋 ? .03
+TD106 word: 1 laris 0.03
+TD20 questioning: -1 
+TD118 > ␅
+TD1204404 ␆* 2 1
+TD125 > * 2 1
+TD344111 ? ␅
+TD1472499 ␆9
+TD149 ? 9
+TD196 questioning: 1 louie
+TD68 🌡️ louie 📋 ? ␅
+TD3603075 ␆.03
+TD160 🌡️ louie 📋 ? .03
+TD124 word: 1 louie 0.03
+TD26 questioning: -1 
+TD151 > ␅
+TD1194668 ␆* 2 1
+TD95 > * 2 1
+TD354968 ? ␅
+TD3731023 ␆4
+TD109 ? 4
+TD157 questioning: 1 levas
+TD52 🌡️ levas 📋 ? ␅
+TD2824682 ␆.02
+TD106 🌡️ levas 📋 ? .02
+TD100 word: 1 levas 0.02
+TD21 questioning: -1 
+TD120 > ␅
+TD851874 ␆*
+TD126 > *
+TD375808 ? ␅
+TD1728487 ␆6
+TD138 ? 6
+TD228 questioning: 8 kendos
+TD72 🌡️ kendos 📋 ? ␅
+TD2614069 ␆.08
+TD98 🌡️ kendos 📋 ? .08
+TD100 word: 8 kendos 0.08
+TD23 questioning: -1 
+TD134 > ␅
+TD3709869 ␆/res
+TD93 > /res
+TD207 📋> ␅
+TD1133549 ␆Word Grid #920
+TD108 📋> Word Grid #920
+TD19 📋> ␅
+TD61 ␆🌌🌌🌌
+TD12 📋> 🌌🌌🌌
+TD8 📋> ␅
+TD17 ␆🌌🦄🌌
+TD11 📋> 🌌🦄🌌
+TD9 📋> ␅
+TD14 ␆🌌🌌🌌
+TD9 📋> 🌌🌌🌌
+TD9 📋> ␅
+TD14 ␆Rarity: 0.22
+TD9 📋> Rarity: 0.22
+TD9 📋> ␅
+TD117720 ␆https://wordgrid.clevergoat.com/s/920-0.22-97-ffffuffff?ref=shared\
+TD97 📋> https://wordgrid.clevergoat.com/s/920-0.22-97-ffffuffff?ref=shared\
+TD15 📋> ␅
+TD217362 ␄
+TD204 pasted: {"subject": "content", "method": "read:must:stdin", "content": "Word Grid #920\n\ud83c\udf0c\ud83c\udf0c\ud83c\udf0c\n\ud83c\udf0c\ud83e\udd84\ud83c\udf0c\n\ud83c\udf0c\ud83c\udf0c\ud83c\udf0c\nRarity: 0.22\nhttps://wordgrid.clevergoat.com/s/920-0.22-97-ffffuffff?ref=shared\\"}
+TD763 result: "Word Grid #920\n\ud83c\udf0c\ud83c\udf0c\ud83c\udf0c\n\ud83c\udf0c\ud83e\udd84\ud83c\udf0c\n\ud83c\udf0c\ud83c\udf0c\ud83c\udf0c\nRarity: 0.22\nhttps://wordgrid.clevergoat.com/s/920-0.22-97-ffffuffff?ref=shared\\"
+TD156 > ␅
+TD2087372 ␆/store
+TD101 > /store
+TD231 📆 2026-12-08 ? ␅
+TD520189 ␆
+TD113 📆 2026-12-08 ? 
