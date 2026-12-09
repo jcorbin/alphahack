@@ -5247,3 +5247,41 @@ TD64 [prior:2158]>
 TD29173 [prior:2158]> ␅
 TD808533 ␆/store
 TD94 [prior:2158]> /store
+T44760.738329722 now: 2026-12-09T12:22:19EST
+TD2212 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD1116749 ␆fin
+TD94 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? fin
+TD336 📋> ␅
+TD6829886 ␆✨ Spaceword.org Daily 2026-12-08 ✨
+TD81 📋> ✨ Spaceword.org Daily 2026-12-08 ✨
+TD11 📋> ␅
+TD38 ␆
+TD6 📋> 
+TD5 📋> ␅
+TD11 ␆🏆 Score: 2158
+TD4 📋> 🏆 Score: 2158
+TD4 📋> ␅
+TD10 ␆🏅 Final Rank: 192/275 😀
+TD4 📋> 🏅 Final Rank: 192/275 😀
+TD4 📋> ␅
+TD9 ␆🧩 Tiles: 21/21 ✅
+TD4 📋> 🧩 Tiles: 21/21 ✅
+TD4 📋> ␅
+TD9 ␆📏 Space Bonus: +58
+TD4 📋> 📏 Space Bonus: +58
+TD4 📋> ␅
+TD9 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD9 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD10 ␆Play at https://spaceword.org
+TD5 📋> Play at https://spaceword.org
+TD5 📋> ␅
+TD157858 ␆#spaceword
+TD81 📋> #spaceword
+TD11 📋> ␅
+TD268845 ␄
+TD293 pasted: {"subject": "final share result", "method": "read:must:stdin", "content": "\u2728 Spaceword.org Daily 2026-12-08 \u2728\n\n\ud83c\udfc6 Score: 2158\n\ud83c\udfc5 Final Rank: 192/275 \ud83d\ude00\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +58\n\n\nPlay at https://spaceword.org\n#spaceword"}
+TD303 result: "\u2728 Spaceword.org Daily 2026-12-08 \u2728\n\n\ud83c\udfc6 Score: 2158\n\ud83c\udfc5 Final Rank: 192/275 \ud83d\ude00\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +58\n\n\nPlay at https://spaceword.org\n#spaceword"
