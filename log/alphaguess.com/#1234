@@ -1,0 +1,91 @@
+T44892.398278139 now: 2026-12-09T12:24:30EST
+TD1138 site: alphaguess.com
+TD279342 loaded 196500 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (104 words excluded) asof f432fb940ad5f85ed3daea5e2dfc5da172a19c4c
+TD150  ...␅
+TD34386 ␆
+TD250  ...
+TD184 [0 : 98136 : 196500] mac? ␅
+TD3791726 ␆
+TD119 [0 : 98136 : 196500] mac? 
+TD134 [0 : 98136 : 196500] mac? ␅
+TD168048 ␆
+TD117 [0 : 98136 : 196500] mac? 
+TD176 [0 : 98136 : 196500] mac? ␅
+TD11475977 ␆b
+TD111 [0 : 98136 : 196500] mac? b
+TD130 progress: -1 98136 mac
+TD158 [0 : 49063 : 98136] disturb? ␅
+TD1583781 ␆a
+TD91 [0 : 49063 : 98136] disturb? a
+TD88 progress: 1 49063 disturb
+TD89 [49064 : 73594 : 98136] guide? ␅
+TD1644982 ␆b
+TD111 [49064 : 73594 : 98136] guide? b
+TD112 progress: -1 73594 guide
+TD118 [49064 : 61314 : 73594] federal? ␅
+TD3565010 ␆a
+TD77 [49064 : 61314 : 73594] federal? a
+TD82 progress: 1 61314 federal
+TD94 [61315 : 67434 : 73594] fur? ␅
+TD1531982 ␆a
+TD114 [61315 : 67434 : 73594] fur? a
+TD129 progress: 1 67434 fur
+TD114 [67435 : 70482 : 73594] glass? ␅
+TD1529174 ␆b
+TD111 [67435 : 70482 : 73594] glass? b
+TD113 progress: -1 70482 glass
+TD268 [67435 : 68957 : 70482] gazabo? ␅
+TD1655552 ␆a
+TD80 [67435 : 68957 : 70482] gazabo? a
+TD83 progress: 1 68957 gazabo
+TD469 [68958 : 69717 : 70482] gerontocrat? ␅
+TD1533953 ␆a
+TD103 [68958 : 69717 : 70482] gerontocrat? a
+TD105 progress: 1 69717 gerontocrat
+TD120 [69718 : 69909 : 70482] gi? ␅
+TD1408165 ␆a
+TD99 [69718 : 69909 : 70482] gi? a
+TD113 progress: 1 69909 gi
+TD133 [69910 : 70194 : 70482] gip? ␅
+TD1427339 ␆
+TD135 [69910 : 70194 : 70482] gip? 
+TD128 [69910 : 70194 : 70482] gip? ␅
+TD514290 ␆a
+TD78 [69910 : 70194 : 70482] gip? a
+TD84 progress: 1 70194 gip
+TD463 [70195 : 70338 : 70482] glaciology? ␅
+TD1478337 ␆b
+TD80 [70195 : 70338 : 70482] glaciology? b
+TD84 progress: -1 70338 glaciology
+TD117 [70195 : 70264 : 70338] girt? ␅
+TD1440029 ␆a
+TD87 [70195 : 70264 : 70338] girt? a
+TD88 progress: 1 70264 girt
+TD103 [70265 : 70292 : 70338] give? ␅
+TD2905216 ␆it
+TD103 [70265 : 70292 : 70338] give? it
+TD118 progress: 0 70292 give
+TD29 [70265 : 70292 : 70338] <Done>.
+TD96 📋> ␅
+TD3803502 ␆🧩 Puzzle #1234
+TD142 📋> 🧩 Puzzle #1234
+TD18 📋> ␅
+TD150 ␆🤔 13 guesses
+TD11 📋> 🤔 13 guesses
+TD7 📋> ␅
+TD16 ␆⏱️ 23s
+TD8 📋> ⏱️ 23s
+TD6 📋> ␅
+TD150592 ␆🔗 alphaguess.com/1234
+TD135 📋> 🔗 alphaguess.com/1234
+TD17 📋> ␅
+TD612832 ␄
+TD271 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1234\n\ud83e\udd14 13 guesses\n\u23f1\ufe0f 23s\n\ud83d\udd17 alphaguess.com/1234"}
+TD141 result: "\ud83e\udde9 Puzzle #1234\n\ud83e\udd14 13 guesses\n\u23f1\ufe0f 23s\n\ud83d\udd17 alphaguess.com/1234"
+TD22 result puzzle: 1234
+TD10 result guesses: 13
+TD7 result time: 23s
+TD7 result link: alphaguess.com/1234
+TD210 📆 2026-12-09 ? ␅
+TD272626 ␆
+TD137 📆 2026-12-09 ? 
