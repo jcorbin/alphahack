@@ -1,0 +1,246 @@
+T2295.412880968004 now: 2026-12-09T13:26:59EST
+TD189 site: squareword.org
+TD38 wordlist: nwl2023.txt
+TD67  ...␅
+TD319824 ␆
+TD120  ...
+TD96 🧩  ? ␅
+TD6812913 ␆#1773
+TD115 🧩  ? #1773
+TD399 puzzle_id: #1773
+TD386 > ␅
+TD980581 ␆*
+TD122 > *
+TD471097 try? ␅
+TD740970 ␆1
+TD97 try? 1
+TD320 questioning: ["pares", "#5"]
+TD373 #1 <IndexError>  📋 "pares" ? ␅
+TD5237870 ␆_____ ~ ARS
+TD95 #1 <IndexError>  📋 "pares" ? _____ ~ ARS
+TD700 attempt 0 PARES n m m n m
+TD162 #2 <IndexError>  📋 "pares" ? ␅
+TD2023148 ␆_A_E_ ~ R
+TD217 #2 <IndexError>  📋 "pares" ? _A_E_ ~ R
+TD394 attempt 1 PARES n Y m Y n
+TD156 #3 <IndexError>  📋 "pares" ? ␅
+TD2798459 ␆_____ ~ AES
+TD107 #3 <IndexError>  📋 "pares" ? _____ ~ AES
+TD288 attempt 2 PARES n m n m m
+TD174 #4 <IndexError>  📋 "pares" ? ␅
+TD1675671 ␆_A_ES
+TD105 #4 <IndexError>  📋 "pares" ? _A_ES
+TD273 attempt 3 PARES n Y n Y Y
+TD126 #5 <IndexError>  📋 "pares" ? ␅
+TD3745098 ␆_____ ~ S
+TD116 #5 <IndexError>  📋 "pares" ? _____ ~ S
+TD344 attempt 4 PARES n n n n m
+TD722 ? ␅
+TD358170 ␆
+TD111 ? 
+TD183 question done
+TD412 > ␅
+TD611678 ␆*(
+TD126 > *(
+TD877 > ␅
+TD1438396 ␆*
+TD115 > *
+TD1695408 try? ␅
+TD1990073 ␆2
+TD102 try? 2
+TD332 questioning: ["trash", "#1"]
+TD373 #1 _____ ~ARS -EP  📋 "trash" ? ␅
+TD7181038 ␆__A__ ~ RS
+TD88 #1 _____ ~ARS -EP  📋 "trash" ? __A__ ~ RS
+TD223 attempt 0 TRASH n m Y m n
+TD123 #2 _A_E_ ~R -PS  📋 "trash" ? ␅
+TD2416078 ␆TA_E_ ~ R
+TD273 #2 _A_E_ ~R -PS  📋 "trash" ? TA_E_ ~ R
+TD480 attempt 1 TRASH Y m n n n
+TD164 #3 _____ ~AES -PR  📋 "trash" ? ␅
+TD3239481 ␆___S_ ~ AE
+TD153 #3 _____ ~AES -PR  📋 "trash" ? ___S_ ~ AE
+TD311 attempt 2 TRASH n n m Y n
+TD215 #4 _A_ES -PR  📋 "trash" ? ␅
+TD4903188 ␆_A_ES
+TD147 #4 _A_ES -PR  📋 "trash" ? _A_ES
+TD360 attempt 3 TRASH n n n n n
+TD205 #5 _____ ~S -AEPR  📋 "trash" ? ␅
+TD3939980 ␆____H ~ ST
+TD99 #5 _____ ~S -AEPR  📋 "trash" ? ____H ~ ST
+TD263 attempt 4 TRASH m n n m Y
+TD382 ? ␅
+TD738832 ␆
+TD108 ? 
+TD153 question done
+TD296 > ␅
+TD1997566 ␆*
+TD111 > *
+TD1662520 try? ␅
+TD2998294 ␆1
+TD113 try? 1
+TD333 questioning: ["amuse", "#3"]
+TD435 #1 __A__ ~RS -EHPT  📋 "amuse" ? ␅
+TD4084724 ␆.
+TD107 #1 __A__ ~RS -EHPT  📋 "amuse" ? .
+TD301 attempt 0 AMUSE n n n m n
+TD104 #2 TA_E_ ~R -AHPS  📋 "amuse" ? ␅
+TD2738074 ␆TA_E_ ~ RM
+TD103 #2 TA_E_ ~R -AHPS  📋 "amuse" ? TA_E_ ~ RM
+TD290 attempt 1 AMUSE n m n n n
+TD191 #3 ___S_ ~AE -HPRT  📋 "amuse" ? ␅
+TD2979627 ␆A__SE
+TD101 #3 ___S_ ~AE -HPRT  📋 "amuse" ? A__SE
+TD258 attempt 2 AMUSE Y n n Y Y
+TD184 #4 _A_ES -AHPRST  📋 "amuse" ? ␅
+TD5196049 ␆.
+TD131 #4 _A_ES -AHPRST  📋 "amuse" ? .
+TD303 attempt 3 AMUSE n n n n n
+TD102 #5 ____H ~ST -AEPR  📋 "amuse" ? ␅
+TD2824570 ␆.
+TD94 #5 ____H ~ST -AEPR  📋 "amuse" ? .
+TD286 attempt 4 AMUSE n n n m n
+TD278 ? ␅
+TD1102705 ␆
+TD100 ? 
+TD124 question done
+TD322 > ␅
+TD3989193 ␆*
+TD92 > *
+TD1290629 questioning: ["tamer", "#2"]
+TD358 #1 __A__ ~RS -AEHMPTU  📋 "tamer" ? ␅
+TD3854470 ␆.
+TD115 #1 __A__ ~RS -AEHMPTU  📋 "tamer" ? .
+TD355 attempt 0 TAMER n n n n m
+TD133 #2 TA_E_ ~MR -AEHPSU  📋 "tamer" ? ␅
+TD699139 ␆/it
+TD68 #2 TA_E_ ~MR -AEHPSU  📋 "tamer" ? /it
+TD211 attempt 1 TAMER Y Y Y Y Y
+TD83 #3 A__SE -HMPRTU  📋 "tamer" ? ␅
+TD3763755 ␆.
+TD91 #3 A__SE -HMPRTU  📋 "tamer" ? .
+TD303 attempt 2 TAMER n n n n n
+TD106 #4 _A_ES -AEHMPRSTU  📋 "tamer" ? ␅
+TD1351965 ␆.
+TD98 #4 _A_ES -AEHMPRSTU  📋 "tamer" ? .
+TD289 attempt 3 TAMER n Y n Y n
+TD114 #5 ____H ~ST -AEMPRU  📋 "tamer" ? ␅
+TD1178726 ␆.
+TD95 #5 ____H ~ST -AEMPRU  📋 "tamer" ? .
+TD286 attempt 4 TAMER m n n n n
+TD286 ? ␅
+TD185958 ␆
+TD122 ? 
+TD129 question done
+TD313 > ␅
+TD527807 ␆*
+TD107 > *
+TD3271537 questioning: ["anise", "#3"]
+TD426 #1 __A__ ~RS -AEHMPTU  📋 "anise" ? ␅
+TD6426075 ␆.
+TD114 #1 __A__ ~RS -AEHMPTU  📋 "anise" ? .
+TD334 attempt 0 ANISE n n n m n
+TD150 #3 A__SE -AEHMPRTU  📋 "anise" ? ␅
+TD1415389 ␆/it
+TD111 #3 A__SE -AEHMPRTU  📋 "anise" ? /it
+TD329 attempt 2 ANISE Y Y Y Y Y
+TD162 #4 _A_ES -HMPRSTU  📋 "anise" ? ␅
+TD1361124 ␆.
+TD129 #4 _A_ES -HMPRSTU  📋 "anise" ? .
+TD347 attempt 3 ANISE n n n n n
+TD127 #5 ____H ~ST -AEMPRU  📋 "anise" ? ␅
+TD1349353 ␆.
+TD110 #5 ____H ~ST -AEMPRU  📋 "anise" ? .
+TD336 attempt 4 ANISE n n n m n
+TD405 ? ␅
+TD956153 ␆
+TD119 ? 
+TD147 question done
+TD560 > ␅
+TD1015510 ␆*
+TD113 > *
+TD3586782 questioning: ["scarf", "#1"]
+TD390 #1 __A__ ~RS -AEHIMNPTU  📋 "scarf" ? ␅
+TD4278814 ␆/it
+TD97 #1 __A__ ~RS -AEHIMNPTU  📋 "scarf" ? /it
+TD273 attempt 0 SCARF Y Y Y Y Y
+TD127 #4 _A_ES -AEHIMNPRSTU  📋 "scarf" ? ␅
+TD2721849 ␆.
+TD103 #4 _A_ES -AEHIMNPRSTU  📋 "scarf" ? .
+TD275 attempt 3 SCARF n n n n n
+TD111 #5 ____H ~ST -AEIMNPRU  📋 "scarf" ? ␅
+TD2304487 ␆S___H ~ T
+TD207 #5 ____H ~ST -AEIMNPRU  📋 "scarf" ? S___H ~ T
+TD377 attempt 4 SCARF Y n n n n
+TD381 ? ␅
+TD251195 ␆
+TD95 ? 
+TD120 question done
+TD301 > ␅
+TD493542 ␆*
+TD99 > *
+TD3141228 questioning: ["sloth", "#5"]
+TD397 #4 _A_ES -ACEFHIMNPRSTU  📋 "sloth" ? ␅
+TD5334866 ␆.
+TD98 #4 _A_ES -ACEFHIMNPRSTU  📋 "sloth" ? .
+TD299 attempt 3 SLOTH n n n n n
+TD105 #5 S___H ~T -ACEFIMNPRU  📋 "sloth" ? ␅
+TD1490097 ␆/it
+TD97 #5 S___H ~T -ACEFIMNPRU  📋 "sloth" ? /it
+TD267 attempt 4 SLOTH Y Y Y Y Y
+TD283 ? ␅
+TD319559 ␆
+TD97 ? 
+TD120 question done
+TD314 > ␅
+TD797853 ␆*
+TD111 > *
+TD2272940 try? ␅
+TD3647822 ␆2
+TD121 try? 2
+TD418 questioning: ["gages", "#4"]
+TD634 #4 _A_ES -ACEFHILMNOPRSTU  📋 "gages" ? ␅
+TD2547586 ␆/it
+TD113 #4 _A_ES -ACEFHILMNOPRSTU  📋 "gages" ? /it
+TD358 attempt 3 GAGES Y Y Y Y Y
+TD461 ? ␅
+TD293400 ␆
+TD131 ? 
+TD138 question done
+TD42979 📋> ␅
+TD5696002 ␆squareword.org 1773: 8 guesses
+TD98 📋> squareword.org 1773: 8 guesses
+TD13 📋> ␅
+TD48 ␆
+TD7 📋> 
+TD5 📋> ␅
+TD16 ␆🟨🟨🟩🟨🟨
+TD5 📋> 🟨🟨🟩🟨🟨
+TD4 📋> ␅
+TD12 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD11 ␆🟨🟩🟨🟩🟩
+TD4 📋> 🟨🟩🟨🟩🟩
+TD4 📋> ␅
+TD11 ␆🟨🟨🟨🟨🟩
+TD3 📋> 🟨🟨🟨🟨🟩
+TD4 📋> ␅
+TD10 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD12 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> ␅
+TD54100 ␆#squareword #squareword1773
+TD93 📋> #squareword #squareword1773
+TD12 📋> ␅
+TD238885 ␄
+TD182 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1773: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1773"}
+TD832 result: "squareword.org 1773: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1773"
+TD105 📆 2026-12-09 ? ␅
+TD281033 ␆
+TD126 📆 2026-12-09 ? 
