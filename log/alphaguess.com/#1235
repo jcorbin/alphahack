@@ -1,0 +1,82 @@
+T42694.774024467 now: 2026-12-10T11:19:01EST
+TD222 site: alphaguess.com
+TD311301 loaded 196500 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (104 words excluded) asof cd30dc322285bdaf69c96b43a8194819fd545393
+TD145  ...␅
+TD35 ␆
+TD8  ...
+TD93 [0 : 98136 : 196500] mac? ␅
+TD952567 ␆
+TD115 [0 : 98136 : 196500] mac? 
+TD129 [0 : 98136 : 196500] mac? ␅
+TD157387 ␆
+TD112 [0 : 98136 : 196500] mac? 
+TD171 [0 : 98136 : 196500] mac? ␅
+TD190067 ␆
+TD117 [0 : 98136 : 196500] mac? 
+TD122 [0 : 98136 : 196500] mac? ␅
+TD4618148 ␆
+TD84 [0 : 98136 : 196500] mac? 
+TD133 [0 : 98136 : 196500] mac? ␅
+TD1734541 ␆a
+TD122 [0 : 98136 : 196500] mac? a
+TD160 progress: 1 98136 mac
+TD141 [98137 : 147296 : 196500] rho? ␅
+TD2503154 ␆b
+TD122 [98137 : 147296 : 196500] rho? b
+TD139 progress: -1 147296 rho
+TD133 [98137 : 122711 : 147296] parol? ␅
+TD1261304 ␆a
+TD109 [98137 : 122711 : 147296] parol? a
+TD117 progress: 1 122711 parol
+TD158 [122712 : 134989 : 147296] prop? ␅
+TD1514187 ␆a
+TD115 [122712 : 134989 : 147296] prop? a
+TD117 progress: 1 134989 prop
+TD130 [134990 : 141002 : 147296] recon? ␅
+TD2397217 ␆b
+TD109 [134990 : 141002 : 147296] recon? b
+TD117 progress: -1 141002 recon
+TD318 [134990 : 137995 : 141002] quetzal? ␅
+TD1309250 ␆a
+TD103 [134990 : 137995 : 141002] quetzal? a
+TD117 progress: 1 137995 quetzal
+TD119 [137996 : 139495 : 141002] rate? ␅
+TD1210494 ␆a
+TD89 [137996 : 139495 : 141002] rate? a
+TD103 progress: 1 139495 rate
+TD147 [139496 : 139799 : 141002] re? ␅
+TD1197536 ␆a
+TD77 [139496 : 139799 : 141002] re? a
+TD85 progress: 1 139799 re
+TD98 [139800 : 140312 : 141002] reb? ␅
+TD1350801 ␆b
+TD428 [139800 : 140312 : 141002] reb? b
+TD345 progress: -1 140312 reb
+TD282 [139800 : 139993 : 140312] real? ␅
+TD2580650 ␆it
+TD118 [139800 : 139993 : 140312] real? it
+TD115 progress: 0 139993 real
+TD29 [139800 : 139993 : 140312] <Done>.
+TD91 📋> ␅
+TD2472436 ␆🧩 Puzzle #1235
+TD82 📋> 🧩 Puzzle #1235
+TD11 📋> ␅
+TD35 ␆🤔 10 guesses
+TD6 📋> 🤔 10 guesses
+TD9 📋> ␅
+TD15 ␆⏱️ 14s
+TD5 📋> ⏱️ 14s
+TD7 📋> ␅
+TD112685 ␆🔗 alphaguess.com/1235
+TD81 📋> 🔗 alphaguess.com/1235
+TD11 📋> ␅
+TD132055 ␄
+TD191 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1235\n\ud83e\udd14 10 guesses\n\u23f1\ufe0f 14s\n\ud83d\udd17 alphaguess.com/1235"}
+TD107 result: "\ud83e\udde9 Puzzle #1235\n\ud83e\udd14 10 guesses\n\u23f1\ufe0f 14s\n\ud83d\udd17 alphaguess.com/1235"
+TD25 result puzzle: 1235
+TD7 result guesses: 10
+TD5 result time: 14s
+TD5 result link: alphaguess.com/1235
+TD148 📆 2026-12-10 ? ␅
+TD137852 ␆
+TD86 📆 2026-12-10 ? 
