@@ -1,0 +1,242 @@
+T512.1815317279979 now: 2026-12-10T12:21:32EST
+TD144 site: squareword.org
+TD33 wordlist: nwl2023.txt
+TD63  ...␅
+TD471962 ␆
+TD116  ...
+TD85 🧩  ? ␅
+TD5648385 ␆#1774
+TD113 🧩  ? #1774
+TD325 puzzle_id: #1774
+TD313 > ␅
+TD1086040 ␆*
+TD121 > *
+TD441367 try? ␅
+TD623828 ␆1
+TD92 try? 1
+TD357 questioning: ["ursae", "#5"]
+TD305 #1 <IndexError>  📋 "ursae" ? ␅
+TD5732615 ␆_____ ~ RSAE
+TD111 #1 <IndexError>  📋 "ursae" ? _____ ~ RSAE
+TD731 attempt 0 URSAE n m m m m
+TD138 #2 <IndexError>  📋 "ursae" ? ␅
+TD2214815 ␆_____ ~ A
+TD80 #2 <IndexError>  📋 "ursae" ? _____ ~ A
+TD241 attempt 1 URSAE n n n m n
+TD110 #3 <IndexError>  📋 "ursae" ? ␅
+TD2260939 ␆____E ~ A
+TD85 #3 <IndexError>  📋 "ursae" ? ____E ~ A
+TD234 attempt 2 URSAE n n n m Y
+TD111 #4 <IndexError>  📋 "ursae" ? ␅
+TD2292098 ␆____E ~ RSE
+TD87 #4 <IndexError>  📋 "ursae" ? ____E ~ RSE
+TD277 attempt 3 URSAE n m m n Y
+TD128 #5 <IndexError>  📋 "ursae" ? ␅
+TD2821292 ␆_____ ~ RE
+TD88 #5 <IndexError>  📋 "ursae" ? _____ ~ RE
+TD241 attempt 4 URSAE n m n n m
+TD380 ? ␅
+TD382633 ␆
+TD91 ? 
+TD158 question done
+TD278 > ␅
+TD1898352 ␆* 2
+TD109 > * 2
+TD440484 try? ␅
+TD845328 ␆1
+TD81 try? 1
+TD300 questioning: ["platy", "#2"]
+TD324 #1 _____ ~AERS -U  📋 "platy" ? ␅
+TD4204737 ␆__A__ ~ RSE
+TD89 #1 _____ ~AERS -U  📋 "platy" ? __A__ ~ RSE
+TD222 attempt 0 PLATY n n Y n n
+TD128 #2 _____ ~A -ERSU  📋 "platy" ? ␅
+TD2235002 ␆_____ ~ AT
+TD113 #2 _____ ~A -ERSU  📋 "platy" ? _____ ~ AT
+TD283 attempt 1 PLATY n n m m n
+TD178 #3 ____E ~A -RSU  📋 "platy" ? ␅
+TD2943734 ␆____E ~ AT
+TD121 #3 ____E ~A -RSU  📋 "platy" ? ____E ~ AT
+TD273 attempt 2 PLATY n n m m n
+TD156 #4 ____E ~RS -AU  📋 "platy" ? ␅
+TD2794789 ␆____E ~ RSE
+TD78 #4 ____E ~RS -AU  📋 "platy" ? ____E ~ RSE
+TD225 attempt 3 PLATY n n n n n
+TD130 #5 _____ ~ER -ASU  📋 "platy" ? ␅
+TD3381928 ␆_____ ~ RET
+TD114 #5 _____ ~ER -ASU  📋 "platy" ? _____ ~ RET
+TD290 attempt 4 PLATY n n n m n
+TD341 ? ␅
+TD227093 ␆
+TD109 ? 
+TD157 question done
+TD309 > ␅
+TD455059 ␆*
+TD83 > *
+TD1216522 try? ␅
+TD3168939 ␆3
+TD93 try? 3
+TD307 questioning: ["atone", "#3"]
+TD510 #1 __A__ ~ERS -LPTUY  📋 "atone" ? ␅
+TD3038669 ␆.
+TD110 #1 __A__ ~ERS -LPTUY  📋 "atone" ? .
+TD308 attempt 0 ATONE n n n n m
+TD108 #2 _____ ~AT -ELPRSUY  📋 "atone" ? ␅
+TD854083 ␆.
+TD108 #2 _____ ~AT -ELPRSUY  📋 "atone" ? .
+TD330 attempt 1 ATONE m m n n n
+TD118 #3 ____E ~AT -LPRSUY  📋 "atone" ? ␅
+TD627760 ␆/it
+TD111 #3 ____E ~AT -LPRSUY  📋 "atone" ? /it
+TD286 attempt 2 ATONE Y Y Y Y Y
+TD104 #4 ____E ~RS -ALPTUY  📋 "atone" ? ␅
+TD3110313 ␆____E ~ RSE
+TD123 #4 ____E ~RS -ALPTUY  📋 "atone" ? ____E ~ RSE
+TD283 attempt 3 ATONE n n n n Y
+TD168 #5 _____ ~ERT -ALPSUY  📋 "atone" ? ␅
+TD2286997 ␆_____ ~ RETN
+TD88 #5 _____ ~ERT -ALPSUY  📋 "atone" ? _____ ~ RETN
+TD348 attempt 4 ATONE n m n m m
+TD450 ? ␅
+TD212821 ␆
+TD81 ? 
+TD117 question done
+TD283 > ␅
+TD417577 ␆*
+TD116 > *
+TD1467894 try? ␅
+TD3706934 ␆1
+TD122 try? 1
+TD317 questioning: ["inert", "#5"]
+TD411 #1 __A__ ~ERS -ALNOPTUY  📋 "inert" ? ␅
+TD6804030 ␆+__AR_ ~ SE
+TD91 #1 __A__ ~ERS -ALNOPTUY  📋 "inert" ? +__AR_ ~ SE
+TD599 #1 __A__ ~ERS -ALNOPTUY  ? ␅
+TD5286356 ␆__AR_ ~ SE
+TD76 #1 __A__ ~ERS -ALNOPTUY  ? __AR_ ~ SE
+TD214 attempt 0 INERT n n m Y n
+TD125 #2 _____ ~AT -ELNOPRSUY  📋 "inert" ? ␅
+TD3091251 ␆____T ~ AI
+TD112 #2 _____ ~AT -ELNOPRSUY  📋 "inert" ? ____T ~ AI
+TD347 attempt 1 INERT m n n n Y
+TD197 #4 ____E ~RS -ALNOPTUY  📋 "inert" ? ␅
+TD3231413 ␆____E ~ RSE
+TD114 #4 ____E ~RS -ALNOPTUY  📋 "inert" ? ____E ~ RSE
+TD283 attempt 3 INERT n n m m n
+TD179 #5 _____ ~ENRT -ALOPSUY  📋 "inert" ? ␅
+TD3865835 ␆_N___ ~ RET
+TD77 #5 _____ ~ENRT -ALOPSUY  📋 "inert" ? _N___ ~ RET
+TD211 attempt 4 INERT n Y m m m
+TD323 ? ␅
+TD232519 ␆
+TD109 ? 
+TD147 question done
+TD333 > ␅
+TD486807 ␆*
+TD161 > *
+TD1206869 questioning: ["enter", "#5"]
+TD425 #1 __AR_ ~ES -AILNOPTUY  📋 "enter" ? ␅
+TD4046887 ␆.
+TD82 #1 __AR_ ~ES -AILNOPTUY  📋 "enter" ? .
+TD222 attempt 0 ENTER m n n m n
+TD112 #2 ____T ~AI -ELNOPRSUY  📋 "enter" ? ␅
+TD1185436 ␆.
+TD100 #2 ____T ~AI -ELNOPRSUY  📋 "enter" ? .
+TD279 attempt 1 ENTER n n n n n
+TD116 #4 ____E ~RS -AILNOPTUY  📋 "enter" ? ␅
+TD3858501 ␆____E ~ RSE
+TD82 #4 ____E ~RS -AILNOPTUY  📋 "enter" ? ____E ~ RSE
+TD211 attempt 3 ENTER m n n m m
+TD129 #5 _N___ ~ERT -AILOPSUY  📋 "enter" ? ␅
+TD685198 ␆/it
+TD306 #5 _N___ ~ERT -AILOPSUY  📋 "enter" ? /it
+TD615 attempt 4 ENTER Y Y Y Y Y
+TD474 ? ␅
+TD223085 ␆
+TD79 ? 
+TD93 question done
+TD280 > ␅
+TD465286 ␆*
+TD140 > *
+TD3678130 questioning: ["habit", "#2"]
+TD329 #1 __AR_ ~ES -AILNOPRTUY  📋 "habit" ? ␅
+TD4252155 ␆.
+TD73 #1 __AR_ ~ES -AILNOPRTUY  📋 "habit" ? .
+TD216 attempt 0 HABIT n n n n n
+TD152 #2 ____T ~AI -ELNOPRSTUY  📋 "habit" ? ␅
+TD671320 ␆/it
+TD155 #2 ____T ~AI -ELNOPRSTUY  📋 "habit" ? /it
+TD224 attempt 1 HABIT Y Y Y Y Y
+TD90 #4 ____E ~RS -AILNOPTUY  📋 "habit" ? ␅
+TD3268579 ␆____E ~ RSE
+TD94 #4 ____E ~RS -AILNOPTUY  📋 "habit" ? ____E ~ RSE
+TD208 attempt 3 HABIT n n n n n
+TD340 ? ␅
+TD234005 ␆
+TD98 ? 
+TD124 question done
+TD372 > ␅
+TD497170 ␆*
+TD141 > *
+TD2991821 questioning: ["verse", "#4"]
+TD344 #1 __AR_ ~ES -ABHILNOPRTUY  📋 "verse" ? ␅
+TD4360121 ␆_EAR_ ~ S
+TD108 #1 __AR_ ~ES -ABHILNOPRTUY  📋 "verse" ? _EAR_ ~ S
+TD293 attempt 0 VERSE n Y n m n
+TD159 #4 ____E ~RS -ABHILNOPTUY  📋 "verse" ? ␅
+TD637011 ␆/it
+TD108 #4 ____E ~RS -ABHILNOPTUY  📋 "verse" ? /it
+TD291 attempt 3 VERSE Y Y Y Y Y
+TD291 ? ␅
+TD253786 ␆
+TD73 ? 
+TD88 question done
+TD271 > ␅
+TD526481 ␆*
+TD86 > *
+TD1950786 questioning: ["sears", "#1"]
+TD392 #1 _EAR_ ~S -ABHILNOPRTUVY  📋 "sears" ? ␅
+TD2408116 ␆/it
+TD101 #1 _EAR_ ~S -ABHILNOPRTUVY  📋 "sears" ? /it
+TD286 attempt 0 SEARS Y Y Y Y Y
+TD360 ? ␅
+TD259718 ␆
+TD145 ? 
+TD155 question done
+TD56229 📋> ␅
+TD4983843 ␆squareword.org 1774: 8 guesses
+TD120 📋> squareword.org 1774: 8 guesses
+TD18 📋> ␅
+TD54 ␆
+TD7 📋> 
+TD5 📋> ␅
+TD20 ␆🟨🟨🟩🟩🟨
+TD8 📋> 🟨🟨🟩🟩🟨
+TD6 📋> ␅
+TD25 ␆🟨🟨🟨🟨🟩
+TD4 📋> 🟨🟨🟨🟨🟩
+TD8 📋> ␅
+TD9 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD10 ␆🟨🟨🟨🟨🟩
+TD4 📋> 🟨🟨🟨🟨🟩
+TD4 📋> ␅
+TD17 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD9 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD12 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> ␅
+TD103055 ␆#squareword #squareword1774
+TD83 📋> #squareword #squareword1774
+TD11 📋> ␅
+TD133831 ␄
+TD163 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1774: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1774"}
+TD895 result: "squareword.org 1774: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1774"
+TD100 📆 2026-12-10 ? ␅
+TD311960 ␆
+TD119 📆 2026-12-10 ? 
