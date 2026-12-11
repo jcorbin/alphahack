@@ -1,3 +1,7 @@
+# 2026-12-12
+
+- 🔗 spaceword.org 🧩 2026-12-11 🏗️ score 2158 current ranking 102/155 ⏱️ 0:10:23.363326
+
 ## WIP
 
 - new puzzle: https://fubargames.se/squardle/
@@ -312,3 +316,21 @@ Rarity: 0.32 🟪
 
 
 
+
+# [spaceword.org](spaceword.org) 🧩 2026-12-11 🏗️ score 2158 current ranking 102/155 ⏱️ 0:10:23.363326
+
+📜 1 sessions
+- tiles: 21/21
+- score: 2158 bonus: +58
+- rank: 102/155
+
+      _ _ _ _ _ _ _ _ _ _   
+      _ _ _ _ _ _ _ _ _ _   
+      _ _ _ _ _ _ P _ _ _   
+      _ _ _ _ Z _ I _ _ _   
+      _ _ E G O I S M _ _   
+      _ _ R I O T S _ _ _   
+      _ _ _ _ _ _ I _ _ _   
+      _ _ _ _ _ _ E _ _ _   
+      _ _ J O W A R _ _ _   
+      _ _ _ _ _ _ _ _ _ _   
