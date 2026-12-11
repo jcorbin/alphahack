@@ -1,0 +1,429 @@
+T2041.7420250019932 now: 2026-12-11T09:59:20EST
+TD92 site: https://www.merriam-webster.com/games/octordle/daily
+TD12 wordlist: nwl2023.txt
+TD3 num_words: 8
+TD106  ...␅
+TD678823 ␆
+TD55  ...
+TD734858 > ␅
+TD6255276 ␆/drop
+TD57 > /drop
+TD2350 📋> ␅
+TD3972448 ␆🤖 octordle dropin online
+TD93 📋> 🤖 octordle dropin online
+TD14 📋> ␅
+TD110681 ␆
+TD57 📋> 
+TD6 📋> ␅
+TD157294 ␄
+TD116 pasted: {"subject": "\ud83d\udccb\ud83c\udf10 Dropin 8726 bytes", "method": "read:must:stdin", "content": "\ud83e\udd16 octordle dropin online\n"}
+TD769891 💧> ␅
+TD793853 ␆*
+TD88 💧> *
+TD44491 ? ␅
+TD904370 ␆1
+TD77 ? 1
+TD171 questioning: slier
+TD121 📋> ␅
+TD3577882 ␆#1 Ynnnn
+TD93 📋> #1 Ynnnn
+TD18 📋> ␅
+TD47 ␆#2 nMnnn
+TD11 📋> #2 nMnnn
+TD8 📋> ␅
+TD16 ␆#3 MnMnn
+TD8 📋> #3 MnMnn
+TD8 📋> ␅
+TD17 ␆#4 nnMnM
+TD8 📋> #4 nnMnM
+TD8 📋> ␅
+TD15 ␆#5 nnYnn
+TD8 📋> #5 nnYnn
+TD8 📋> ␅
+TD17 ␆#6 nnnnn
+TD6 📋> #6 nnnnn
+TD7 📋> ␅
+TD14 ␆#7 nnnMn
+TD8 📋> #7 nnnMn
+TD8 📋> ␅
+TD15 ␆#8 YnnMn
+TD7 📋> #8 YnnMn
+TD7 📋> ␅
+TD121765 ␆
+TD64 📋> 
+TD8 📋> ␅
+TD96316 ␄
+TD90 pasted: {"subject": "Scrape wrt 'slier'", "method": "read:must:stdin", "content": "#1 Ynnnn\n#2 nMnnn\n#3 MnMnn\n#4 nnMnM\n#5 nnYnn\n#6 nnnnn\n#7 nnnMn\n#8 YnnMn\n"}
+TD140 attempt: 0 slier Y n n n n
+TD51 attempt: 1 slier n m n n n
+TD41 attempt: 2 slier m n m n n
+TD46 attempt: 3 slier n n m n m
+TD36 attempt: 4 slier n n Y n n
+TD33 attempt: 5 slier n n n n n
+TD33 attempt: 6 slier n n n m n
+TD32 attempt: 7 slier Y n n m n
+TD836954 💧> ␅
+TD1234778 ␆*
+TD89 💧> *
+TD32077 ? ␅
+TD1535070 ␆2
+TD90 ? 2
+TD141 questioning: donut
+TD109 📋> ␅
+TD3236310 ␆#1 Mnnnn
+TD78 📋> #1 Mnnnn
+TD10 📋> ␅
+TD29 ␆#2 nYnMY
+TD5 📋> #2 nYnMY
+TD4 📋> ␅
+TD8 ␆#3 nnnnn
+TD3 📋> #3 nnnnn
+TD3 📋> ␅
+TD7 ␆#4 Mnnnn
+TD3 📋> #4 Mnnnn
+TD3 📋> ␅
+TD7 ␆#5 nnnnY
+TD3 📋> #5 nnnnY
+TD3 📋> ␅
+TD7 ␆#6 nnYnn
+TD3 📋> #6 nnYnn
+TD3 📋> ␅
+TD7 ␆#7 nMMnn
+TD3 📋> #7 nMMnn
+TD10 📋> ␅
+TD8 ␆#8 nnnnn
+TD3 📋> #8 nnnnn
+TD3 📋> ␅
+TD113162 ␆
+TD45 📋> 
+TD8 📋> ␅
+TD108936 ␄
+TD70 pasted: {"subject": "Scrape wrt 'donut'", "method": "read:must:stdin", "content": "#1 Mnnnn\n#2 nYnMY\n#3 nnnnn\n#4 Mnnnn\n#5 nnnnY\n#6 nnYnn\n#7 nMMnn\n#8 nnnnn\n"}
+TD188 attempt: 0 donut m n n n n
+TD76 attempt: 1 donut n Y n m Y
+TD63 attempt: 2 donut n n n n n
+TD56 attempt: 3 donut m n n n n
+TD54 attempt: 4 donut n n n n Y
+TD53 attempt: 5 donut n n Y n n
+TD51 attempt: 6 donut n m m n n
+TD51 attempt: 7 donut n n n n n
+TD910055 💧> ␅
+TD1326350 ␆*
+TD66 💧> *
+TD262 ? ␅
+TD4165871 ␆2
+TD132 ? 2
+TD179 questioning: twixt
+TD145 📋> ␅
+TD3662782 ␆#1 nnnnn
+TD89 📋> #1 nnnnn
+TD20 📋> ␅
+TD50 ␆#2 nnnnY
+TD10 📋> #2 nnnnY
+TD9 📋> ␅
+TD20 ␆#3 nnMnn
+TD9 📋> #3 nnMnn
+TD8 📋> ␅
+TD19 ␆#4 nnMnn
+TD8 📋> #4 nnMnn
+TD8 📋> ␅
+TD18 ␆#5 YYYYY
+TD8 📋> #5 YYYYY
+TD9 📋> ␅
+TD33 ␆#6 nnnnn
+TD42 📋> #6 nnnnn
+TD12 📋> ␅
+TD16 ␆#7 nnnnn
+TD2 📋> #7 nnnnn
+TD2 📋> ␅
+TD5 ␆#8 nnnnn
+TD2 📋> #8 nnnnn
+TD2 📋> ␅
+TD206243 ␆
+TD66 📋> 
+TD9 📋> ␅
+TD128323 ␄
+TD94 pasted: {"subject": "Scrape wrt 'twixt'", "method": "read:must:stdin", "content": "#1 nnnnn\n#2 nnnnY\n#3 nnMnn\n#4 nnMnn\n#5 YYYYY\n#6 nnnnn\n#7 nnnnn\n#8 nnnnn\n"}
+TD134 attempt: 0 twixt n n n n n
+TD54 attempt: 1 twixt n n n n Y
+TD37 attempt: 2 twixt n n m n n
+TD34 attempt: 3 twixt n n m n n
+TD32 attempt: 4 twixt Y Y Y Y Y
+TD39 attempt: 5 twixt n n n n n
+TD39 attempt: 6 twixt n n n n n
+TD38 attempt: 7 twixt n n n n n
+TD785032 💧> ␅
+TD1172537 ␆*
+TD85 💧> *
+TD546 ? ␅
+TD3671489 ␆1
+TD89 ? 1
+TD146 questioning: shady
+TD121 📋> ␅
+TD2623520 ␆#1 YYYYY
+TD63 📋> #1 YYYYY
+TD6 📋> ␅
+TD29 ␆#2 nnnnn
+TD3 📋> #2 nnnnn
+TD2 📋> ␅
+TD6 ␆#3 MnMnn
+TD2 📋> #3 MnMnn
+TD2 📋> ␅
+TD5 ␆#4 nnMMn
+TD2 📋> #4 nnMMn
+TD2 📋> ␅
+TD6 ␆#6 nnMnY
+TD2 📋> #6 nnMnY
+TD2 📋> ␅
+TD5 ␆#7 nnnnn
+TD1 📋> #7 nnnnn
+TD2 📋> ␅
+TD4 ␆#8 YnMnn
+TD2 📋> #8 YnMnn
+TD2 📋> ␅
+TD79222 ␆
+TD61 📋> 
+TD6 📋> ␅
+TD132345 ␄
+TD107 pasted: {"subject": "Scrape wrt 'shady'", "method": "read:must:stdin", "content": "#1 YYYYY\n#2 nnnnn\n#3 MnMnn\n#4 nnMMn\n#6 nnMnY\n#7 nnnnn\n#8 YnMnn\n"}
+TD161 attempt: 0 shady Y Y Y Y Y
+TD59 attempt: 1 shady n n n n n
+TD45 attempt: 2 shady m n m n n
+TD53 attempt: 3 shady n n m m n
+TD45 attempt: 5 shady n n m n Y
+TD42 attempt: 6 shady n n n n n
+TD48 attempt: 7 shady Y n m n n
+TD740485 💧> ␅
+TD797546 ␆*
+TD73 💧> *
+TD281 questioning: speak
+TD82 📋> ␅
+TD2708997 ␆#2 nnnnn
+TD82 📋> #2 nnnnn
+TD11 📋> ␅
+TD39 ␆#3 MnnMn
+TD9 📋> #3 MnnMn
+TD11 📋> ␅
+TD24 ␆#4 nMnMn
+TD10 📋> #4 nMnMn
+TD10 📋> ␅
+TD16 ␆#6 nnnMn
+TD5 📋> #6 nnnMn
+TD4 📋> ␅
+TD8 ␆#7 nnMnn
+TD3 📋> #7 nnMnn
+TD3 📋> ␅
+TD9 ␆#8 YYYYY
+TD4 📋> #8 YYYYY
+TD4 📋> ␅
+TD106550 ␆
+TD46 📋> 
+TD7 📋> ␅
+TD138697 ␄
+TD122 pasted: {"subject": "Scrape wrt 'speak'", "method": "read:must:stdin", "content": "#2 nnnnn\n#3 MnnMn\n#4 nMnMn\n#6 nnnMn\n#7 nnMnn\n#8 YYYYY\n"}
+TD190 attempt: 1 speak n n n n n
+TD76 attempt: 2 speak m n n m n
+TD60 attempt: 3 speak n m n m n
+TD56 attempt: 5 speak n n n m n
+TD233 attempt: 6 speak n n m n n
+TD71 attempt: 7 speak Y Y Y Y Y
+TD587715 💧> ␅
+TD1042374 ␆*
+TD82 💧> *
+TD518 ? ␅
+TD2331932 ␆2
+TD56 ? 2
+TD91 questioning: moult
+TD71 📋> ␅
+TD3351721 ␆#2 YYYYY
+TD65 📋> #2 YYYYY
+TD16 📋> ␅
+TD76 ␆#3 nnnnn
+TD4 📋> #3 nnnnn
+TD2 📋> ␅
+TD7 ␆#4 nnnnn
+TD3 📋> #4 nnnnn
+TD2 📋> ␅
+TD6 ␆#6 Ynnnn
+TD2 📋> #6 Ynnnn
+TD3 📋> ␅
+TD5 ␆#7 nMnnn
+TD3 📋> #7 nMnnn
+TD2 📋> ␅
+TD116338 ␆
+TD56 📋> 
+TD7 📋> ␅
+TD149164 ␄
+TD107 pasted: {"subject": "Scrape wrt 'moult'", "method": "read:must:stdin", "content": "#2 YYYYY\n#3 nnnnn\n#4 nnnnn\n#6 Ynnnn\n#7 nMnnn\n"}
+TD144 attempt: 1 moult Y Y Y Y Y
+TD51 attempt: 2 moult n n n n n
+TD39 attempt: 3 moult n n n n n
+TD45 attempt: 5 moult Y n n n n
+TD37 attempt: 6 moult n m n n n
+TD488473 💧> ␅
+TD1453063 ␆*
+TD67 💧> *
+TD248 questioning: mangy
+TD72 📋> ␅
+TD3854560 ␆#3 nYnnn
+TD102 📋> #3 nYnnn
+TD18 📋> ␅
+TD53 ␆#4 nYnnn
+TD11 📋> #4 nYnnn
+TD9 📋> ␅
+TD20 ␆#6 YYYYY
+TD9 📋> #6 YYYYY
+TD9 📋> ␅
+TD19 ␆#7 nnMnn
+TD8 📋> #7 nnMnn
+TD9 📋> ␅
+TD117834 ␆
+TD60 📋> 
+TD7 📋> ␅
+TD152211 ␄
+TD158 pasted: {"subject": "Scrape wrt 'mangy'", "method": "read:must:stdin", "content": "#3 nYnnn\n#4 nYnnn\n#6 YYYYY\n#7 nnMnn\n"}
+TD209 attempt: 2 mangy n Y n n n
+TD54 attempt: 3 mangy n Y n n n
+TD39 attempt: 5 mangy Y Y Y Y Y
+TD41 attempt: 6 mangy n n m n n
+TD340688 💧> ␅
+TD758495 ␆*
+TD82 💧> *
+TD330 questioning: ozone
+TD97 📋> ␅
+TD5777238 ␆#3 nnnnn
+TD70 📋> #3 nnnnn
+TD7 📋> ␅
+TD30 ␆#4 nnnnn
+TD3 📋> #4 nnnnn
+TD3 📋> ␅
+TD6 ␆#7 YYYYY
+TD3 📋> #7 YYYYY
+TD2 📋> ␅
+TD108456 ␆
+TD60 📋> 
+TD6 📋> ␅
+TD125268 ␄
+TD101 pasted: {"subject": "Scrape wrt 'ozone'", "method": "read:must:stdin", "content": "#3 nnnnn\n#4 nnnnn\n#7 YYYYY\n"}
+TD138 attempt: 2 ozone n n n n n
+TD47 attempt: 3 ozone n n n n n
+TD40 attempt: 6 ozone Y Y Y Y Y
+TD194759 💧> ␅
+TD1148480 ␆*
+TD76 💧> *
+TD251 ? ␅
+TD3616991 ␆#3 nYnYn
+TD64 ? #3 nYnYn
+TD215 ? ␅
+TD23 ␆#4 YYYYY
+TD3 ? #4 YYYYY
+TD85 ? ␅
+TD90122 ␆
+TD64 ? 
+TD345 ? ␅
+TD144076 ␄
+TD280 <EOF>
+TD215531 💧> ␅
+TD4432547 ␆*
+TD77 💧> *
+TD420 ? ␅
+TD10743228 ␄
+TD181 <EOF>
+TD198807 💧> ␅
+TD9421738 ␆*
+TD88 💧> *
+TD514 ? ␅
+TD643403 ␆2
+TD77 ? 2
+TD155 questioning: rapid
+TD135 📋> ␅
+TD2053628 ␆#3 nYnYn
+TD72 📋> #3 nYnYn
+TD10 📋> ␅
+TD30 ␆#4 YYYYY
+TD5 📋> #4 YYYYY
+TD4 📋> ␅
+TD88753 ␆
+TD128 📋> 
+TD13 📋> ␅
+TD164801 ␄
+TD164 pasted: {"subject": "Scrape wrt 'rapid'", "method": "read:must:stdin", "content": "#3 nYnYn\n#4 YYYYY\n"}
+TD204 attempt: 2 rapid n Y n Y n
+TD80 attempt: 3 rapid Y Y Y Y Y
+TD91483 💧> ␅
+TD782779 ␆*
+TD78 💧> *
+TD470 ? ␅
+TD4232506 ␆1
+TD79 ? 1
+TD138 questioning: basic
+TD106 📋> ␅
+TD2766260 ␆#3 YYYYn
+TD72 📋> #3 YYYYn
+TD10 📋> ␅
+TD117657 ␆
+TD68 📋> 
+TD10 📋> ␅
+TD929079 ␄
+TD117 pasted: {"subject": "Scrape wrt 'basic'", "method": "read:must:stdin", "content": "#3 YYYYn\n"}
+TD213 attempt: 2 basic Y Y Y Y n
+TD97398 💧> ␅
+TD748567 ␆*
+TD60 💧> *
+TD187 questioning: basis
+TD51 📋> ␅
+TD6047270 ␆#3 YYYYY
+TD56 📋> #3 YYYYY
+TD6 📋> ␅
+TD96122 ␆
+TD88 📋> 
+TD16 📋> ␅
+TD112582 ␄
+TD94 pasted: {"subject": "Scrape wrt 'basis'", "method": "read:must:stdin", "content": "#3 YYYYY\n"}
+TD126 attempt: 2 basis Y Y Y Y Y
+TD45 📋> ␅
+TD4191602 ␆Daily Octordle #1782
+TD59 📋> Daily Octordle #1782
+TD6 📋> ␅
+TD27 ␆4️⃣6️⃣
+TD3 📋> 4️⃣6️⃣
+TD2 📋> ␅
+TD5 ␆🕚9️⃣
+TD2 📋> 🕚9️⃣
+TD1 📋> ␅
+TD4 ␆3️⃣7️⃣
+TD2 📋> 3️⃣7️⃣
+TD1 📋> ␅
+TD4 ␆8️⃣5️⃣
+TD1 📋> 8️⃣5️⃣
+TD1 📋> ␅
+TD167464 ␆Score: 53
+TD60 📋> Score: 53
+TD14 📋> ␅
+TD172467 ␄
+TD207 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\u001bDaily Octordle #1782\n4\ufe0f\u20e36\ufe0f\u20e3\n\ud83d\udd5a9\ufe0f\u20e3\n3\ufe0f\u20e37\ufe0f\u20e3\n8\ufe0f\u20e35\ufe0f\u20e3\nScore: 53"}
+TD479 📋> ␅
+TD1357282 ␆Daily Octordle #1782
+TD56 📋> Daily Octordle #1782
+TD6 📋> ␅
+TD29 ␆4️⃣6️⃣
+TD3 📋> 4️⃣6️⃣
+TD2 📋> ␅
+TD5 ␆🕚9️⃣
+TD2 📋> 🕚9️⃣
+TD2 📋> ␅
+TD5 ␆3️⃣7️⃣
+TD2 📋> 3️⃣7️⃣
+TD2 📋> ␅
+TD4 ␆8️⃣5️⃣
+TD1 📋> 8️⃣5️⃣
+TD1 📋> ␅
+TD110002 ␆Score: 53
+TD58 📋> Score: 53
+TD6 📋> ␅
+TD234152 ␄
+TD178 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Daily Octordle #1782\n4\ufe0f\u20e36\ufe0f\u20e3\n\ud83d\udd5a9\ufe0f\u20e3\n3\ufe0f\u20e37\ufe0f\u20e3\n8\ufe0f\u20e35\ufe0f\u20e3\nScore: 53"}
+TD208 result: "Daily Octordle #1782\n4\ufe0f\u20e36\ufe0f\u20e3\n\ud83d\udd5a9\ufe0f\u20e3\n3\ufe0f\u20e37\ufe0f\u20e3\n8\ufe0f\u20e35\ufe0f\u20e3\nScore: 53"
+TD106 📆 2026-12-11 ? ␅
+TD608417 ␆
+TD115 📆 2026-12-11 ? 
