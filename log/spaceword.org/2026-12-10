@@ -5715,3 +5715,71 @@ TD1614 result: "\u2728 Spaceword.org Daily 2026-12-10 \u2728\n\n\ud83c\udfc6 Sco
 TD39702 [prior:2168]> ␅
 TD852679 ␆/store
 TD165 [prior:2168]> /store
+T25969.349573325002 now: 2026-12-11T09:24:30EST
+TD514 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD3811241 ␆✨ Spaceword.org Daily 2026-12-10 ✨
+TD54 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ✨ Spaceword.org Daily 2026-12-10 ✨
+TD91 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD22 ␆
+TD3 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? 
+TD179 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD11 ␆🏆 Score: 2168
+TD14 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? 🏆 Score: 2168
+TD177 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD124 ␆🏅 Final Rank: 112/265 🎈
+TD10 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? 🏅 Final Rank: 112/265 🎈
+TD151 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD15 ␆🧩 Tiles: 21/21 ✅
+TD6 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? 🧩 Tiles: 21/21 ✅
+TD97 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD30 ␆📏 Space Bonus: +68
+TD2 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? 📏 Space Bonus: +68
+TD36 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD29 ␆
+TD2 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? 
+TD42 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD15 ␆
+TD2 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? 
+TD41 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD25 ␆Play at https://spaceword.org
+TD1 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? Play at https://spaceword.org
+TD49 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD1947817 ␆#spacewordfin
+TD81 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? #spacewordfin
+TD269 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD1324545 ␆fin
+TD81 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? fin
+TD341 📋> ␅
+TD4451589 ␆✨ Spaceword.org Daily 2026-12-10 ✨
+TD57 📋> ✨ Spaceword.org Daily 2026-12-10 ✨
+TD6 📋> ␅
+TD47 ␆
+TD2 📋> 
+TD2 📋> ␅
+TD168 ␆🏆 Score: 2168
+TD11 📋> 🏆 Score: 2168
+TD2 📋> ␅
+TD4 ␆🏅 Final Rank: 112/265 🎈
+TD2 📋> 🏅 Final Rank: 112/265 🎈
+TD2 📋> ␅
+TD3 ␆🧩 Tiles: 21/21 ✅
+TD1 📋> 🧩 Tiles: 21/21 ✅
+TD1 📋> ␅
+TD18 ␆📏 Space Bonus: +68
+TD1 📋> 📏 Space Bonus: +68
+TD1 📋> ␅
+TD4 ␆
+TD2 📋> 
+TD1 📋> ␅
+TD4 ␆
+TD1 📋> 
+TD2 📋> ␅
+TD4 ␆Play at https://spaceword.org
+TD2 📋> Play at https://spaceword.org
+TD2 📋> ␅
+TD130102 ␆#spaceword
+TD84 📋> #spaceword
+TD7 📋> ␅
+TD733204 ␄
+TD237 pasted: {"subject": "final share result", "method": "read:must:stdin", "content": "\u2728 Spaceword.org Daily 2026-12-10 \u2728\n\n\ud83c\udfc6 Score: 2168\n\ud83c\udfc5 Final Rank: 112/265 \ud83c\udf88\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +68\n\n\nPlay at https://spaceword.org\n#spaceword"}
+TD179 result: "\u2728 Spaceword.org Daily 2026-12-10 \u2728\n\n\ud83c\udfc6 Score: 2168\n\ud83c\udfc5 Final Rank: 112/265 \ud83c\udf88\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +68\n\n\nPlay at https://spaceword.org\n#spaceword"
