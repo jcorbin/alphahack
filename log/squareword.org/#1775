@@ -1,0 +1,239 @@
+T2401.680939715996 now: 2026-12-11T10:05:20EST
+TD59 site: squareword.org
+TD14 wordlist: nwl2023.txt
+TD18  ...␅
+TD853075 ␆
+TD56  ...
+TD40 🧩  ? ␅
+TD5598654 ␆#1775
+TD89 🧩  ? #1775
+TD282 puzzle_id: #1775
+TD334 > ␅
+TD927116 ␆*
+TD91 > *
+TD204964 try? ␅
+TD758272 ␆1
+TD125 try? 1
+TD385 questioning: ["toeas", "#5"]
+TD327 #1 <IndexError>  📋 "toeas" ? ␅
+TD5297250 ␆_____ ~ TE
+TD65 #1 <IndexError>  📋 "toeas" ? _____ ~ TE
+TD372 attempt 0 TOEAS m n m n n
+TD76 #2 <IndexError>  📋 "toeas" ? ␅
+TD2643654 ␆_____ ~ OEA
+TD56 #2 <IndexError>  📋 "toeas" ? _____ ~ OEA
+TD148 attempt 1 TOEAS n m m m n
+TD66 #3 <IndexError>  📋 "toeas" ? ␅
+TD4641500 ␆_____ ~ TA
+TD77 #3 <IndexError>  📋 "toeas" ? _____ ~ TA
+TD267 attempt 2 TOEAS m n n m n
+TD145 #4 <IndexError>  📋 "toeas" ? ␅
+TD2704367 ␆_____ ~ TOE
+TD73 #4 <IndexError>  📋 "toeas" ? _____ ~ TOE
+TD187 attempt 3 TOEAS m m m n n
+TD187 #5 <IndexError>  📋 "toeas" ? ␅
+TD3040384 ␆____S ~ EA
+TD96 #5 <IndexError>  📋 "toeas" ? ____S ~ EA
+TD320 attempt 4 TOEAS n n m m Y
+TD360 ? ␅
+TD833690 ␆
+TD101 ? 
+TD86 question done
+TD154 > ␅
+TD4130713 ␆*
+TD61 > *
+TD650945 try? ␅
+TD890309 ␆1
+TD101 try? 1
+TD231 questioning: ["anode", "#2"]
+TD242 #1 _____ ~ET -AOS  📋 "anode" ? ␅
+TD4257505 ␆.
+TD69 #1 _____ ~ET -AOS  📋 "anode" ? .
+TD200 attempt 0 ANODE n n n n m
+TD70 #2 _____ ~AEO -ST  📋 "anode" ? ␅
+TD4090060 ␆A_O_E ~ N
+TD132 #2 _____ ~AEO -ST  📋 "anode" ? A_O_E ~ N
+TD277 attempt 1 ANODE Y m Y n Y
+TD144 #3 _____ ~AT -EOS  📋 "anode" ? ␅
+TD3973758 ␆_____ ~ TAD
+TD70 #3 _____ ~AT -EOS  📋 "anode" ? _____ ~ TAD
+TD185 attempt 2 ANODE m n n m n
+TD109 #4 _____ ~EOT -AS  📋 "anode" ? ␅
+TD2052768 ␆.
+TD102 #4 _____ ~EOT -AS  📋 "anode" ? .
+TD313 attempt 3 ANODE n n m n m
+TD105 #5 ____S ~AE -OT  📋 "anode" ? ␅
+TD3450991 ␆____S ~ EAN
+TD96 #5 ____S ~AE -OT  📋 "anode" ? ____S ~ EAN
+TD298 attempt 4 ANODE m m n n m
+TD384 ? ␅
+TD321525 ␆
+TD70 ? 
+TD90 question done
+TD221 > ␅
+TD1775702 ␆*
+TD70 > *
+TD758707 try? ␅
+TD1786253 ␆2
+TD75 try? 2
+TD241 questioning: ["alone", "#2"]
+TD352 #1 _____ ~ET -ADNOS  📋 "alone" ? ␅
+TD2747520 ␆.
+TD63 #1 _____ ~ET -ADNOS  📋 "alone" ? .
+TD172 attempt 0 ALONE n n n n m
+TD62 #2 A_O_E ~N -DST  📋 "alone" ? ␅
+TD577155 ␆/it
+TD79 #2 A_O_E ~N -DST  📋 "alone" ? /it
+TD268 attempt 1 ALONE Y Y Y Y Y
+TD101 #3 _____ ~ADT -ENOS  📋 "alone" ? ␅
+TD1228342 ␆.
+TD72 #3 _____ ~ADT -ENOS  📋 "alone" ? .
+TD200 attempt 2 ALONE m n n n n
+TD79 #4 _____ ~EOT -ADNS  📋 "alone" ? ␅
+TD1036293 ␆.
+TD123 #4 _____ ~EOT -ADNS  📋 "alone" ? .
+TD504 attempt 3 ALONE n n m n m
+TD136 #5 ____S ~AEN -DOT  📋 "alone" ? ␅
+TD1285667 ␆.
+TD119 #5 ____S ~AEN -DOT  📋 "alone" ? .
+TD304 attempt 4 ALONE m n n m m
+TD253 ? ␅
+TD163678 ␆
+TD101 ? 
+TD117 question done
+TD367 > ␅
+TD906704 ␆*
+TD112 > *
+TD565122 try? ␅
+TD3380786 ␆1
+TD70 try? 1
+TD247 questioning: ["datum", "#3"]
+TD288 #1 _____ ~ET -ADLNOS  📋 "datum" ? ␅
+TD5468712 ␆_____ ~ TEM
+TD94 #1 _____ ~ET -ADLNOS  📋 "datum" ? _____ ~ TEM
+TD296 attempt 0 DATUM n n m n m
+TD174 #3 _____ ~ADT -ELNOS  📋 "datum" ? ␅
+TD2198561 ␆D____ ~ TA
+TD70 #3 _____ ~ADT -ELNOS  📋 "datum" ? D____ ~ TA
+TD194 attempt 2 DATUM Y m m n n
+TD107 #4 _____ ~EOT -ADLNS  📋 "datum" ? ␅
+TD1687915 ␆.
+TD94 #4 _____ ~EOT -ADLNS  📋 "datum" ? .
+TD290 attempt 3 DATUM n n m n n
+TD106 #5 ____S ~AEN -DLOT  📋 "datum" ? ␅
+TD823286 ␆.
+TD79 #5 ____S ~AEN -DLOT  📋 "datum" ? .
+TD197 attempt 4 DATUM n m n n n
+TD221 ? ␅
+TD1019802 ␆
+TD73 ? 
+TD80 question done
+TD230 > ␅
+TD431945 ␆*
+TD96 > *
+TD542283 questioning: ["dicta", "#3"]
+TD172 #1 _____ ~EMT -ADLNOSU  📋 "dicta" ? ␅
+TD5191737 ␆_____ ~ TEMI
+TD81 #1 _____ ~EMT -ADLNOSU  📋 "dicta" ? _____ ~ TEMI
+TD230 attempt 0 DICTA n m n m n
+TD140 #3 D____ ~AT -ELMNOSU  📋 "dicta" ? ␅
+TD852509 ␆/it
+TD58 #3 D____ ~AT -ELMNOSU  📋 "dicta" ? /it
+TD167 attempt 2 DICTA Y Y Y Y Y
+TD65 #4 _____ ~EOT -ADLMNSU  📋 "dicta" ? ␅
+TD930081 ␆.
+TD75 #4 _____ ~EOT -ADLMNSU  📋 "dicta" ? .
+TD234 attempt 3 DICTA n n n m n
+TD102 #5 ____S ~AEN -DLMOTU  📋 "dicta" ? ␅
+TD788230 ␆.
+TD105 #5 ____S ~AEN -DLMOTU  📋 "dicta" ? .
+TD304 attempt 4 DICTA n n n n m
+TD322 ? ␅
+TD153631 ␆
+TD70 ? 
+TD56 question done
+TD129 > ␅
+TD377603 ␆*
+TD74 > *
+TD1878153 questioning: ["other", "#4"]
+TD195 #1 _____ ~EIMT -ACDLNOSU  📋 "other" ? ␅
+TD7780200 ␆_____ ~ TEMIR
+TD81 #1 _____ ~EIMT -ACDLNOSU  📋 "other" ? _____ ~ TEMIR
+TD228 attempt 0 OTHER n m n m m
+TD144 #4 _____ ~EOT -ACDILMNSU  📋 "other" ? ␅
+TD1434575 ␆/it
+TD104 #4 _____ ~EOT -ACDILMNSU  📋 "other" ? /it
+TD236 attempt 3 OTHER Y Y Y Y Y
+TD94 #5 ____S ~AEN -CDILMOTU  📋 "other" ? ␅
+TD3053114 ␆____S ~ EANR
+TD115 #5 ____S ~AEN -CDILMOTU  📋 "other" ? ____S ~ EANR
+TD297 attempt 4 OTHER n n n m m
+TD273 ? ␅
+TD233971 ␆
+TD80 ? 
+TD88 question done
+TD234 > ␅
+TD491351 ␆*
+TD67 > *
+TD1477944 questioning: ["remit", "#1"]
+TD171 #1 _____ ~EIMRT -ACDHLNOSU  📋 "remit" ? ␅
+TD4056810 ␆/it
+TD73 #1 _____ ~EIMRT -ACDHLNOSU  📋 "remit" ? /it
+TD243 attempt 0 REMIT Y Y Y Y Y
+TD90 #5 ____S ~AENR -CDHILMOTU  📋 "remit" ? ␅
+TD4057872 ␆_E__S ~ ANR
+TD84 #5 ____S ~AENR -CDHILMOTU  📋 "remit" ? _E__S ~ ANR
+TD257 attempt 4 REMIT m Y n n n
+TD253 ? ␅
+TD607258 ␆
+TD135 ? 
+TD130 question done
+TD212 > ␅
+TD846015 ␆*
+TD72 > *
+TD963419 questioning: ["nears", "#5"]
+TD170 #5 _E__S ~ANR -CDHILMOTU  📋 "nears" ? ␅
+TD6939250 ␆/it
+TD70 #5 _E__S ~ANR -CDHILMOTU  📋 "nears" ? /it
+TD126 attempt 4 NEARS Y Y Y Y Y
+TD119 ? ␅
+TD457438 ␆
+TD60 ? 
+TD54 question done
+TD17349 📋> ␅
+TD3724796 ␆squareword.org 1775: 8 guesses
+TD74 📋> squareword.org 1775: 8 guesses
+TD11 📋> ␅
+TD37 ␆
+TD6 📋> 
+TD5 📋> ␅
+TD14 ␆🟨🟨🟨🟨🟨
+TD5 📋> 🟨🟨🟨🟨🟨
+TD4 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD9 ␆🟨🟨🟨🟨🟨
+TD4 📋> 🟨🟨🟨🟨🟨
+TD4 📋> ␅
+TD9 ␆🟨🟨🟨🟨🟩
+TD3 📋> 🟨🟨🟨🟨🟩
+TD4 📋> ␅
+TD9 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD10 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> ␅
+TD112170 ␆#squareword #squareword1775
+TD55 📋> #squareword #squareword1775
+TD5 📋> ␅
+TD160410 ␄
+TD104 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1775: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1775"}
+TD427 result: "squareword.org 1775: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1775"
+TD51 📆 2026-12-11 ? ␅
+TD389906 ␆
+TD68 📆 2026-12-11 ? 
