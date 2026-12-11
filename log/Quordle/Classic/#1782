@@ -1,0 +1,174 @@
+T1886.7320809349912 now: 2026-12-11T09:56:45EST
+TD183 site: https://www.merriam-webster.com/games/quordle/#/
+TD19 wordlist: nwl2023.txt
+TD6 num_words: 4
+TD102  ...␅
+TD1299048 ␆
+TD73  ...
+TD380509 > ␅
+TD15228260 ␆*
+TD61 > *
+TD42486 ? ␅
+TD730096 ␆1
+TD84 ? 1
+TD178 questioning: mares
+TD173 Classic #1 _____? ␅
+TD2712046 ␆nnMnn
+TD57 Classic #1 _____? nnMnn
+TD257 attempt: 0 MARES n n m n n
+TD65 Classic #2 _____? ␅
+TD1421892 ␆nnnYM
+TD110 Classic #2 _____? nnnYM
+TD397 attempt: 1 MARES n n n Y m
+TD145 Classic #3 _____? ␅
+TD1308137 ␆nnMnn
+TD67 Classic #3 _____? nnMnn
+TD164 attempt: 2 MARES n n m n n
+TD69 Classic #4 _____? ␅
+TD1260888 ␆nnYnn
+TD73 Classic #4 _____? nnYnn
+TD168 attempt: 3 MARES n n Y n n
+TD383513 > ␅
+TD725104 ␆*
+TD68 > *
+TD1530 ? ␅
+TD853355 ␆1
+TD60 ? 1
+TD102 questioning: triol
+TD95 Classic #1 _____ ~R -AEMS? ␅
+TD5949775 ␆MMnYn
+TD69 Classic #1 _____ ~R -AEMS? MMnYn
+TD136 attempt: 0 TRIOL m m n Y n
+TD61 Classic #2 ___E_ ~S -AMR? ␅
+TD1711341 ␆Mnnnn
+TD57 Classic #2 ___E_ ~S -AMR? Mnnnn
+TD111 attempt: 1 TRIOL m n n n n
+TD51 Classic #3 _____ ~R -AEMS? ␅
+TD1846961 ␆nMnMn
+TD79 Classic #3 _____ ~R -AEMS? nMnMn
+TD225 attempt: 2 TRIOL n m n m n
+TD101 Classic #4 __R__ -AEMS? ␅
+TD1436927 ␆nMnYn
+TD80 Classic #4 __R__ -AEMS? nMnYn
+TD206 attempt: 3 TRIOL n m n Y n
+TD388542 > ␅
+TD748860 ␆*
+TD53 > *
+TD259 ? ␅
+TD1743394 ␆1
+TD73 ? 1
+TD142 questioning: robot
+TD136 Classic #1 ___O_ ~RT -AEILMS? ␅
+TD4786324 ␆YYnYM
+TD76 Classic #1 ___O_ ~RT -AEILMS? YYnYM
+TD167 attempt: 0 ROBOT Y Y n Y m
+TD91 Classic #2 ___E_ ~ST -AILMOR? ␅
+TD1240776 ␆nnnnM
+TD71 Classic #2 ___E_ ~ST -AILMOR? nnnnM
+TD157 attempt: 1 ROBOT n n n n m
+TD80 Classic #3 _____ ~OR -AEILMST? ␅
+TD1938406 ␆MMnnn
+TD79 Classic #3 _____ ~OR -AEILMST? MMnnn
+TD186 attempt: 2 ROBOT m m n n n
+TD92 Classic #4 __RO_ -AEILMST? ␅
+TD1740107 ␆MnnYn
+TD79 Classic #4 __RO_ -AEILMST? MnnYn
+TD167 attempt: 3 ROBOT m n n Y n
+TD362464 > ␅
+TD744775 ␆*
+TD72 > *
+TD275 questioning: rotor
+TD104 Classic #1 RO_O_ ~T -ABEILMS? ␅
+TD3220201 ␆YYYYY
+TD79 Classic #1 RO_O_ ~T -ABEILMS? YYYYY
+TD145 attempt: 0 ROTOR Y Y Y Y Y
+TD80 Classic #2 ___E_ ~ST -ABILMOR? ␅
+TD1195097 ␆nnMnn
+TD71 Classic #2 ___E_ ~ST -ABILMOR? nnMnn
+TD154 attempt: 1 ROTOR n n m n n
+TD84 Classic #3 _____ ~OR -ABEILMST O:1? ␅
+TD1557018 ␆nMnnY
+TD71 Classic #3 _____ ~OR -ABEILMST O:1? nMnnY
+TD155 attempt: 2 ROTOR n m n n Y
+TD88 Classic #4 __RO_ -ABEILMST? ␅
+TD1682404 ␆MnnYY
+TD72 Classic #4 __RO_ -ABEILMST? MnnYY
+TD155 attempt: 3 ROTOR m n n Y Y
+TD262797 > ␅
+TD638648 ␆*
+TD81 > *
+TD358 questioning: occur
+TD138 Classic #2 ___E_ ~ST -ABILMOR? ␅
+TD4852219 ␆nnnnn
+TD91 Classic #2 ___E_ ~ST -ABILMOR? nnnnn
+TD213 attempt: 1 OCCUR n n n n n
+TD93 Classic #3 ____R ~O -ABEILMST O:1? ␅
+TD1224597 ␆YYYYY
+TD81 Classic #3 ____R ~O -ABEILMST O:1? YYYYY
+TD185 attempt: 2 OCCUR Y Y Y Y Y
+TD93 Classic #4 __ROR -ABEILMST? ␅
+TD1704883 ␆MnnMY
+TD71 Classic #4 __ROR -ABEILMST? MnnMY
+TD159 attempt: 3 OCCUR m n n m Y
+TD162717 > ␅
+TD896814 ␆*
+TD53 > *
+TD263 ? ␅
+TD4007577 ␆2
+TD57 ? 2
+TD98 questioning: juror
+TD98 Classic #2 ___E_ ~ST -ABCILMORU? ␅
+TD3428316 ␆nnnnn
+TD55 Classic #2 ___E_ ~ST -ABCILMORU? nnnnn
+TD110 attempt: 1 JUROR n n n n n
+TD56 Classic #4 __ROR ~U -ABCEILMST? ␅
+TD1351655 ␆YYYYY
+TD59 Classic #4 __ROR ~U -ABCEILMST? YYYYY
+TD122 attempt: 3 JUROR Y Y Y Y Y
+TD101638 > ␅
+TD1148347 ␆*
+TD56 > *
+TD296 ? ␅
+TD5381922 ␄
+TD72 <EOF>
+TD88050 > ␅
+TD5777352 ␆probe dkpy
+TD79 > probe dkpy
+TD203586 > ␅
+TD4425369 ␆tried piked
+TD72 > tried piked
+TD285 questioning: PIKED
+TD143 Classic #2 ___E_ ~ST -ABCIJLMORU? ␅
+TD1600137 ␆MnnYn
+TD64 Classic #2 ___E_ ~ST -ABCIJLMORU? MnnYn
+TD132 attempt: 1 PIKED m n n Y n
+TD97626 > ␅
+TD729966 ␆*
+TD56 > *
+TD205 questioning: steep
+TD70 Classic #2 ___E_ ~PST -ABCDIJKLMORU? ␅
+TD3020538 ␆YYYYY
+TD50 Classic #2 ___E_ ~PST -ABCDIJKLMORU? YYYYY
+TD103 attempt: 1 STEEP Y Y Y Y Y
+TD47 📋> ␅
+TD5172210 ␆🙂 Daily Quordle 1782
+TD56 📋> 🙂 Daily Quordle 1782
+TD5 📋> ␅
+TD23 ␆4️⃣8️⃣
+TD3 📋> 4️⃣8️⃣
+TD20 📋> ␅
+TD16 ␆5️⃣6️⃣
+TD2 📋> 5️⃣6️⃣
+TD1 📋> ␅
+TD4 ␆m-w.com/games/quordle/
+TD2 📋> m-w.com/games/quordle/
+TD2 📋> ␅
+TD195497 ␆
+TD64 📋> 
+TD6 📋> ␅
+TD175256 ␄
+TD171 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1782\n4\ufe0f\u20e38\ufe0f\u20e3\n5\ufe0f\u20e36\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1519 result: "\ud83d\ude42 Daily Quordle 1782\n4\ufe0f\u20e38\ufe0f\u20e3\n5\ufe0f\u20e36\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD64 📆 2026-12-11 ? ␅
+TD385975 ␆
+TD57 📆 2026-12-11 ? 
