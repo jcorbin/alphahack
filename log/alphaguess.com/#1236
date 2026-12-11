@@ -1,0 +1,109 @@
+T91.61584851400403 now: 2026-12-11T09:26:48EST
+TD93 site: alphaguess.com
+TD155270 loaded 196500 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (104 words excluded) asof 2d0f16397cbac7d202c139652e81a42866f5a3d2
+TD94  ...␅
+TD612458 ␆
+TD90  ...
+TD178 [0 : 98136 : 196500] mac? ␅
+TD4865886 ␆
+TD56 [0 : 98136 : 196500] mac? 
+TD62 [0 : 98136 : 196500] mac? ␅
+TD2062619 ␆b
+TD76 [0 : 98136 : 196500] mac? b
+TD84 progress: -1 98136 mac
+TD81 [0 : 49063 : 98136] disturb? ␅
+TD1627466 ␆a
+TD79 [0 : 49063 : 98136] disturb? a
+TD93 progress: 1 49063 disturb
+TD96 [49064 : 73594 : 98136] guide? ␅
+TD1489003 ␆b
+TD76 [49064 : 73594 : 98136] guide? b
+TD91 progress: -1 73594 guide
+TD103 [49064 : 61314 : 73594] federal? ␅
+TD1513125 ␆b
+TD74 [49064 : 61314 : 73594] federal? b
+TD109 progress: -1 61314 federal
+TD116 [49064 : 54905 : 61314] end? ␅
+TD2031240 ␆b
+TD59 [49064 : 54905 : 61314] end? b
+TD64 progress: -1 54905 end
+TD129 [49064 : 51984 : 54905] dusk? ␅
+TD1554565 ␆b
+TD75 [49064 : 51984 : 54905] dusk? b
+TD54 progress: -1 51984 dusk
+TD53 [49064 : 50446 : 51984] down? ␅
+TD1794034 ␆a
+TD73 [49064 : 50446 : 51984] down? a
+TD66 progress: 1 50446 down
+TD64 [50447 : 51212 : 51984] drop? ␅
+TD1762420 ␆b
+TD60 [50447 : 51212 : 51984] drop? b
+TD64 progress: -1 51212 drop
+TD61 [50447 : 50826 : 51212] drape? ␅
+TD1455989 ␆b
+TD74 [50447 : 50826 : 51212] drape? b
+TD86 progress: -1 50826 drape
+TD117 [50447 : 50635 : 50826] doze? ␅
+TD3030506 ␆a
+TD54 [50447 : 50635 : 50826] doze? a
+TD57 progress: 1 50635 doze
+TD54 [50636 : 50716 : 50826] drag? ␅
+TD1662904 ␆a
+TD79 [50636 : 50716 : 50826] drag? a
+TD92 progress: 1 50716 drag
+TD95 [50717 : 50766 : 50826] drain? ␅
+TD3245353 ␆a
+TD51 [50717 : 50766 : 50826] drain? a
+TD54 progress: 1 50766 drain
+TD62 [50767 : 50782 : 50826] drama? ␅
+TD2816138 ␆a
+TD164 [50767 : 50782 : 50826] drama? a
+TD156 progress: 1 50782 drama
+TD309 [50783 : 50804 : 50826] dramaturg? ␅
+TD5306231 ␆a
+TD69 [50783 : 50804 : 50826] dramaturg? a
+TD78 progress: 1 50804 dramaturg
+TD142 [50805 : 50815 : 50826] drammed? ␅
+TD1538723 ␆a
+TD53 [50805 : 50815 : 50826] drammed? a
+TD57 progress: 1 50815 drammed
+TD79 [50816 : 50819 : 50826] drams? ␅
+TD1860403 ␆a
+TD65 [50816 : 50819 : 50826] drams? a
+TD53 progress: 1 50819 drams
+TD92 [50820 : 50823 : 50826] drapabilities? ␅
+TD1593548 ␆b
+TD123 [50820 : 50823 : 50826] drapabilities? b
+TD138 progress: -1 50823 drapabilities
+TD299 [50820 : 50821 : 50823] dramshops? ␅
+TD1648414 ␆a
+TD57 [50820 : 50821 : 50823] dramshops? a
+TD58 progress: 1 50821 dramshops
+TD92 [50822 : 50822 : 50823] drank? ␅
+TD2629391 ␆it
+TD53 [50822 : 50822 : 50823] drank? it
+TD54 progress: 0 50822 drank
+TD11 [50822 : 50822 : 50823] <Done>.
+TD44 📋> ␅
+TD3553849 ␆🧩 Puzzle #1236
+TD82 📋> 🧩 Puzzle #1236
+TD12 📋> ␅
+TD41 ␆🤔 19 guesses
+TD9 📋> 🤔 19 guesses
+TD13 📋> ␅
+TD17 ␆⏱️ 37s
+TD10 📋> ⏱️ 37s
+TD6 📋> ␅
+TD140137 ␆🔗 alphaguess.com/1236
+TD54 📋> 🔗 alphaguess.com/1236
+TD6 📋> ␅
+TD288437 ␄
+TD119 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1236\n\ud83e\udd14 19 guesses\n\u23f1\ufe0f 37s\n\ud83d\udd17 alphaguess.com/1236"}
+TD64 result: "\ud83e\udde9 Puzzle #1236\n\ud83e\udd14 19 guesses\n\u23f1\ufe0f 37s\n\ud83d\udd17 alphaguess.com/1236"
+TD8 result puzzle: 1236
+TD4 result guesses: 19
+TD3 result time: 37s
+TD2 result link: alphaguess.com/1236
+TD60 📆 2026-12-11 ? ␅
+TD326655 ␆
+TD64 📆 2026-12-11 ? 
