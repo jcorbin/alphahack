@@ -1,0 +1,174 @@
+T143.4009571249917 now: 2026-12-11T09:27:40EST
+TD133 site: dontwordle.com
+TD23 wordlist: nwl2023.txt
+TD42  ...␅
+TD343771 ␆
+TD67  ...
+TD79 1> ␅
+TD738761 ␆
+TD49 1> 
+TD162 1> ␅
+TD9702922 ␆*
+TD61 1> *
+TD197350 ? ␅
+TD7590526 ␆\
+TD83 ? \
+TD1659 ? ␅
+TD452245 ␄
+TD194 <EOF>
+TD146 1> ␅
+TD3557898 ␆* -bot 10
+TD183 1> * -bot 10
+TD136757 ? ␅
+TD2634068 ␆1
+TD187 ? 1
+TD413 📋 "taser" ? ␅
+TD4149750 ␆YnnMn
+TD100 📋 "taser" ? YnnMn
+TD688 tried: TASER Y n n m n
+TD173 2> ␅
+TD774110 ␆undo
+TD101 2> undo
+TD159 undo
+TD232 1> ␅
+TD3394588 ␆*
+TD125 1> *
+TD127036 ? ␅
+TD753619 ␄
+TD71 <EOF>
+TD64 1> ␅
+TD6376439 ␆* :v [taser] -bot 10
+TD76 1> * :v [taser] -bot 10
+TD100938 ? ␅
+TD1969620 ␆2
+TD79 ? 2
+TD213 📋 "dingo" ? ␅
+TD3594595 ␆nnnnn
+TD106 📋 "dingo" ? nnnnn
+TD219 tried: DINGO n n n n n
+TD188 2> ␅
+TD856224 ␆undo
+TD85 2> undo
+TD136 undo
+TD137 1> ␅
+TD2326561 ␆* 1
+TD56 1> * 1
+TD107006 📋 "wanna" ? ␅
+TD3471903 ␆nnnnn
+TD63 📋 "wanna" ? nnnnn
+TD102 tried: WANNA n n n n n
+TD79 2> ␅
+TD654059 ␆* 1
+TD117 2> * 1
+TD88891 📋 "mimic" ? ␅
+TD3748426 ␆nnnnn
+TD55 📋 "mimic" ? nnnnn
+TD99 tried: MIMIC n n n n n
+TD81 3> ␅
+TD603345 ␆* 1
+TD85 3> * 1
+TD104710 📋 "boobs" ? ␅
+TD3608368 ␆nnnnn
+TD83 📋 "boobs" ? nnnnn
+TD148 tried: BOOBS n n n n n
+TD141 4> ␅
+TD684938 ␆* 1
+TD69 4> * 1
+TD96390 📋 "yuppy" ? ␅
+TD4330963 ␆nYnnn
+TD127 📋 "yuppy" ? nYnnn
+TD192 tried: YUPPY n Y n n n
+TD225 5> ␅
+TD650839 ␆undo
+TD55 5> undo
+TD77 undo
+TD120 4> ␅
+TD2655956 ␆*
+TD58 4> *
+TD89681 ? ␅
+TD776170 ␆1
+TD119 ? 1
+TD289 📋 "xylyl" ? ␅
+TD5309110 ␆nnYnM
+TD80 📋 "xylyl" ? nnYnM
+TD178 tried: XYLYL n n Y n m
+TD185 5> ␅
+TD712184 ␆undo
+TD106 5> undo
+TD161 undo
+TD362 4> ␅
+TD3793854 ␆*
+TD56 4> *
+TD180578 📋 "phpht" ? ␅
+TD6842937 ␆nnnnM
+TD86 📋 "phpht" ? nnnnM
+TD175 tried: PHPHT n n n n m
+TD181 5> ␅
+TD690711 ␆*
+TD142 5> *
+TD210051 ? ␅
+TD1182058 ␆1
+TD83 ? 1
+TD185 📋 "gutty" ? ␅
+TD3585746 ␆nYMnn
+TD63 📋 "gutty" ? nYMnn
+TD111 tried: GUTTY n Y m n n
+TD103 6> ␅
+TD483940 ␆*
+TD58 6> *
+TD176802 📋 "tuque" ? ␅
+TD6261750 ␆YYnnY
+TD62 📋 "tuque" ? YYnnY
+TD101 tried: TUQUE Y Y n n Y
+TD98 📋> ␅
+TD3323212 ␆Don't Wordle 1662 - SURVIVED
+TD83 📋> Don't Wordle 1662 - SURVIVED
+TD15 📋> ␅
+TD146 ␆Hooray! I didn't Wordle today! I didn't even use a hint!
+TD24 📋> Hooray! I didn't Wordle today! I didn't even use a hint!
+TD8 📋> ␅
+TD27 ␆⬜⬜⬜⬜⬜5495
+TD6 📋> ⬜⬜⬜⬜⬜5495
+TD5 📋> ␅
+TD10 ␆⬜⬜⬜⬜⬜2546
+TD5 📋> ⬜⬜⬜⬜⬜2546
+TD4 📋> ␅
+TD10 ␆⬜⬜⬜⬜⬜433
+TD12 📋> ⬜⬜⬜⬜⬜433
+TD5 📋> ␅
+TD12 ␆⬜⬜⬜⬜🟨52
+TD5 📋> ⬜⬜⬜⬜🟨52
+TD4 📋> ␅
+TD11 ␆⬜🟩🟨⬜⬜3
+TD4 📋> ⬜🟩🟨⬜⬜3
+TD4 📋> ␅
+TD11 ␆🟩🟩⬜⬜🟩2
+TD5 📋> 🟩🟩⬜⬜🟩2
+TD4 📋> ␅
+TD10 ␆Undos used: 4
+TD5 📋> Undos used: 4
+TD5 📋> ␅
+TD10 ␆
+TD5 📋> 
+TD5 📋> ␅
+TD12 ␆  2 words remaining
+TD5 📋>   2 words remaining
+TD4 📋> ␅
+TD10 ␆x 9 unused letters
+TD4 📋> x 9 unused letters
+TD4 📋> ␅
+TD10 ␆= 18 total score
+TD4 📋> = 18 total score
+TD4 📋> ␅
+TD10 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD103283 ␆https://dontwordle.com
+TD55 📋> https://dontwordle.com
+TD6 📋> ␅
+TD231954 ␄
+TD186 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Don't Wordle 1662 - SURVIVED\nHooray! I didn't Wordle today! I didn't even use a hint!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5495\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c2546\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c433\n\u2b1c\u2b1c\u2b1c\u2b1c\ud83d\udfe852\n\u2b1c\ud83d\udfe9\ud83d\udfe8\u2b1c\u2b1c3\n\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\ud83d\udfe92\nUndos used: 4\n\n  2 words remaining\nx 9 unused letters\n= 18 total score\n\nhttps://dontwordle.com"}
+TD1053 result: "Don't Wordle 1662 - SURVIVED\nHooray! I didn't Wordle today! I didn't even use a hint!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5495\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c2546\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c433\n\u2b1c\u2b1c\u2b1c\u2b1c\ud83d\udfe852\n\u2b1c\ud83d\udfe9\ud83d\udfe8\u2b1c\u2b1c3\n\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\ud83d\udfe92\nUndos used: 4\n\n  2 words remaining\nx 9 unused letters\n= 18 total score\n\nhttps://dontwordle.com"
+TD63 📆 2026-12-11 ? ␅
+TD415116 ␆
+TD150 📆 2026-12-11 ? 
