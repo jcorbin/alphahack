@@ -1,0 +1,242 @@
+T60892.008739419995 now: 2026-12-12T13:46:03EST
+TD62 site: squareword.org
+TD13 wordlist: nwl2023.txt
+TD24  ...␅
+TD445975 ␆
+TD54  ...
+TD37 🧩  ? ␅
+TD9028681 ␆#1776
+TD92 🧩  ? #1776
+TD234 puzzle_id: #1776
+TD184 > ␅
+TD679020 ␆*
+TD92 > *
+TD102426 try? ␅
+TD755024 ␆1
+TD108 try? 1
+TD341 questioning: ["rates", "#5"]
+TD311 #1 <IndexError>  📋 "rates" ? ␅
+TD9948539 ␆____S ~ RAT
+TD59 #1 <IndexError>  📋 "rates" ? ____S ~ RAT
+TD385 attempt 0 RATES m m m n Y
+TD107 #2 <IndexError>  📋 "rates" ? ␅
+TD3650146 ␆R____ ~ E
+TD103 #2 <IndexError>  📋 "rates" ? R____ ~ E
+TD293 attempt 1 RATES Y n n m n
+TD125 #3 <IndexError>  📋 "rates" ? ␅
+TD2629441 ␆_____ ~ AE
+TD87 #3 <IndexError>  📋 "rates" ? _____ ~ AE
+TD195 attempt 2 RATES n m n m n
+TD95 #4 <IndexError>  📋 "rates" ? ␅
+TD4002451 ␆___E_ ~ ES
+TD105 #4 <IndexError>  📋 "rates" ? ___E_ ~ ES
+TD203 attempt 3 RATES n n n Y m
+TD145 #5 <IndexError>  📋 "rates" ? ␅
+TD3172578 ␆_____ ~ ES
+TD84 #5 <IndexError>  📋 "rates" ? _____ ~ ES
+TD183 attempt 4 RATES n n n m m
+TD195 ? ␅
+TD448903 ␆
+TD90 ? 
+TD122 question done
+TD209 > ␅
+TD771575 ␆* 5
+TD54 > * 5
+TD562083 try? ␅
+TD1004426 ␄
+TD113 <EOF>
+TD233 > ␅
+TD785215 ␆* 3
+TD90 > * 3
+TD514551 try? ␅
+TD1800157 ␆1
+TD117 try? 1
+TD346 questioning: ["leman", "#3"]
+TD440 #1 ____S ~ART -E  📋 "leman" ? ␅
+TD4163827 ␆.
+TD112 #1 ____S ~ART -E  📋 "leman" ? .
+TD320 attempt 0 LEMAN n n n m n
+TD80 #2 R____ ~E -AST  📋 "leman" ? ␅
+TD2274300 ␆RE___ ~ L
+TD91 #2 R____ ~E -AST  📋 "leman" ? RE___ ~ L
+TD207 attempt 1 LEMAN m Y n n n
+TD116 #3 _____ ~AE -RST  📋 "leman" ? ␅
+TD4052822 ␆_____ ~ AEMN
+TD111 #3 _____ ~AE -RST  📋 "leman" ? _____ ~ AEMN
+TD307 attempt 2 LEMAN n m m m m
+TD265 #4 ___E_ ~S -ART  📋 "leman" ? ␅
+TD2935544 ␆_E_EN ~ S
+TD79 #4 ___E_ ~S -ART  📋 "leman" ? _E_EN ~ S
+TD229 attempt 3 LEMAN n Y n n Y
+TD78 #5 _____ ~ES -ART  📋 "leman" ? ␅
+TD952298 ␆.
+TD87 #5 _____ ~ES -ART  📋 "leman" ? .
+TD210 attempt 4 LEMAN n m n n n
+TD153 ? ␅
+TD168081 ␆
+TD112 ? 
+TD105 question done
+TD189 > ␅
+TD406719 ␆*
+TD93 > *
+TD3556165 questioning: ["seven", "#4"]
+TD169 #1 ____S ~ART -ELMN  📋 "seven" ? ␅
+TD4499099 ␆.
+TD90 #1 ____S ~ART -ELMN  📋 "seven" ? .
+TD216 attempt 0 SEVEN n n n n n
+TD79 #2 RE___ ~L -AMNST  📋 "seven" ? ␅
+TD1335092 ␆.
+TD59 #2 RE___ ~L -AMNST  📋 "seven" ? .
+TD133 attempt 1 SEVEN n Y n n n
+TD47 #3 _____ ~AEMN -LRST  📋 "seven" ? ␅
+TD1340516 ␆.
+TD83 #3 _____ ~AEMN -LRST  📋 "seven" ? .
+TD211 attempt 2 SEVEN n m n m m
+TD73 #4 _E_EN ~S -ALMRT  📋 "seven" ? ␅
+TD890437 ␆/it
+TD88 #4 _E_EN ~S -ALMRT  📋 "seven" ? /it
+TD197 attempt 3 SEVEN Y Y Y Y Y
+TD74 #5 _____ ~ES -ALMNRT  📋 "seven" ? ␅
+TD2806710 ␆S____ ~ E
+TD60 #5 _____ ~ES -ALMNRT  📋 "seven" ? S____ ~ E
+TD136 attempt 4 SEVEN Y m n m n
+TD158 ? ␅
+TD304917 ␆
+TD89 ? 
+TD100 question done
+TD197 > ␅
+TD908124 ␆*
+TD88 > *
+TD2914639 try? ␅
+TD1658692 ␆1
+TD57 try? 1
+TD165 questioning: ["relic", "#2"]
+TD185 #1 ____S ~ART -ELMNSV  📋 "relic" ? ␅
+TD3021052 ␆.
+TD87 #1 ____S ~ART -ELMNSV  📋 "relic" ? .
+TD253 attempt 0 RELIC m n n n n
+TD155 #2 RE___ ~L -AMNSTV  📋 "relic" ? ␅
+TD728754 ␆/it
+TD86 #2 RE___ ~L -AMNSTV  📋 "relic" ? /it
+TD200 attempt 1 RELIC Y Y Y Y Y
+TD66 #3 _____ ~AEMN -LRSTV  📋 "relic" ? ␅
+TD5443573 ␆_____ ~ AEMNI
+TD54 #3 _____ ~AEMN -LRSTV  📋 "relic" ? _____ ~ AEMNI
+TD126 attempt 2 RELIC n m n m n
+TD75 #5 S____ ~E -ALMNRTV  📋 "relic" ? ␅
+TD1181451 ␆.
+TD112 #5 S____ ~E -ALMNRTV  📋 "relic" ? .
+TD295 attempt 4 RELIC n m n n n
+TD309 ? ␅
+TD158701 ␆
+TD83 ? 
+TD87 question done
+TD187 > ␅
+TD411934 ␆*
+TD53 > *
+TD2250881 questioning: ["swede", "#5"]
+TD192 #1 ____S ~ART -CEILMNSV  📋 "swede" ? ␅
+TD4785756 ␆.
+TD87 #1 ____S ~ART -CEILMNSV  📋 "swede" ? .
+TD219 attempt 0 SWEDE n n n n n
+TD89 #3 _____ ~AEIMN -CLRSTV  📋 "swede" ? ␅
+TD7414909 ␆____E ~ AMNI
+TD103 #3 _____ ~AEIMN -CLRSTV  📋 "swede" ? ____E ~ AMNI
+TD203 attempt 2 SWEDE n n n n Y
+TD121 #5 S____ ~E -ACILMNRTV  📋 "swede" ? ␅
+TD1574186 ␆/it
+TD102 #5 S____ ~E -ACILMNRTV  📋 "swede" ? /it
+TD281 attempt 4 SWEDE Y Y Y Y Y
+TD510 ? ␅
+TD181399 ␆
+TD147 ? 
+TD121 question done
+TD328 > ␅
+TD480212 ␆*
+TD114 > *
+TD1687304 questioning: ["anime", "#3"]
+TD181 #1 ____S ~ART -CDEILMNSVW  📋 "anime" ? ␅
+TD3917754 ␆.
+TD128 #1 ____S ~ART -CDEILMNSVW  📋 "anime" ? .
+TD362 attempt 0 ANIME m n n n n
+TD101 #3 ____E ~AIMN -CDLRSTVW  📋 "anime" ? ␅
+TD630047 ␆/it
+TD96 #3 ____E ~AIMN -CDLRSTVW  📋 "anime" ? /it
+TD219 attempt 2 ANIME Y Y Y Y Y
+TD160 ? ␅
+TD155311 ␆
+TD62 ? 
+TD69 question done
+TD185 > ␅
+TD638099 ␆*
+TD96 > *
+TD1142234 try? ␅
+TD2873508 ␆2
+TD116 try? 2
+TD256 questioning: ["frats", "#1"]
+TD272 #1 ____S ~ART -CDEILMNSVW  📋 "frats" ? ␅
+TD4665833 ␆_RATS
+TD98 #1 ____S ~ART -CDEILMNSVW  📋 "frats" ? _RATS
+TD207 attempt 0 FRATS n Y Y Y Y
+TD238 ? ␅
+TD363278 ␆
+TD64 ? 
+TD81 question done
+TD183 > ␅
+TD567565 ␆*
+TD62 > *
+TD1184726 questioning: ["brats", "#1"]
+TD170 #1 _RATS -CDEFILMNVW  📋 "brats" ? ␅
+TD3122742 ␆/it
+TD312 #1 _RATS -CDEFILMNVW  📋 "brats" ? /it
+TD570 attempt 0 BRATS Y Y Y Y Y
+TD183 ? ␅
+TD322376 ␆
+TD86 ? 
+TD169 question done
+TD31066 📋> ␅
+TD6030870 ␆
+TD133 📋> 
+TD19 📋> ␅
+TD197837 ␆
+TD89 📋> 
+TD7 📋> ␅
+TD181835 ␆
+TD89 📋> 
+TD7 📋> ␅
+TD15727228 ␆squareword.org 1776: 8 guesses
+TD93 📋> squareword.org 1776: 8 guesses
+TD10 📋> ␅
+TD36 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD9 ␆🟨🟨🟨🟨🟩
+TD2 📋> 🟨🟨🟨🟨🟩
+TD2 📋> ␅
+TD12 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD6 ␆🟨🟨🟨🟨🟩
+TD2 📋> 🟨🟨🟨🟨🟩
+TD2 📋> ␅
+TD6 ␆🟩🟩🟩🟩🟩
+TD3 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆
+TD2 📋> 
+TD1 📋> ␅
+TD5 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD3 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD156648 ␆#squareword #squareword1776
+TD89 📋> #squareword #squareword1776
+TD8 📋> ␅
+TD268824 ␄
+TD161 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\n\n\nsquareword.org 1776: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1776"}
+TD939 result: "\n\n\nsquareword.org 1776: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1776"
+TD197 📆 2026-12-12 ? ␅
+TD404074 ␆
+TD87 📆 2026-12-12 ? 
