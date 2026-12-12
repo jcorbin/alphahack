@@ -1,0 +1,97 @@
+T60068.79960910701 now: 2026-12-12T13:32:20EST
+TD107 site: alphaguess.com
+TD170832 loaded 196500 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (104 words excluded) asof 0256e3978b5d6ae0d879fb7df580d480d241b382
+TD100  ...␅
+TD189188 ␆
+TD125  ...
+TD191 [0 : 98136 : 196500] mac? ␅
+TD14379438 ␆
+TD77 [0 : 98136 : 196500] mac? 
+TD90 [0 : 98136 : 196500] mac? ␅
+TD2116625 ␆a
+TD227 [0 : 98136 : 196500] mac? a
+TD425 progress: 1 98136 mac
+TD296 [98137 : 147296 : 196500] rho? ␅
+TD1538789 ␆b
+TD200 [98137 : 147296 : 196500] rho? b
+TD112 progress: -1 147296 rho
+TD84 [98137 : 122711 : 147296] parol? ␅
+TD1939851 ␆a
+TD84 [98137 : 122711 : 147296] parol? a
+TD83 progress: 1 122711 parol
+TD96 [122712 : 134989 : 147296] prop? ␅
+TD1653202 ␆b
+TD95 [122712 : 134989 : 147296] prop? b
+TD102 progress: -1 134989 prop
+TD92 [122712 : 128829 : 134989] play? ␅
+TD1523693 ␆a
+TD86 [122712 : 128829 : 134989] play? a
+TD86 progress: 1 128829 play
+TD189 [128830 : 131909 : 134989] prealter? ␅
+TD1673590 ␆b
+TD86 [128830 : 131909 : 134989] prealter? b
+TD92 progress: -1 131909 prealter
+TD98 [128830 : 130043 : 131909] poly? ␅
+TD1510723 ␆a
+TD79 [128830 : 130043 : 131909] poly? a
+TD89 progress: 1 130043 poly
+TD94 [130044 : 130971 : 131909] possess? ␅
+TD1477146 ␆a
+TD90 [130044 : 130971 : 131909] possess? a
+TD83 progress: 1 130971 possess
+TD79 [130972 : 131350 : 131909] pot? ␅
+TD1454561 ␆a
+TD121 [130972 : 131350 : 131909] pot? a
+TD303 progress: 1 131350 pot
+TD77 [131351 : 131609 : 131909] power? ␅
+TD1579503 ␆b
+TD123 [131351 : 131609 : 131909] power? b
+TD138 progress: -1 131609 power
+TD138 [131351 : 131468 : 131609] pots? ␅
+TD1646523 ␆b
+TD90 [131351 : 131468 : 131609] pots? b
+TD87 progress: -1 131468 pots
+TD93 [131351 : 131390 : 131468] potent? ␅
+TD2266727 ␆a
+TD286 [131351 : 131390 : 131468] potent? a
+TD269 progress: 1 131390 potent
+TD336 [131391 : 131426 : 131468] pothole? ␅
+TD1659446 ␆b
+TD60 [131391 : 131426 : 131468] pothole? b
+TD54 progress: -1 131426 pothole
+TD126 [131391 : 131408 : 131426] potentiometer? ␅
+TD1758280 ␆b
+TD107 [131391 : 131408 : 131426] potentiometer? b
+TD120 progress: -1 131408 potentiometer
+TD377 [131391 : 131398 : 131408] potentiate? ␅
+TD1592128 ␆b
+TD86 [131391 : 131398 : 131408] potentiate? b
+TD84 progress: -1 131398 potentiate
+TD96 [131391 : 131393 : 131398] potential? ␅
+TD2834599 ␆it
+TD48 [131391 : 131393 : 131398] potential? it
+TD55 progress: 0 131393 potential
+TD10 [131391 : 131393 : 131398] <Done>.
+TD40 📋> ␅
+TD3755883 ␆🧩 Puzzle #1237
+TD89 📋> 🧩 Puzzle #1237
+TD7 📋> ␅
+TD29 ␆🤔 16 guesses
+TD3 📋> 🤔 16 guesses
+TD2 📋> ␅
+TD6 ␆⏱️ 24s
+TD3 📋> ⏱️ 24s
+TD1 📋> ␅
+TD137575 ␆🔗 alphaguess.com/1237
+TD88 📋> 🔗 alphaguess.com/1237
+TD6 📋> ␅
+TD191457 ␄
+TD168 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1237\n\ud83e\udd14 16 guesses\n\u23f1\ufe0f 24s\n\ud83d\udd17 alphaguess.com/1237"}
+TD206 result: "\ud83e\udde9 Puzzle #1237\n\ud83e\udd14 16 guesses\n\u23f1\ufe0f 24s\n\ud83d\udd17 alphaguess.com/1237"
+TD7 result puzzle: 1237
+TD3 result guesses: 16
+TD2 result time: 24s
+TD2 result link: alphaguess.com/1237
+TD82 📆 2026-12-12 ? ␅
+TD543181 ␆
+TD59 📆 2026-12-12 ? 
