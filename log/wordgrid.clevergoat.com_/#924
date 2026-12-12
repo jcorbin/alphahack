@@ -1,0 +1,203 @@
+T2113.3686523679935 now: 2026-12-12T18:10:50EST
+TD147 site: https://wordgrid.clevergoat.com/
+TD23 wordlist: nwl2023.txt
+TD65 > ␅
+TD12686618 ␆col 1 ~CH
+TD125 > col 1 ~CH
+TD642 rule col: 1 ~CH
+TD89 > ␅
+TD20394762 ␆col 2 ![AES]
+TD132 > col 2 ![AES]
+TD804 rule col: 2 ![AES]
+TD91 > ␅
+TD2690071 ␆col 3 ~^V
+TD110 > col 3 ~^V
+TD451 rule col: 3 ~^V
+TD88 > ␅
+TD4113603 ␆row 1 #4-6
+TD139 > row 1 #4-6
+TD472 rule row: 1 #4-6
+TD111 > ␅
+TD2241506 ␆row 2 x2
+TD117 > row 2 x2
+TD595 rule row: 2 x2
+TD109 > ␅
+TD3996788 ␆row 3 ~IL
+TD111 > row 3 ~IL
+TD351 rule row: 3 ~IL
+TD94 > ␅
+TD3161659 ␆/sea -cap 1024
+TD121 > /sea -cap 1024
+TD316 > ␅
+TD1925538 ␆*
+TD152 > *
+TD564654 ? ␅
+TD1311209 ␆1
+TD120 ? 1
+TD185 questioning: 0 eschar
+TD67 🌡️ eschar 📋 ? ␅
+TD4002141 ␆.02
+TD128 🌡️ eschar 📋 ? .02
+TD436 word: 0 eschar 0.02
+TD36 questioning: -1 
+TD106 > ␅
+TD462449 ␆*
+TD108 > *
+TD562833 ? ␅
+TD4925922 ␆5
+TD113 ? 5
+TD199 questioning: 1 pion
+TD61 🌡️ pion 📋 ? ␅
+TD3592402 ␆.02
+TD167 🌡️ pion 📋 ? .02
+TD141 word: 1 pion 0.02
+TD31 questioning: -1 
+TD145 > ␅
+TD461981 ␆*
+TD134 > *
+TD492477 ? ␅
+TD1330948 ␆8
+TD99 ? 8
+TD171 questioning: 2 vlei
+TD56 🌡️ vlei 📋 ? ␅
+TD3198148 ␆.03
+TD133 🌡️ vlei 📋 ? .03
+TD158 word: 2 vlei 0.03
+TD28 questioning: -1 
+TD140 > ␅
+TD474954 ␆*
+TD145 > *
+TD1512213 ? ␅
+TD1726493 ␆7
+TD113 ? 7
+TD178 questioning: 3 challies
+TD54 🌡️ challies 📋 ? ␅
+TD4181552 ␆.01
+TD156 🌡️ challies 📋 ? .01
+TD139 word: 3 challies 0.01
+TD24 questioning: -1 
+TD112 > ␅
+TD1763685 ␆*
+TD118 > *
+TD1493771 ? ␅
+TD9625883 ␆5
+TD101 ? 5
+TD193 questioning: 4 truffling
+TD57 🌡️ truffling 📋 ? ␅
+TD6167969 ␆.02
+TD116 🌡️ truffling 📋 ? .02
+TD111 word: 4 truffling 0.02
+TD25 questioning: -1 
+TD123 > ␅
+TD1019791 ␆*
+TD137 > *
+TD1437851 ? ␅
+TD2183291 ␆9
+TD110 ? 9
+TD183 questioning: 5 vaporetti
+TD56 🌡️ vaporetti 📋 ? ␅
+TD4932392 ␆.02
+TD113 🌡️ vaporetti 📋 ? .02
+TD118 word: 5 vaporetti 0.02
+TD24 questioning: -1 
+TD122 > ␅
+TD3812039 ␆*
+TD676 > *
+TD536182 ? ␅
+TD2017225 ␆10
+TD113 ? 10
+TD200 questioning: 6 archil
+TD59 🌡️ archil 📋 ? ␅
+TD4267457 ␆.16
+TD109 🌡️ archil 📋 ? .16
+TD118 word: 6 archil 0.16
+TD25 questioning: -1 
+TD169 > ␅
+TD1857678 ␆*
+TD113 > *
+TD562788 ? ␅
+TD3600203 ␆5
+TD123 ? 5
+TD182 questioning: 7 gumbotil
+TD58 🌡️ gumbotil 📋 ? ␅
+TD3110108 ␆0
+TD123 🌡️ gumbotil 📋 ? 0
+TD129 word: 7 gumbotil 0.0
+TD28 questioning: -1 
+TD158 > ␅
+TD1974878 ␆* 1 3 -bot 10
+TD130 > * 1 3 -bot 10
+TD827154 ? ␅
+TD3143344 ␆5
+TD115 ? 5
+TD255 questioning: 6 technothrillers
+TD71 🌡️ technothrillers 📋 ? ␅
+TD4694254 ␄
+TD116 <EOF>
+TD152 > ␅
+TD2167529 ␆* 1 3 -bot 10
+TD108 > * 1 3 -bot 10
+TD556337 ? ␅
+TD6228027 ␆9
+TD191 ? 9
+TD255 questioning: 6 hatchability
+TD73 🌡️ hatchability 📋 ? ␅
+TD3747234 ␆.06
+TD118 🌡️ hatchability 📋 ? .06
+TD109 word: 6 hatchability 0.06
+TD22 questioning: -1 
+TD127 > ␅
+TD618408 ␆*
+TD113 > *
+TD540995 ? ␅
+TD8141344 ␆7
+TD94 ? 7
+TD143 questioning: 8 vagile
+TD47 🌡️ vagile 📋 ? ␅
+TD3467478 ␆.18
+TD85 🌡️ vagile 📋 ? .18
+TD85 word: 8 vagile 0.18
+TD18 questioning: -1 
+TD99 > ␅
+TD1856188 ␆* 3 3 -bot 10
+TD86 > * 3 3 -bot 10
+TD495131 ? ␅
+TD5028524 ␆5
+TD179 ? 5
+TD214 questioning: 8 vexillologies
+TD71 🌡️ vexillologies 📋 ? ␅
+TD3347181 ␆.07
+TD120 🌡️ vexillologies 📋 ? .07
+TD181 word: 8 vexillologies 0.07
+TD27 questioning: -1 
+TD130 > ␅
+TD4054007 ␆/res
+TD100 > /res
+TD173 📋> ␅
+TD1216499 ␆Word Grid #924
+TD115 📋> Word Grid #924
+TD13 📋> ␅
+TD54 ␆🌌🌌🌌
+TD5 📋> 🌌🌌🌌
+TD5 📋> ␅
+TD11 ␆🌌🌌🌌
+TD4 📋> 🌌🌌🌌
+TD4 📋> ␅
+TD10 ␆🌌🦄🌌
+TD4 📋> 🌌🦄🌌
+TD4 📋> ␅
+TD19 ␆Rarity: 0.25
+TD5 📋> Rarity: 0.25
+TD5 📋> ␅
+TD63409 ␆https://wordgrid.clevergoat.com/s/924-0.25-97-fffffffuf?ref=shared
+TD86 📋> https://wordgrid.clevergoat.com/s/924-0.25-97-fffffffuf?ref=shared
+TD11 📋> ␅
+TD293109 ␄
+TD147 pasted: {"subject": "content", "method": "read:must:stdin", "content": "Word Grid #924\n\ud83c\udf0c\ud83c\udf0c\ud83c\udf0c\n\ud83c\udf0c\ud83c\udf0c\ud83c\udf0c\n\ud83c\udf0c\ud83e\udd84\ud83c\udf0c\nRarity: 0.25\nhttps://wordgrid.clevergoat.com/s/924-0.25-97-fffffffuf?ref=shared"}
+TD570 result: "Word Grid #924\n\ud83c\udf0c\ud83c\udf0c\ud83c\udf0c\n\ud83c\udf0c\ud83c\udf0c\ud83c\udf0c\n\ud83c\udf0c\ud83e\udd84\ud83c\udf0c\nRarity: 0.25\nhttps://wordgrid.clevergoat.com/s/924-0.25-97-fffffffuf?ref=shared"
+TD120 > ␅
+TD789220 ␆/store
+TD115 > /store
+TD276 📆 2026-12-12 ? ␅
+TD839608 ␆
+TD83 📆 2026-12-12 ? 
