@@ -1,0 +1,188 @@
+T60118.24029277499 now: 2026-12-12T13:33:10EST
+TD68 site: dontwordle.com
+TD24 wordlist: nwl2023.txt
+TD19  ...␅
+TD281081 ␆
+TD53  ...
+TD82 1> ␅
+TD6312614 ␆* -bot 10
+TD89 1> * -bot 10
+TD220221 ? ␅
+TD774143 ␆1
+TD87 ? 1
+TD280 📋 "reals" ? ␅
+TD4748538 ␆nnnMn
+TD89 📋 "reals" ? nnnMn
+TD506 tried: REALS n n n m n
+TD3787 2> ␅
+TD652327 ␆undo
+TD85 2> undo
+TD117 undo
+TD171 1> ␅
+TD5232431 ␆* :v [reals] -bot 10
+TD52 1> * :v [reals] -bot 10
+TD135919 ? ␅
+TD524435 ␆1
+TD85 ? 1
+TD207 📋 "piton" ? ␅
+TD4003689 ␆nnnMn
+TD110 📋 "piton" ? nnnMn
+TD260 tried: PITON n n n m n
+TD287 2> ␅
+TD792520 ␆undo
+TD116 2> undo
+TD163 undo
+TD163 1> ␅
+TD6972785 ␆* :v [realspiton] -bot 10
+TD99 1> * :v [realspiton] -bot 10
+TD115969 ? ␅
+TD1431874 ␆2
+TD66 ? 2
+TD152 📋 "chuck" ? ␅
+TD2769418 ␄
+TD155 <EOF>
+TD119 1> ␅
+TD10833114 ␆* :v [realspiton] -bot 10
+TD64 1> * :v [realspiton] -bot 10
+TD130269 ? ␅
+TD5599512 ␆5
+TD52 ? 5
+TD118 📋 "judgy" ? ␅
+TD4031095 ␆nMnMn
+TD86 📋 "judgy" ? nMnMn
+TD157 tried: JUDGY n m n m n
+TD123 2> ␅
+TD657189 ␆undo
+TD60 2> undo
+TD81 undo
+TD81 1> ␅
+TD2492128 ␆* 1
+TD59 1> * 1
+TD99973 📋 "dewed" ? ␅
+TD4678455 ␆nnnnn
+TD86 📋 "dewed" ? nnnnn
+TD164 tried: DEWED n n n n n
+TD117 2> ␅
+TD627594 ␆* 1
+TD56 2> * 1
+TD87779 📋 "ayaya" ? ␅
+TD3848529 ␆nnnnn
+TD75 📋 "ayaya" ? nnnnn
+TD120 tried: AYAYA n n n n n
+TD99 3> ␅
+TD922156 ␆* 1
+TD114 3> * 1
+TD70563 📋 "zizit" ? ␅
+TD5233630 ␆nnnnn
+TD86 📋 "zizit" ? nnnnn
+TD158 tried: ZIZIT n n n n n
+TD117 4> ␅
+TD650271 ␆* 1
+TD62 4> * 1
+TD195434 ? ␅
+TD1641036 ␆1
+TD112 ? 1
+TD393 📋 "bruhs" ? ␅
+TD5382949 ␄
+TD109 <EOF>
+TD85 4> ␅
+TD721669 ␆* 
+TD108 4> * 
+TD169564 ? ␅
+TD538953 ␆2
+TD87 ? 2
+TD195 📋 "brush" ? ␅
+TD11348247 ␆nnMnM
+TD94 📋 "brush" ? nnMnM
+TD167 tried: BRUSH n n m n m
+TD132 5> ␅
+TD1119376 ␆undo
+TD89 5> undo
+TD120 undo
+TD159 4> ␅
+TD591267 ␆*
+TD86 4> *
+TD166518 ? ␅
+TD897649 ␆1
+TD109 ? 1
+TD258 📋 "brusk" ? ␅
+TD5902145 ␆nnMnn
+TD153 📋 "brusk" ? nnMnn
+TD272 tried: BRUSK n n m n n
+TD287 5> ␅
+TD841855 ␆*
+TD96 5> *
+TD155848 📋 "jugum" ? ␅
+TD5307959 ␆nnMYn
+TD78 📋 "jugum" ? nnMYn
+TD158 tried: JUGUM n n m Y n
+TD144 6> ␅
+TD1907570 ␆undo
+TD90 6> undo
+TD113 undo
+TD169 5> ␅
+TD3283226 ␆*
+TD112 5> *
+TD177546 📋 "jugum" ? ␅
+TD888623 ␄
+TD129 <EOF>
+TD114 5> ␅
+TD1107558 ␆* -sans
+TD323 5> * -sans
+TD80673 ? ␅
+TD16185385 ␆4
+TD89 ? 4
+TD212 📋 "humph" ? ␅
+TD4578809 ␆MMnnn
+TD213 📋 "humph" ? MMnnn
+TD265 tried: HUMPH m m n n n
+TD349 6> ␅
+TD654573 ␆*\
+TD86 6> *\
+TD135 6> ␅
+TD991087 ␆*
+TD118 6> *
+TD260580 📋 "ghoul" ? ␅
+TD4125455 ␆YYYYY
+TD76 📋 "ghoul" ? YYYYY
+TD124 tried: GHOUL Y Y Y Y Y
+TD200 📋> ␅
+TD3125209 ␆Don't Wordle 1663 - WORDLED
+TD82 📋> Don't Wordle 1663 - WORDLED
+TD11 📋> ␅
+TD32 ␆I must admit that I Wordled!
+TD6 📋> I must admit that I Wordled!
+TD5 📋> ␅
+TD14 ␆⬜⬜⬜⬜⬜5734
+TD5 📋> ⬜⬜⬜⬜⬜5734
+TD4 📋> ␅
+TD10 ␆⬜⬜⬜⬜⬜2222
+TD4 📋> ⬜⬜⬜⬜⬜2222
+TD4 📋> ␅
+TD9 ␆⬜⬜⬜⬜⬜834
+TD4 📋> ⬜⬜⬜⬜⬜834
+TD4 📋> ␅
+TD13 ␆⬜⬜🟨⬜⬜27
+TD4 📋> ⬜⬜🟨⬜⬜27
+TD4 📋> ␅
+TD11 ␆🟨🟨⬜⬜⬜2
+TD4 📋> 🟨🟨⬜⬜⬜2
+TD4 📋> ␅
+TD9 ␆🟩🟩🟩🟩🟩0
+TD4 📋> 🟩🟩🟩🟩🟩0
+TD4 📋> ␅
+TD9 ␆Undos used: 5
+TD4 📋> Undos used: 5
+TD5 📋> ␅
+TD9 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD78125 ␆https://dontwordle.com
+TD29 📋> https://dontwordle.com
+TD7 📋> ␅
+TD308427 ␄
+TD94 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Don't Wordle 1663 - WORDLED\nI must admit that I Wordled!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5734\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c2222\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c834\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\u2b1c27\n\ud83d\udfe8\ud83d\udfe8\u2b1c\u2b1c\u2b1c2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe90\nUndos used: 5\n\nhttps://dontwordle.com"}
+TD1484 result: "Don't Wordle 1663 - WORDLED\nI must admit that I Wordled!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5734\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c2222\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c834\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\u2b1c27\n\ud83d\udfe8\ud83d\udfe8\u2b1c\u2b1c\u2b1c2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe90\nUndos used: 5\n\nhttps://dontwordle.com"
+TD153 📆 2026-12-12 ? ␅
+TD260680 ␆
+TD82 📆 2026-12-12 ? 
