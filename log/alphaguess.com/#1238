@@ -1,0 +1,90 @@
+T3373.043501152999 now: 2026-12-13T17:40:15EST
+TD184 site: alphaguess.com
+TD289749 loaded 196500 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (104 words excluded) asof 733a0368bf7d4dc99e29f798ae97652ab2271dab
+TD240  ...␅
+TD469242 ␆
+TD130  ...
+TD247 [0 : 98136 : 196500] mac? ␅
+TD12574519 ␆b
+TD129 [0 : 98136 : 196500] mac? b
+TD143 progress: -1 98136 mac
+TD156 [0 : 49063 : 98136] disturb? ␅
+TD1634048 ␆b
+TD164 [0 : 49063 : 98136] disturb? b
+TD115 progress: -1 49063 disturb
+TD113 [0 : 24522 : 49063] carabin? ␅
+TD1609494 ␆b
+TD109 [0 : 24522 : 49063] carabin? b
+TD109 progress: -1 24522 carabin
+TD114 [0 : 12254 : 24522] bail? ␅
+TD2678533 ␆b
+TD113 [0 : 12254 : 24522] bail? b
+TD108 progress: -1 12254 bail
+TD113 [0 : 6114 : 12254] anis? ␅
+TD2105494 ␆b
+TD107 [0 : 6114 : 12254] anis? b
+TD114 progress: -1 6114 anis
+TD131 [0 : 2802 : 6114] ag? ␅
+TD2409932 ␆a
+TD105 [0 : 2802 : 6114] ag? a
+TD108 progress: 1 2802 ag
+TD112 [2803 : 4421 : 6114] alp? ␅
+TD1613057 ␆a
+TD90 [2803 : 4421 : 6114] alp? a
+TD102 progress: 1 4421 alp
+TD106 [4422 : 4619 : 6114] am? ␅
+TD3602661 ␆a
+TD140 [4422 : 4619 : 6114] am? a
+TD135 progress: 1 4619 am
+TD153 [4620 : 5342 : 6114] ana? ␅
+TD1644755 ␆a
+TD148 [4620 : 5342 : 6114] ana? a
+TD139 progress: 1 5342 ana
+TD171 [5343 : 5714 : 6114] and? ␅
+TD2112143 ␆a
+TD125 [5343 : 5714 : 6114] and? a
+TD131 progress: 1 5714 and
+TD383 [5715 : 5914 : 6114] angioma? ␅
+TD1790287 ␆b
+TD133 [5715 : 5914 : 6114] angioma? b
+TD140 progress: -1 5914 angioma
+TD145 [5715 : 5766 : 5914] ane? ␅
+TD1710908 ␆a
+TD135 [5715 : 5766 : 5914] ane? a
+TD290 progress: 1 5766 ane
+TD253 [5767 : 5825 : 5914] anes? ␅
+TD2731993 ␆a
+TD406 [5767 : 5825 : 5914] anes? a
+TD335 progress: 1 5825 anes
+TD265 [5826 : 5866 : 5914] anga? ␅
+TD3306652 ␆a
+TD109 [5826 : 5866 : 5914] anga? a
+TD109 progress: 1 5866 anga
+TD204 [5867 : 5876 : 5914] angel? ␅
+TD2906518 ␆it
+TD119 [5867 : 5876 : 5914] angel? it
+TD116 progress: 0 5876 angel
+TD25 [5867 : 5876 : 5914] <Done>.
+TD104 📋> ␅
+TD4570388 ␆🧩 Puzzle #1238
+TD109 📋> 🧩 Puzzle #1238
+TD12 📋> ␅
+TD46 ␆🤔 15 guesses
+TD6 📋> 🤔 15 guesses
+TD5 📋> ␅
+TD10 ␆⏱️ 31s
+TD5 📋> ⏱️ 31s
+TD4 📋> ␅
+TD134999 ␆🔗 alphaguess.com/1238
+TD106 📋> 🔗 alphaguess.com/1238
+TD11 📋> ␅
+TD231132 ␄
+TD254 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1238\n\ud83e\udd14 15 guesses\n\u23f1\ufe0f 31s\n\ud83d\udd17 alphaguess.com/1238"}
+TD129 result: "\ud83e\udde9 Puzzle #1238\n\ud83e\udd14 15 guesses\n\u23f1\ufe0f 31s\n\ud83d\udd17 alphaguess.com/1238"
+TD17 result puzzle: 1238
+TD7 result guesses: 15
+TD6 result time: 31s
+TD5 result link: alphaguess.com/1238
+TD104 📆 2026-12-13 ? ␅
+TD329888 ␆
+TD107 📆 2026-12-13 ? 
