@@ -1,0 +1,266 @@
+T4364.046109741001 now: 2026-12-13T17:56:46EST
+TD141 site: squareword.org
+TD28 wordlist: nwl2023.txt
+TD41  ...␅
+TD469963 ␆
+TD109  ...
+TD78 🧩  ? ␅
+TD49677548 ␆#1777
+TD142 🧩  ? #1777
+TD301 puzzle_id: #1777
+TD298 > ␅
+TD4898641 ␆*
+TD106 > *
+TD442493 try? ␅
+TD914841 ␆1
+TD111 try? 1
+TD339 questioning: ["tears", "#5"]
+TD293 #1 <IndexError>  📋 "tears" ? ␅
+TD7991558 ␆_EA__ ~ T
+TD109 #1 <IndexError>  📋 "tears" ? _EA__ ~ T
+TD693 attempt 0 TEARS m Y Y n n
+TD118 #2 <IndexError>  📋 "tears" ? ␅
+TD2754615 ␆_____ ~ A
+TD132 #2 <IndexError>  📋 "tears" ? _____ ~ A
+TD364 attempt 1 TEARS n n m n n
+TD186 #3 <IndexError>  📋 "tears" ? ␅
+TD4471111 ␆_____ ~ R
+TD112 #3 <IndexError>  📋 "tears" ? _____ ~ R
+TD271 attempt 2 TEARS n n n m n
+TD130 #4 <IndexError>  📋 "tears" ? ␅
+TD5108633 ␆___R_ ~ EA
+TD113 #4 <IndexError>  📋 "tears" ? ___R_ ~ EA
+TD307 attempt 3 TEARS n m m Y n
+TD156 #5 <IndexError>  📋 "tears" ? ␅
+TD3854514 ␆_E__S 
+TD107 #5 <IndexError>  📋 "tears" ? _E__S 
+TD266 attempt 4 TEARS n Y n n Y
+TD365 ? ␅
+TD4154152 ␆
+TD126 ? 
+TD166 question done
+TD344 > ␅
+TD14788524 ␆*
+TD109 > *
+TD1609501 try? ␅
+TD1567543 ␄
+TD151 <EOF>
+TD471 > ␅
+TD996271 ␆* 1
+TD109 > * 1
+TD3685 try? ␅
+TD786230 ␄
+TD161 <EOF>
+TD462 > ␅
+TD582674 ␆* 2
+TD109 > * 2
+TD7587 try? ␅
+TD744958 ␄
+TD152 <EOF>
+TD395 > ␅
+TD674920 ␆* 3
+TD112 > * 3
+TD5271 try? ␅
+TD959426 ␄
+TD151 <EOF>
+TD517 > ␅
+TD628055 ␆* 2
+TD127 > * 2
+TD7908 try? ␅
+TD2816879 ␆4
+TD107 try? 4
+TD335 questioning: ["fancy", "#2"]
+TD374 #1 _EA__ ~T -RS  📋 "fancy" ? ␅
+TD7681245 ␆.
+TD125 #1 _EA__ ~T -RS  📋 "fancy" ? .
+TD291 attempt 0 FANCY n n n n n
+TD109 #2 _____ ~A -ERST  📋 "fancy" ? ␅
+TD946740 ␆.
+TD163 #2 _____ ~A -ERST  📋 "fancy" ? .
+TD306 attempt 1 FANCY n m n n n
+TD101 #3 _____ ~R -AEST  📋 "fancy" ? ␅
+TD839531 ␆.
+TD108 #3 _____ ~R -AEST  📋 "fancy" ? .
+TD277 attempt 2 FANCY n n n n n
+TD103 #4 ___R_ ~AE -ST  📋 "fancy" ? ␅
+TD1945432 ␆.
+TD137 #4 ___R_ ~AE -ST  📋 "fancy" ? .
+TD281 attempt 3 FANCY n m n n n
+TD100 #5 _E__S -ART  📋 "fancy" ? ␅
+TD2665687 ␆_EN_S
+TD110 #5 _E__S -ART  📋 "fancy" ? _EN_S
+TD263 attempt 4 FANCY n n Y n n
+TD337 ? ␅
+TD211660 ␆
+TD82 ? 
+TD112 question done
+TD296 > ␅
+TD587242 ␆*
+TD109 > *
+TD1018201 try? ␅
+TD10596163 ␆1
+TD109 try? 1
+TD325 questioning: ["adore", "#4"]
+TD419 #1 _EA__ ~T -ACFNRSY  📋 "adore" ? ␅
+TD4278756 ␆.
+TD109 #1 _EA__ ~T -ACFNRSY  📋 "adore" ? .
+TD274 attempt 0 ADORE n n n n n
+TD100 #2 _____ ~A -CEFNRSTY  📋 "adore" ? ␅
+TD5041992 ␆A____ ~ A
+TD108 #2 _____ ~A -CEFNRSTY  📋 "adore" ? A____ ~ A
+TD281 attempt 1 ADORE Y n n n n
+TD163 #3 _____ ~R -ACEFNSTY  📋 "adore" ? ␅
+TD3789054 ␆_____ ~ RD
+TD129 #3 _____ ~R -ACEFNSTY  📋 "adore" ? _____ ~ RD
+TD263 attempt 2 ADORE n m n m n
+TD160 #4 ___R_ ~AE -CFNSTY  📋 "adore" ? ␅
+TD1092594 ␆/it
+TD106 #4 ___R_ ~AE -CFNSTY  📋 "adore" ? /it
+TD283 attempt 3 ADORE Y Y Y Y Y
+TD134 #5 _EN_S -ACFRTY  📋 "adore" ? ␅
+TD6377832 ␆_EN_S ~ D
+TD118 #5 _EN_S -ACFRTY  📋 "adore" ? _EN_S ~ D
+TD259 attempt 4 ADORE n m n n n
+TD363 ? ␅
+TD2125983 ␆
+TD121 ? 
+TD151 question done
+TD373 > ␅
+TD1846857 ␆*
+TD122 > *
+TD1347973 try? ␅
+TD3857553 ␆2
+TD109 try? 2
+TD391 questioning: ["leapt", "#1"]
+TD381 #1 _EA__ ~T -ACDEFNORSY  📋 "leapt" ? ␅
+TD5317436 ␆_EA__ ~ T
+TD112 #1 _EA__ ~T -ACDEFNORSY  📋 "leapt" ? _EA__ ~ T
+TD264 attempt 0 LEAPT n Y Y n m
+TD157 #2 A____ -CDEFNORSTY  📋 "leapt" ? ␅
+TD3648402 ␆A____ ~ ALP
+TD110 #2 A____ -CDEFNORSTY  📋 "leapt" ? A____ ~ ALP
+TD263 attempt 1 LEAPT m n m m n
+TD180 #3 _____ ~DR -ACEFNOSTY  📋 "leapt" ? ␅
+TD2882507 ␆L____ ~ RD
+TD110 #3 _____ ~DR -ACEFNOSTY  📋 "leapt" ? L____ ~ RD
+TD285 attempt 2 LEAPT Y n n n n
+TD162 #5 _EN_S ~D -ACEFORTY  📋 "leapt" ? ␅
+TD8040125 ␆LEN_S ~ D
+TD125 #5 _EN_S ~D -ACEFORTY  📋 "leapt" ? LEN_S ~ D
+TD283 attempt 4 LEAPT Y Y n n n
+TD340 ? ␅
+TD436518 ␆
+TD109 ? 
+TD141 question done
+TD296 > ␅
+TD554067 ␆*
+TD112 > *
+TD2551466 questioning: ["heath", "#1"]
+TD422 #1 _EA__ ~T -CDFLNOPRSY  📋 "heath" ? ␅
+TD4209746 ␆/it
+TD126 #1 _EA__ ~T -CDFLNOPRSY  📋 "heath" ? /it
+TD264 attempt 0 HEATH Y Y Y Y Y
+TD102 #2 A____ ~LP -CDEFNORSTY  📋 "heath" ? ␅
+TD6850698 ␆A____ ~ ALPH
+TD109 #2 A____ ~LP -CDEFNORSTY  📋 "heath" ? A____ ~ ALPH
+TD279 attempt 1 HEATH m n m n m
+TD162 #3 L____ ~DR -ACEFNOPSTY  📋 "heath" ? ␅
+TD1578328 ␆.
+TD107 #3 L____ ~DR -ACEFNOPSTY  📋 "heath" ? .
+TD278 attempt 2 HEATH n n n n n
+TD120 #5 LEN_S ~D -ACFOPRTY  📋 "heath" ? ␅
+TD1517213 ␆.
+TD109 #5 LEN_S ~D -ACFOPRTY  📋 "heath" ? .
+TD269 attempt 4 HEATH n Y n n n
+TD292 ? ␅
+TD175938 ␆
+TD112 ? 
+TD135 question done
+TD299 > ␅
+TD1586001 ␆*
+TD107 > *
+TD3742449 questioning: ["alpha", "#2"]
+TD387 #2 A____ ~HLP -CDEFNORSTY  📋 "alpha" ? ␅
+TD8300776 ␆/it
+TD112 #2 A____ ~HLP -CDEFNORSTY  📋 "alpha" ? /it
+TD280 attempt 1 ALPHA Y Y Y Y Y
+TD111 #3 L____ ~DR -ACEFHNOPSTY  📋 "alpha" ? ␅
+TD3736194 ␆.
+TD107 #3 L____ ~DR -ACEFHNOPSTY  📋 "alpha" ? .
+TD321 attempt 2 ALPHA n n n n n
+TD110 #5 LEN_S ~D -ACFHOPRTY  📋 "alpha" ? ␅
+TD1355070 ␆.
+TD112 #5 LEN_S ~D -ACFHOPRTY  📋 "alpha" ? .
+TD281 attempt 4 ALPHA n n n n n
+TD316 ? ␅
+TD217626 ␆
+TD109 ? 
+TD131 question done
+TD308 > ␅
+TD1532493 ␆*
+TD107 > *
+TD2943984 questioning: ["lurid", "#3"]
+TD382 #3 L____ ~DR -ACEFHLNOPSTY  📋 "lurid" ? ␅
+TD3587938 ␆/it
+TD115 #3 L____ ~DR -ACEFHLNOPSTY  📋 "lurid" ? /it
+TD290 attempt 2 LURID Y Y Y Y Y
+TD112 #5 LEN_S ~D -ACFHLOPRTY  📋 "lurid" ? ␅
+TD1069808 ␆.
+TD140 #5 LEN_S ~D -ACFHLOPRTY  📋 "lurid" ? .
+TD374 attempt 4 LURID Y n n n m
+TD321 ? ␅
+TD151036 ␆
+TD121 ? 
+TD152 question done
+TD440 > ␅
+TD671638 ␆*
+TD110 > *
+TD1961534 questioning: ["lends", "#5"]
+TD390 #5 LEN_S ~D -ACFHIOPRTUY  📋 "lends" ? ␅
+TD3539616 ␆/it
+TD111 #5 LEN_S ~D -ACFHIOPRTUY  📋 "lends" ? /it
+TD269 attempt 4 LENDS Y Y Y Y Y
+TD301 ? ␅
+TD754507 ␆
+TD113 ? 
+TD141 question done
+TD47519 📋> ␅
+TD4579247 ␆squareword.org 1777: 8 guesses
+TD114 📋> squareword.org 1777: 8 guesses
+TD14 📋> ␅
+TD50 ␆
+TD9 📋> 
+TD7 📋> ␅
+TD17 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD13 ␆🟩🟨🟨🟨🟨
+TD4 📋> 🟩🟨🟨🟨🟨
+TD4 📋> ␅
+TD12 ␆🟩🟨🟨🟨🟨
+TD6 📋> 🟩🟨🟨🟨🟨
+TD6 📋> ␅
+TD9 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD6 📋> ␅
+TD11 ␆🟩🟩🟩🟨🟩
+TD5 📋> 🟩🟩🟩🟨🟩
+TD6 📋> ␅
+TD9 ␆
+TD5 📋> 
+TD6 📋> ␅
+TD36 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD7 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD7 📋> ␅
+TD78629 ␆#squareword #squareword1777
+TD102 📋> #squareword #squareword1777
+TD12 📋> ␅
+TD1651436 ␆d
+TD109 📋> d
+TD12 📋> ␅
+TD1518046 ␄
+TD196 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1777: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1777\nd"}
+TD881 result: "squareword.org 1777: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1777\nd"
+TD100 📆 2026-12-13 ? ␅
+TD397936 ␆
+TD112 📆 2026-12-13 ? 
