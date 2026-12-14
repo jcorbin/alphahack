@@ -1,0 +1,210 @@
+T182.09141448700007 now: 2026-12-14T09:27:58EST
+TD163 site: dontwordle.com
+TD13 wordlist: nwl2023.txt
+TD20  ...␅
+TD269217 ␆
+TD84  ...
+TD98 1> ␅
+TD4629765 ␆
+TD123 1> 
+TD407 1> ␅
+TD169799 ␆
+TD114 1> 
+TD422 1> ␅
+TD4941946 ␆* -bot 10
+TD85 1> * -bot 10
+TD140590 ? ␅
+TD610463 ␆1
+TD132 ? 1
+TD282 📋 "resat" ? ␅
+TD4570980 ␆MMnnn
+TD82 📋 "resat" ? MMnnn
+TD625 tried: RESAT m m n n n
+TD99 2> ␅
+TD737222 ␆undo
+TD110 2> undo
+TD168 undo
+TD162 1> ␅
+TD5137408 ␆* :v [resat] -bot 10
+TD114 1> * :v [resat] -bot 10
+TD95863 ? ␅
+TD788293 ␆1
+TD95 ? 1
+TD220 📋 "indol" ? ␅
+TD3673364 ␆nnMnn
+TD90 📋 "indol" ? nnMnn
+TD169 tried: INDOL n n m n n
+TD129 2> ␅
+TD757710 ␆undo
+TD99 2> undo
+TD128 undo
+TD208 1> ␅
+TD2369400 ␆* 1
+TD83 1> * 1
+TD90323 📋 "magma" ? ␅
+TD8325135 ␆nnnnn
+TD128 📋 "magma" ? nnnnn
+TD242 tried: MAGMA n n n n n
+TD202 2> ␅
+TD799285 ␆* 1
+TD124 2> * 1
+TD77758 📋 "hollo" ? ␅
+TD3720673 ␆nnnnn
+TD86 📋 "hollo" ? nnnnn
+TD151 tried: HOLLO n n n n n
+TD106 3> ␅
+TD648742 ␆* 1
+TD125 3> * 1
+TD72155 📋 "yuppy" ? ␅
+TD5536318 ␆nMnnn
+TD951 📋 "yuppy" ? nMnnn
+TD336 tried: YUPPY n m n n n
+TD194 4> ␅
+TD722994 ␆undo
+TD111 4> undo
+TD153 undo
+TD233 3> ␅
+TD3044137 ␆* 1
+TD110 3> * 1
+TD90884 📋 "jiffs" ? ␅
+TD4572650 ␆nnnnn
+TD112 📋 "jiffs" ? nnnnn
+TD223 tried: JIFFS n n n n n
+TD202 4> ␅
+TD800063 ␆* 1
+TD287 4> * 1
+TD140303 📋 "crypt" ? ␅
+TD5245495 ␆YYnnn
+TD110 📋 "crypt" ? YYnnn
+TD222 tried: CRYPT Y Y n n n
+TD267 5> ␅
+TD720604 ␆undo
+TD88 5> undo
+TD111 undo
+TD146 4> ␅
+TD506094 ␆*
+TD88 4> *
+TD133228 ? ␅
+TD587389 ␆1
+TD114 ? 1
+TD281 📋 "bubby" ? ␅
+TD5950810 ␆nMnnn
+TD132 📋 "bubby" ? nMnnn
+TD252 tried: BUBBY n m n n n
+TD252 5> ␅
+TD704088 ␆* 
+TD54 5> * 
+TD145620 📋 "uncut" ? ␅
+TD4061810 ␆MnMnn
+TD110 📋 "uncut" ? MnMnn
+TD214 tried: UNCUT m n m n n
+TD210 6> ␅
+TD449839 ␆*
+TD86 6> *
+TD156236 📋 "cruck" ? ␅
+TD5041944 ␆YYYnn
+TD109 📋 "cruck" ? YYYnn
+TD235 tried: CRUCK Y Y Y n n
+TD234 📋> ␅
+TD3662175 ␆hDon't Wordle 1665 - SURVIVED
+TD93 📋> hDon't Wordle 1665 - SURVIVED
+TD7 📋> ␅
+TD28 ␆Hooray! I didn't Wordle today! I didn't even use a hint!
+TD4 📋> Hooray! I didn't Wordle today! I didn't even use a hint!
+TD3 📋> ␅
+TD8 ␆⬜⬜⬜⬜⬜5731
+TD2 📋> ⬜⬜⬜⬜⬜5731
+TD2 📋> ␅
+TD4 ␆⬜⬜⬜⬜⬜2183
+TD2 📋> ⬜⬜⬜⬜⬜2183
+TD2 📋> ␅
+TD5 ␆⬜⬜⬜⬜⬜418
+TD3 📋> ⬜⬜⬜⬜⬜418
+TD1 📋> ␅
+TD6 ␆⬜🟨⬜⬜⬜61
+TD3 📋> ⬜🟨⬜⬜⬜61
+TD1 📋> ␅
+TD5 ␆🟨⬜🟨⬜⬜5
+TD2 📋> 🟨⬜🟨⬜⬜5
+TD1 📋> ␅
+TD4 ␆🟩🟩🟩⬜⬜2
+TD3 📋> 🟩🟩🟩⬜⬜2
+TD1 📋> ␅
+TD4 ␆Undos used: 4
+TD2 📋> Undos used: 4
+TD2 📋> ␅
+TD4 ␆
+TD2 📋> 
+TD1 📋> ␅
+TD4 ␆  2 words remaining
+TD2 📋>   2 words remaining
+TD1 📋> ␅
+TD4 ␆x 8 unused letters
+TD2 📋> x 8 unused letters
+TD1 📋> ␅
+TD4 ␆= 16 total score
+TD2 📋> = 16 total score
+TD1 📋> ␅
+TD4 ␆
+TD2 📋> 
+TD1 📋> ␅
+TD106180 ␆https://dontwordle.com
+TD74 📋> https://dontwordle.com
+TD7 📋> ␅
+TD177438 ␄
+TD173 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "hDon't Wordle 1665 - SURVIVED\nHooray! I didn't Wordle today! I didn't even use a hint!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5731\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c2183\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c418\n\u2b1c\ud83d\udfe8\u2b1c\u2b1c\u2b1c61\n\ud83d\udfe8\u2b1c\ud83d\udfe8\u2b1c\u2b1c5\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c2\nUndos used: 4\n\n  2 words remaining\nx 8 unused letters\n= 16 total score\n\nhttps://dontwordle.com"}
+TD1067 📋> ␅
+TD190951 ␆
+TD81 📋> 
+TD9 📋> ␅
+TD2189811 ␆Don't Wordle 1665 - SURVIVED
+TD117 📋> Don't Wordle 1665 - SURVIVED
+TD14 📋> ␅
+TD44 ␆Hooray! I didn't Wordle today! I didn't even use a hint!
+TD8 📋> Hooray! I didn't Wordle today! I didn't even use a hint!
+TD7 📋> ␅
+TD16 ␆⬜⬜⬜⬜⬜5731
+TD6 📋> ⬜⬜⬜⬜⬜5731
+TD5 📋> ␅
+TD11 ␆⬜⬜⬜⬜⬜2183
+TD5 📋> ⬜⬜⬜⬜⬜2183
+TD4 📋> ␅
+TD10 ␆⬜⬜⬜⬜⬜418
+TD25 📋> ⬜⬜⬜⬜⬜418
+TD19 📋> ␅
+TD12 ␆⬜🟨⬜⬜⬜61
+TD5 📋> ⬜🟨⬜⬜⬜61
+TD5 📋> ␅
+TD15 ␆🟨⬜🟨⬜⬜5
+TD7 📋> 🟨⬜🟨⬜⬜5
+TD7 📋> ␅
+TD14 ␆🟩🟩🟩⬜⬜2
+TD5 📋> 🟩🟩🟩⬜⬜2
+TD6 📋> ␅
+TD10 ␆Undos used: 4
+TD5 📋> Undos used: 4
+TD5 📋> ␅
+TD10 ␆
+TD22 📋> 
+TD29 📋> ␅
+TD11 ␆  2 words remaining
+TD6 📋>   2 words remaining
+TD5 📋> ␅
+TD10 ␆x 8 unused letters
+TD5 📋> x 8 unused letters
+TD4 📋> ␅
+TD9 ␆= 16 total score
+TD9 📋> = 16 total score
+TD4 📋> ␅
+TD9 ␆
+TD5 📋> 
+TD4 📋> ␅
+TD709473 ␆https://dontwordle.com
+TD102 📋> https://dontwordle.com
+TD8 📋> ␅
+TD295667 ␄
+TD197 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\nDon't Wordle 1665 - SURVIVED\nHooray! I didn't Wordle today! I didn't even use a hint!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5731\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c2183\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c418\n\u2b1c\ud83d\udfe8\u2b1c\u2b1c\u2b1c61\n\ud83d\udfe8\u2b1c\ud83d\udfe8\u2b1c\u2b1c5\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c2\nUndos used: 4\n\n  2 words remaining\nx 8 unused letters\n= 16 total score\n\nhttps://dontwordle.com"}
+TD241 result: "\nDon't Wordle 1665 - SURVIVED\nHooray! I didn't Wordle today! I didn't even use a hint!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5731\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c2183\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c418\n\u2b1c\ud83d\udfe8\u2b1c\u2b1c\u2b1c61\n\ud83d\udfe8\u2b1c\ud83d\udfe8\u2b1c\u2b1c5\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c2\nUndos used: 4\n\n  2 words remaining\nx 8 unused letters\n= 16 total score\n\nhttps://dontwordle.com"
+TD99 📆 2026-12-14 ? ␅
+TD381857 ␆
+TD116 📆 2026-12-14 ? 
