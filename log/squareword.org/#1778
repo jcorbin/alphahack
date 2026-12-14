@@ -1,0 +1,222 @@
+T353.713237766 now: 2026-12-14T09:39:10EST
+TD87 site: squareword.org
+TD17 wordlist: nwl2023.txt
+TD24  ...␅
+TD693329 ␆
+TD111  ...
+TD84 🧩  ? ␅
+TD8441858 ␆#1778
+TD124 🧩  ? #1778
+TD332 puzzle_id: #1778
+TD234 > ␅
+TD784255 ␆*
+TD110 > *
+TD173313 try? ␅
+TD599548 ␆1
+TD109 try? 1
+TD351 questioning: ["reais", "#5"]
+TD342 #1 <IndexError>  📋 "reais" ? ␅
+TD4157918 ␄
+TD240 question done
+TD389 > ␅
+TD666835 ␆*
+TD83 > *
+TD83217 try? ␅
+TD1260092 ␆1
+TD168 try? 1
+TD249 questioning: ["aisle", "#5"]
+TD349 #1 <IndexError>  📋 "aisle" ? ␅
+TD3864229 ␆_____ ~ AS
+TD100 #1 <IndexError>  📋 "aisle" ? _____ ~ AS
+TD504 attempt 0 AISLE m n m n n
+TD106 #2 <IndexError>  📋 "aisle" ? ␅
+TD2034024 ␆_I___ ~ A
+TD94 #2 <IndexError>  📋 "aisle" ? _I___ ~ A
+TD229 attempt 1 AISLE m Y n n n
+TD172 #3 <IndexError>  📋 "aisle" ? ␅
+TD1971362 ␆_____ ~ ALE
+TD112 #3 <IndexError>  📋 "aisle" ? _____ ~ ALE
+TD266 attempt 2 AISLE m n n m m
+TD152 #4 <IndexError>  📋 "aisle" ? ␅
+TD2426305 ␆A__L_ ~ L
+TD86 #4 <IndexError>  📋 "aisle" ? A__L_ ~ L
+TD197 attempt 3 AISLE Y n n Y n
+TD97 #5 <IndexError>  📋 "aisle" ? ␅
+TD2222683 ␆_____ ~ ASE
+TD108 #5 <IndexError>  📋 "aisle" ? _____ ~ ASE
+TD297 attempt 4 AISLE m n m n m
+TD319 ? ␅
+TD582166 ␆
+TD111 ? 
+TD237 question done
+TD457 > ␅
+TD2845034 ␆* 1
+TD121 > * 1
+TD330897 try? ␅
+TD1741087 ␆1
+TD107 try? 1
+TD476 questioning: ["sorta", "#1"]
+TD467 #1 _____ ~AS -EIL  📋 "sorta" ? ␅
+TD5191027 ␆S____ ~ AS
+TD117 #1 _____ ~AS -EIL  📋 "sorta" ? S____ ~ AS
+TD288 attempt 0 SORTA Y n n n m
+TD251 #2 _I___ ~A -ELS  📋 "sorta" ? ␅
+TD2345368 ␆_IR_A 
+TD92 #2 _I___ ~A -ELS  📋 "sorta" ? _IR_A 
+TD194 attempt 1 SORTA n n Y n Y
+TD111 #3 _____ ~AEL -IS  📋 "sorta" ? ␅
+TD3127024 ␆_____ ~ ALER
+TD110 #3 _____ ~AEL -IS  📋 "sorta" ? _____ ~ ALER
+TD279 attempt 2 SORTA n n m n m
+TD168 #4 A__L_ -EIS  📋 "sorta" ? ␅
+TD8739195 ␆A__L_ ~ LOT
+TD121 #4 A__L_ -EIS  📋 "sorta" ? A__L_ ~ LOT
+TD1067 attempt 3 SORTA n m n m n
+TD330 #5 _____ ~AES -IL  📋 "sorta" ? ␅
+TD1310192 ␆.
+TD72 #5 _____ ~AES -IL  📋 "sorta" ? .
+TD225 attempt 4 SORTA m n n n m
+TD250 ? ␅
+TD146909 ␆
+TD119 ? 
+TD158 question done
+TD570 > ␅
+TD397755 ␆*
+TD114 > *
+TD591973 questioning: ["atoll", "#4"]
+TD163 #1 S____ ~A -EILORT  📋 "atoll" ? ␅
+TD6117747 ␆S____ ~ AS
+TD89 #1 S____ ~A -EILORT  📋 "atoll" ? S____ ~ AS
+TD181 attempt 0 ATOLL m n n n n
+TD106 #2 _IR_A -ELOST  📋 "atoll" ? ␅
+TD1018858 ␆.
+TD89 #2 _IR_A -ELOST  📋 "atoll" ? .
+TD194 attempt 1 ATOLL n n n n n
+TD69 #3 _____ ~AELR -IOST  📋 "atoll" ? ␅
+TD3938989 ␆____L ~ AER
+TD172 #3 _____ ~AELR -IOST  📋 "atoll" ? ____L ~ AER
+TD272 attempt 2 ATOLL m n n n Y
+TD147 #4 A__L_ ~OT -AEIRS  📋 "atoll" ? ␅
+TD787149 ␆/it
+TD85 #4 A__L_ ~OT -AEIRS  📋 "atoll" ? /it
+TD205 attempt 3 ATOLL Y Y Y Y Y
+TD70 #5 _____ ~AES -ILORT  📋 "atoll" ? ␅
+TD699736 ␆.
+TD113 #5 _____ ~AES -ILORT  📋 "atoll" ? .
+TD285 attempt 4 ATOLL m n n n n
+TD266 ? ␅
+TD119656 ␆
+TD133 ? 
+TD118 question done
+TD319 > ␅
+TD385611 ␆*
+TD79 > *
+TD344685 try? ␅
+TD1890431 ␆2
+TD337 try? 2
+TD671 questioning: ["circa", "#2"]
+TD455 #1 S____ ~A -EILORT  📋 "circa" ? ␅
+TD6326104 ␆S____ ~ AS
+TD103 #1 S____ ~A -EILORT  📋 "circa" ? S____ ~ AS
+TD200 attempt 0 CIRCA n n n n m
+TD119 #2 _IR_A -AELOST  📋 "circa" ? ␅
+TD665204 ␆/it
+TD127 #2 _IR_A -AELOST  📋 "circa" ? /it
+TD242 attempt 1 CIRCA Y Y Y Y Y
+TD72 #3 ____L ~AER -IOST  📋 "circa" ? ␅
+TD883029 ␆.
+TD106 #3 ____L ~AER -IOST  📋 "circa" ? .
+TD350 attempt 2 CIRCA n n m n m
+TD248 #5 _____ ~AES -ILORT  📋 "circa" ? ␅
+TD747252 ␆.
+TD112 #5 _____ ~AES -ILORT  📋 "circa" ? .
+TD284 attempt 4 CIRCA n n n n m
+TD360 ? ␅
+TD123221 ␆
+TD123 ? 
+TD138 question done
+TD420 > ␅
+TD432237 ␆*
+TD152 > *
+TD370081 questioning: ["regal", "#3"]
+TD219 #1 S____ ~A -CEILORT  📋 "regal" ? ␅
+TD7275084 ␆S____ ~ AS
+TD127 #1 S____ ~A -CEILORT  📋 "regal" ? S____ ~ AS
+TD325 attempt 0 REGAL n n n m n
+TD861 #3 ____L ~AER -CIOST  📋 "regal" ? ␅
+TD874741 ␆/it
+TD112 #3 ____L ~AER -CIOST  📋 "regal" ? /it
+TD331 attempt 2 REGAL Y Y Y Y Y
+TD122 #5 _____ ~AES -CILORT  📋 "regal" ? ␅
+TD1386191 ␆.
+TD113 #5 _____ ~AES -CILORT  📋 "regal" ? .
+TD276 attempt 4 REGAL n m n m n
+TD335 ? ␅
+TD144286 ␆
+TD97 ? 
+TD98 question done
+TD198 > ␅
+TD439939 ␆*
+TD90 > *
+TD895653 questioning: ["spasm", "#1"]
+TD166 #1 S____ ~A -CEGILORT  📋 "spasm" ? ␅
+TD2532483 ␆/it
+TD92 #1 S____ ~A -CEGILORT  📋 "spasm" ? /it
+TD192 attempt 0 SPASM Y Y Y Y Y
+TD75 #5 _____ ~AES -CGILORT  📋 "spasm" ? ␅
+TD4175439 ␆_____ ~ ASEM
+TD119 #5 _____ ~AES -CGILORT  📋 "spasm" ? _____ ~ ASEM
+TD298 attempt 4 SPASM m n m m m
+TD395 ? ␅
+TD205834 ␆
+TD112 ? 
+TD131 question done
+TD339 > ␅
+TD408145 ␆*
+TD165 > *
+TD818091 questioning: ["manes", "#5"]
+TD165 #5 _____ ~AEMS -CGILOPRT  📋 "manes" ? ␅
+TD3147599 ␆/it
+TD86 #5 _____ ~AEMS -CGILOPRT  📋 "manes" ? /it
+TD195 attempt 4 MANES Y Y Y Y Y
+TD163 ? ␅
+TD263203 ␆
+TD142 ? 
+TD121 question done
+TD26786 📋> ␅
+TD5709435 ␆squareword.org 1778: 7 guesses
+TD109 📋> squareword.org 1778: 7 guesses
+TD15 📋> ␅
+TD51 ␆
+TD7 📋> 
+TD6 📋> ␅
+TD17 ␆🟩🟨🟨🟨🟨
+TD5 📋> 🟩🟨🟨🟨🟨
+TD5 📋> ␅
+TD12 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD12 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD12 ␆🟨🟨🟨🟨🟨
+TD4 📋> 🟨🟨🟨🟨🟨
+TD4 📋> ␅
+TD12 ␆
+TD5 📋> 
+TD4 📋> ␅
+TD22 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD12 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD9 📋> ␅
+TD124975 ␆#squareword #squareword1778
+TD54 📋> #squareword #squareword1778
+TD5 📋> ␅
+TD150251 ␄
+TD204 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1778: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1778"}
+TD1188 result: "squareword.org 1778: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1778"
+TD105 📆 2026-12-14 ? ␅
+TD394348 ␆
+TD126 📆 2026-12-14 ? 
