@@ -1,0 +1,108 @@
+T106.70947611700001 now: 2026-12-14T09:26:43EST
+TD18279 site: alphaguess.com
+TD139451 loaded 196500 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (104 words excluded) asof b0f42ce35e88c224c942b4359097b45dfffc221f
+TD104  ...␅
+TD147193 ␆
+TD112  ...
+TD197 [0 : 98136 : 196500] mac? ␅
+TD6894433 ␆
+TD117 [0 : 98136 : 196500] mac? 
+TD122 [0 : 98136 : 196500] mac? ␅
+TD323895 ␆
+TD115 [0 : 98136 : 196500] mac? 
+TD321 [0 : 98136 : 196500] mac? ␅
+TD2657130 ␆a
+TD126 [0 : 98136 : 196500] mac? a
+TD146 progress: 1 98136 mac
+TD142 [98137 : 147296 : 196500] rho? ␅
+TD1299178 ␆a
+TD155 [98137 : 147296 : 196500] rho? a
+TD112 progress: 1 147296 rho
+TD79 [147297 : 171895 : 196500] tag? ␅
+TD1356673 ␆b
+TD168 [147297 : 171895 : 196500] tag? b
+TD140 progress: -1 171895 tag
+TD176 [147297 : 159578 : 171895] slug? ␅
+TD1651342 ␆a
+TD108 [147297 : 159578 : 171895] slug? a
+TD209 progress: 1 159578 slug
+TD297 [159579 : 165737 : 171895] stipe? ␅
+TD1907581 ␆a
+TD135 [159579 : 165737 : 171895] stipe? a
+TD117 progress: 1 165737 stipe
+TD115 [165738 : 168781 : 171895] sulfur? ␅
+TD1427349 ␆b
+TD115 [165738 : 168781 : 171895] sulfur? b
+TD112 progress: -1 168781 sulfur
+TD134 [165738 : 167256 : 168781] suba? ␅
+TD1459907 ␆b
+TD232 [165738 : 167256 : 168781] suba? b
+TD171 progress: -1 167256 suba
+TD110 [165738 : 166490 : 167256] streak? ␅
+TD1391996 ␆b
+TD115 [165738 : 166490 : 167256] streak? b
+TD109 progress: -1 166490 streak
+TD125 [165738 : 166087 : 166490] stop? ␅
+TD1334462 ␆a
+TD110 [165738 : 166087 : 166490] stop? a
+TD114 progress: 1 166087 stop
+TD123 [166088 : 166285 : 166490] straight? ␅
+TD1270495 ␆a
+TD82 [166088 : 166285 : 166490] straight? a
+TD88 progress: 1 166285 straight
+TD88 [166286 : 166383 : 166490] strap? ␅
+TD1400095 ␆a
+TD101 [166286 : 166383 : 166490] strap? a
+TD95 progress: 1 166383 strap
+TD96 [166384 : 166431 : 166490] strati? ␅
+TD2501327 ␆b
+TD120 [166384 : 166431 : 166490] strati? b
+TD112 progress: -1 166431 strati
+TD173 [166384 : 166407 : 166431] strata? ␅
+TD1404916 ␆a
+TD100 [166384 : 166407 : 166431] strata? a
+TD98 progress: 1 166407 strata
+TD227 [166408 : 166416 : 166431] strategise? ␅
+TD1261303 ␆a
+TD123 [166408 : 166416 : 166431] strategise? a
+TD116 progress: 1 166416 strategise
+TD182 [166417 : 166422 : 166431] strategize? ␅
+TD1249149 ␆a
+TD110 [166417 : 166422 : 166431] strategize? a
+TD112 progress: 1 166422 strategize
+TD182 [166423 : 166427 : 166431] strath? ␅
+TD1708377 ␆b
+TD114 [166423 : 166427 : 166431] strath? b
+TD115 progress: -1 166427 strath
+TD225 [166423 : 166425 : 166427] strategizing? ␅
+TD1586515 ␆a
+TD133 [166423 : 166425 : 166427] strategizing? a
+TD110 progress: 1 166425 strategizing
+TD193 [166426 : 166426 : 166427] strategy? ␅
+TD4914710 ␆it
+TD143 [166426 : 166426 : 166427] strategy? it
+TD118 progress: 0 166426 strategy
+TD28 [166426 : 166426 : 166427] <Done>.
+TD119 📋> ␅
+TD3235953 ␆🧩 Puzzle #1239
+TD175 📋> 🧩 Puzzle #1239
+TD10 📋> ␅
+TD59 ␆🤔 18 guesses
+TD6 📋> 🤔 18 guesses
+TD5 📋> ␅
+TD12 ␆⏱️ 28s
+TD5 📋> ⏱️ 28s
+TD4 📋> ␅
+TD125344 ␆🔗 alphaguess.com/1239
+TD117 📋> 🔗 alphaguess.com/1239
+TD12 📋> ␅
+TD182803 ␄
+TD209 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1239\n\ud83e\udd14 18 guesses\n\u23f1\ufe0f 28s\n\ud83d\udd17 alphaguess.com/1239"}
+TD111 result: "\ud83e\udde9 Puzzle #1239\n\ud83e\udd14 18 guesses\n\u23f1\ufe0f 28s\n\ud83d\udd17 alphaguess.com/1239"
+TD14 result puzzle: 1239
+TD7 result guesses: 18
+TD5 result time: 28s
+TD4 result link: alphaguess.com/1239
+TD118 📆 2026-12-14 ? ␅
+TD339954 ␆
+TD154 📆 2026-12-14 ? 
