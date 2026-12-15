@@ -1,0 +1,195 @@
+T28438.466626543 now: 2026-12-15T11:53:40EST
+TD190 site: https://www.merriam-webster.com/games/quordle/#/
+TD35 wordlist: nwl2023.txt
+TD9 num_words: 4
+TD147  ...␅
+TD177887 ␆
+TD110  ...
+TD730372 > ␅
+TD6606520 ␆*
+TD72 > *
+TD78192 ? ␅
+TD2740716 ␆1
+TD110 ? 1
+TD192 questioning: aside
+TD192 Classic #1 _____? ␅
+TD3014480 ␆nMnnn
+TD298 Classic #1 _____? nMnnn
+TD666 attempt: 0 ASIDE n m n n n
+TD155 Classic #2 _____? ␅
+TD1356366 ␆nnnnM
+TD77 Classic #2 _____? nnnnM
+TD286 attempt: 1 ASIDE n n n n m
+TD132 Classic #3 _____? ␅
+TD1483185 ␆YnnnY
+TD135 Classic #3 _____? YnnnY
+TD296 attempt: 2 ASIDE Y n n n Y
+TD156 Classic #4 _____? ␅
+TD1920942 ␆YnnnY
+TD131 Classic #4 _____? YnnnY
+TD293 attempt: 3 ASIDE Y n n n Y
+TD687106 > ␅
+TD686904 ␆*
+TD106 > *
+TD8595 ? ␅
+TD1180283 ␆1
+TD104 ? 1
+TD184 questioning: roust
+TD189 Classic #1 _____ ~S -ADEI? ␅
+TD2618146 ␆nMnMn
+TD76 Classic #1 _____ ~S -ADEI? nMnMn
+TD177 attempt: 0 ROUST n m n m n
+TD87 Classic #2 _____ ~E -ADIS? ␅
+TD2743420 ␆Mnnnn
+TD103 Classic #2 _____ ~E -ADIS? Mnnnn
+TD232 attempt: 1 ROUST m n n n n
+TD107 Classic #3 A___E -DIS? ␅
+TD1767120 ␆nnnnn
+TD76 Classic #3 A___E -DIS? nnnnn
+TD172 attempt: 2 ROUST n n n n n
+TD90 Classic #4 A___E -DIS? ␅
+TD1381684 ␆nnnnM
+TD110 Classic #4 A___E -DIS? nnnnM
+TD222 attempt: 3 ROUST n n n n m
+TD721927 > ␅
+TD718157 ␆*
+TD85 > *
+TD1668 ? ␅
+TD3701186 ␆9
+TD119 ? 9
+TD208 questioning: scowl
+TD369 Classic #1 _____ ~OS -ADEIRTU? ␅
+TD3375471 ␆YnYnn
+TD136 Classic #1 _____ ~OS -ADEIRTU? YnYnn
+TD246 attempt: 0 SCOWL Y n Y n n
+TD129 Classic #2 _____ ~ER -ADIOSTU? ␅
+TD1596154 ␆nMnnn
+TD128 Classic #2 _____ ~ER -ADIOSTU? nMnnn
+TD306 attempt: 1 SCOWL n m n n n
+TD221 Classic #3 A___E -DIORSTU? ␅
+TD1563851 ␆nnnnM
+TD136 Classic #3 A___E -DIORSTU? nnnnM
+TD300 attempt: 2 SCOWL n n n n m
+TD149 Classic #4 A___E ~T -DIORSU? ␅
+TD1133038 ␆nnnnn
+TD146 Classic #4 A___E ~T -DIORSU? nnnnn
+TD350 attempt: 3 SCOWL n n n n n
+TD742032 > ␅
+TD861223 ␆*
+TD111 > *
+TD735 ? ␅
+TD2282323 ␆1
+TD79 ? 1
+TD141 questioning: abate
+TD160 Classic #1 S_O__ -ACDEILRTUW? ␅
+TD2757315 ␆nnnnn
+TD107 Classic #1 S_O__ -ACDEILRTUW? nnnnn
+TD214 attempt: 0 ABATE n n n n n
+TD119 Classic #2 _____ ~CER -ADILOSTUW? ␅
+TD1541581 ␆nnnnM
+TD115 Classic #2 _____ ~CER -ADILOSTUW? nnnnM
+TD221 attempt: 1 ABATE n n n n m
+TD113 Classic #3 A___E ~L -CDIORSTUW? ␅
+TD2118445 ␆YnnnY
+TD74 Classic #3 A___E ~L -CDIORSTUW? YnnnY
+TD171 attempt: 2 ABATE Y n n n Y
+TD98 Classic #4 A___E ~T -CDILORSUW? ␅
+TD2968534 ␆YYYYY
+TD80 Classic #4 A___E ~T -CDILORSUW? YYYYY
+TD169 attempt: 3 ABATE Y Y Y Y Y
+TD565591 > ␅
+TD768642 ␆*
+TD109 > *
+TD839 ? ␅
+TD1041912 ␆1
+TD91 ? 1
+TD198 questioning: shoon
+TD235 Classic #1 S_O__ -ABCDEILRTUW? ␅
+TD1701879 ␄
+TD160 <EOF>
+TD525247 > ␅
+TD420961 ␆*
+TD110 > *
+TD967 ? ␅
+TD1816317 ␆6
+TD104 ? 6
+TD187 questioning: smoky
+TD201 Classic #1 S_O__ -ABCDEILRTUW? ␅
+TD3013348 ␆YnYnn
+TD120 Classic #1 S_O__ -ABCDEILRTUW? YnYnn
+TD283 attempt: 0 SMOKY Y n Y n n
+TD155 Classic #2 _____ ~CER -ABDILOSTUW? ␅
+TD1067281 ␆nnnnn
+TD110 Classic #2 _____ ~CER -ABDILOSTUW? nnnnn
+TD233 attempt: 1 SMOKY n n n n n
+TD129 Classic #3 A___E ~L -BCDIORSTUW? ␅
+TD1178787 ␆nnnnn
+TD78 Classic #3 A___E ~L -BCDIORSTUW? nnnnn
+TD179 attempt: 2 SMOKY n n n n n
+TD573587 > ␅
+TD707048 ␆*
+TD82 > *
+TD471 ? ␅
+TD2126568 ␆1
+TD109 ? 1
+TD190 questioning: perch
+TD267 Classic #1 S_O__ -ABCDEIKLMRTUWY? ␅
+TD2943133 ␆Mnnnn
+TD165 Classic #1 S_O__ -ABCDEIKLMRTUWY? Mnnnn
+TD253 attempt: 0 PERCH m n n n n
+TD139 Classic #2 _____ ~CER -ABDIKLMOSTUWY? ␅
+TD1529426 ␆YYYYY
+TD111 Classic #2 _____ ~CER -ABDIKLMOSTUWY? YYYYY
+TD220 attempt: 1 PERCH Y Y Y Y Y
+TD118 Classic #3 A___E ~L -BCDIKMORSTUWY? ␅
+TD1400558 ␆MMnnn
+TD110 Classic #3 A___E ~L -BCDIKMORSTUWY? MMnnn
+TD226 attempt: 2 PERCH m m n n n
+TD336395 > ␅
+TD738544 ␆*
+TD121 > *
+TD560 questioning: apple
+TD284 Classic #1 S_O__ ~P -ABCDEHIKLMRTUWY? ␅
+TD4039525 ␆nYnnn
+TD76 Classic #1 S_O__ ~P -ABCDEHIKLMRTUWY? nYnnn
+TD175 attempt: 0 APPLE n Y n n n
+TD106 Classic #3 A___E ~LP -BCDHIKMORSTUWY? ␅
+TD2541665 ␆YYYYY
+TD126 Classic #3 A___E ~LP -BCDHIKMORSTUWY? YYYYY
+TD235 attempt: 2 APPLE Y Y Y Y Y
+TD159177 > ␅
+TD741873 ␆*(
+TD95 > *(
+TD172 > ␅
+TD1117125 ␆*
+TD104 > *
+TD527 ? ␅
+TD3161851 ␆2
+TD92 ? 2
+TD169 questioning: spoon
+TD185 Classic #1 SPO__ -ABCDEHIKLMRTUWY? ␅
+TD5234811 ␆YYYYY
+TD92 Classic #1 SPO__ -ABCDEHIKLMRTUWY? YYYYY
+TD212 attempt: 0 SPOON Y Y Y Y Y
+TD106 📋> ␅
+TD3683336 ␆🙂 Daily Quordle 1786
+TD126 📋> 🙂 Daily Quordle 1786
+TD16 📋> ␅
+TD60 ␆8️⃣6️⃣
+TD11 📋> 8️⃣6️⃣
+TD7 📋> ␅
+TD17 ␆7️⃣4️⃣
+TD8 📋> 7️⃣4️⃣
+TD6 📋> ␅
+TD15 ␆m-w.com/games/quordle/
+TD9 📋> m-w.com/games/quordle/
+TD6 📋> ␅
+TD180339 ␆
+TD135 📋> 
+TD17 📋> ␅
+TD148168 ␄
+TD242 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1786\n8\ufe0f\u20e36\ufe0f\u20e3\n7\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1881 result: "\ud83d\ude42 Daily Quordle 1786\n8\ufe0f\u20e36\ufe0f\u20e3\n7\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD115 📆 2026-12-15 ? ␅
+TD395006 ␆
+TD106 📆 2026-12-15 ? 
