@@ -1,0 +1,104 @@
+T28033.471253786003 now: 2026-12-15T11:46:55EST
+TD151 site: alfagok.diginaut.net
+TD665213 loaded 399403 words from opentaal-wordlist.txt 12e5fb5e3c73840b583b30016926d1f63a75e9bf1652a3a6634b2ba7c49ad7be (1449 words excluded) asof 8108a01de192725e45a0986bf245394226c4e10e
+TD148  ...␅
+TD605112 ␆
+TD84  ...
+TD199 [0 : 199620 : 399403] lijk? ␅
+TD391385 ␆
+TD116 [0 : 199620 : 399403] lijk? 
+TD146 [0 : 199620 : 399403] lijk? ␅
+TD8717155 ␆
+TD91 [0 : 199620 : 399403] lijk? 
+TD191 [0 : 199620 : 399403] lijk? ␅
+TD470973 ␆a
+TD60 [0 : 199620 : 399403] lijk? a
+TD195 progress: 1 199620 lijk
+TD66 [199621 : 299495 : 399403] schroot? ␅
+TD1587840 ␆a
+TD101 [199621 : 299495 : 399403] schroot? a
+TD124 progress: 1 299495 schroot
+TD101 [299496 : 349274 : 399403] vakantie? ␅
+TD2679837 ␆a
+TD57 [299496 : 349274 : 399403] vakantie? a
+TD60 progress: 1 349274 vakantie
+TD66 [349275 : 374008 : 399403] vrij? ␅
+TD1812968 ␆b
+TD107 [349275 : 374008 : 399403] vrij? b
+TD109 progress: -1 374008 vrij
+TD122 [349275 : 352838 : 374008] ver? ␅
+TD1932250 ␆a
+TD117 [349275 : 352838 : 374008] ver? a
+TD165 progress: 1 352838 ver
+TD416 [352839 : 363423 : 374008] verzout? ␅
+TD2240055 ␆b
+TD82 [352839 : 363423 : 374008] verzout? b
+TD89 progress: -1 363423 verzout
+TD207 [352839 : 358131 : 363423] verluiert? ␅
+TD2275432 ␆a
+TD109 [352839 : 358131 : 363423] verluiert? a
+TD81 progress: 1 358131 verluiert
+TD87 [358132 : 360443 : 363423] verst? ␅
+TD1685636 ␆b
+TD77 [358132 : 360443 : 363423] verst? b
+TD90 progress: -1 360443 verst
+TD159 [358132 : 359282 : 360443] verpot? ␅
+TD1697935 ␆b
+TD83 [358132 : 359282 : 360443] verpot? b
+TD79 progress: -1 359282 verpot
+TD83 [358132 : 358704 : 359282] vernietig? ␅
+TD1663625 ␆b
+TD75 [358132 : 358704 : 359282] vernietig? b
+TD88 progress: -1 358704 vernietig
+TD93 [358132 : 358414 : 358704] vermoed? ␅
+TD1663989 ␆b
+TD60 [358132 : 358414 : 358704] vermoed? b
+TD53 progress: -1 358414 vermoed
+TD156 [358132 : 358260 : 358414] vermeerder? ␅
+TD1871499 ␆a
+TD80 [358132 : 358260 : 358414] vermeerder? a
+TD92 progress: 1 358260 vermeerder
+TD142 [358261 : 358323 : 358414] vermenigvuldig? ␅
+TD1613879 ␆a
+TD57 [358261 : 358323 : 358414] vermenigvuldig? a
+TD52 progress: 1 358323 vermenigvuldig
+TD55 [358324 : 358362 : 358414] vermijd? ␅
+TD6748046 ␆a
+TD109 [358324 : 358362 : 358414] vermijd? a
+TD128 progress: 1 358362 vermijd
+TD118 [358363 : 358381 : 358414] verminder? ␅
+TD1813690 ␆b
+TD79 [358363 : 358381 : 358414] verminder? b
+TD102 progress: -1 358381 verminder
+TD194 [358363 : 358373 : 358381] vermiljoen? ␅
+TD1900952 ␆b
+TD81 [358363 : 358373 : 358381] vermiljoen? b
+TD92 progress: -1 358373 vermiljoen
+TD181 [358363 : 358366 : 358373] vermijden? ␅
+TD2091687 ␆it
+TD209 [358363 : 358366 : 358373] vermijden? it
+TD127 progress: 0 358366 vermijden
+TD28 [358363 : 358366 : 358373] <Done>.
+TD104 📋> ␅
+TD3206903 ␆🧩 Puzzel #773
+TD118 📋> 🧩 Puzzel #773
+TD17 📋> ␅
+TD47 ␆🤔 18 gokken
+TD6 📋> 🤔 18 gokken
+TD5 📋> ␅
+TD11 ␆⏱️ 36s
+TD6 📋> ⏱️ 36s
+TD4 📋> ␅
+TD175734 ␆🔗 alfagok.diginaut.net
+TD80 📋> 🔗 alfagok.diginaut.net
+TD9 📋> ␅
+TD198875 ␄
+TD185 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzel #773\n\ud83e\udd14 18 gokken\n\u23f1\ufe0f 36s\n\ud83d\udd17 alfagok.diginaut.net"}
+TD832 result: "\ud83e\udde9 Puzzel #773\n\ud83e\udd14 18 gokken\n\u23f1\ufe0f 36s\n\ud83d\udd17 alfagok.diginaut.net"
+TD43 result puzzle: 773
+TD12 result guesses: 18
+TD7 result time: 36s
+TD5 result link: alfagok.diginaut.net
+TD106 📆 2026-12-15 ? ␅
+TD318573 ␆
+TD109 📆 2026-12-15 ? 
