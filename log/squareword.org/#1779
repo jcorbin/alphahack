@@ -1,0 +1,248 @@
+T33017.622094386 now: 2026-12-15T13:09:59EST
+TD157 site: squareword.org
+TD36 wordlist: nwl2023.txt
+TD54  ...␅
+TD679158 ␆
+TD94  ...
+TD56 🧩  ? ␅
+TD253119 ␆
+TD112 🧩  ? 
+TD175  ...␅
+TD514867 ␆
+TD113  ...
+TD77 🧩  ? ␅
+TD9919927 ␆#1779
+TD112 🧩  ? #1779
+TD299 puzzle_id: #1779
+TD306 > ␅
+TD1959387 ␆*
+TD124 > *
+TD423055 try? ␅
+TD6289923 ␆4
+TD109 try? 4
+TD334 questioning: ["sware", "#5"]
+TD287 #1 <IndexError>  📋 "sware" ? ␅
+TD4270102 ␆S____ ~ R
+TD113 #1 <IndexError>  📋 "sware" ? S____ ~ R
+TD716 attempt 0 SWARE Y n n m n
+TD121 #2 <IndexError>  📋 "sware" ? ␅
+TD2517956 ␆____E ~ S
+TD114 #2 <IndexError>  📋 "sware" ? ____E ~ S
+TD301 attempt 1 SWARE m n n n Y
+TD141 #3 <IndexError>  📋 "sware" ? ␅
+TD2222974 ␆____E ~ A
+TD89 #3 <IndexError>  📋 "sware" ? ____E ~ A
+TD252 attempt 2 SWARE n n m n Y
+TD123 #4 <IndexError>  📋 "sware" ? ␅
+TD3039028 ␆_____ ~ RE
+TD128 #4 <IndexError>  📋 "sware" ? _____ ~ RE
+TD276 attempt 3 SWARE n n n m m
+TD146 #5 <IndexError>  📋 "sware" ? ␅
+TD2390505 ␆_____ ~ SAR
+TD108 #5 <IndexError>  📋 "sware" ? _____ ~ SAR
+TD264 attempt 4 SWARE m n m m n
+TD363 ? ␅
+TD266360 ␆
+TD128 ? 
+TD188 question done
+TD407 > ␅
+TD2762772 ␆* 4
+TD108 > * 4
+TD525306 try? ␅
+TD995374 ␄
+TD164 <EOF>
+TD334 > ␅
+TD1212709 ␆* 5
+TD117 > * 5
+TD277516 try? ␅
+TD1025069 ␄
+TD169 <EOF>
+TD428 > ␅
+TD935749 ␆* 2
+TD113 > * 2
+TD169215 try? ␅
+TD815392 ␄
+TD157 <EOF>
+TD344 > ␅
+TD904050 ␆* 3
+TD109 > * 3
+TD175817 try? ␅
+TD732767 ␄
+TD148 <EOF>
+TD350 > ␅
+TD694259 ␆* 1
+TD124 > * 1
+TD169661 try? ␅
+TD735456 ␄
+TD144 <EOF>
+TD333 > ␅
+TD717741 ␆* 4
+TD114 > * 4
+TD10861 try? ␅
+TD2366442 ␆2
+TD106 try? 2
+TD324 questioning: ["tried", "#4"]
+TD564 #1 S____ ~R -AEW  📋 "tried" ? ␅
+TD5416238 ␆S____ ~ RI
+TD113 #1 S____ ~R -AEW  📋 "tried" ? S____ ~ RI
+TD262 attempt 0 TRIED n m m n n
+TD158 #2 ____E ~S -ARW  📋 "tried" ? ␅
+TD3679039 ␆__I_E ~ S
+TD108 #2 ____E ~S -ARW  📋 "tried" ? __I_E ~ S
+TD271 attempt 1 TRIED n n Y n n
+TD164 #3 ____E ~A -RSW  📋 "tried" ? ␅
+TD1595653 ␆.
+TD108 #3 ____E ~A -RSW  📋 "tried" ? .
+TD296 attempt 2 TRIED n n n n n
+TD100 #4 _____ ~ER -ASW  📋 "tried" ? ␅
+TD2276740 ␆_R_E_ ~ E
+TD358 #4 _____ ~ER -ASW  📋 "tried" ? _R_E_ ~ E
+TD374 attempt 3 TRIED n Y n Y n
+TD302 #5 _____ ~ARS -EW  📋 "tried" ? ␅
+TD7351570 ␆_____ ~ SART
+TD124 #5 _____ ~ARS -EW  📋 "tried" ? _____ ~ SART
+TD272 attempt 4 TRIED m m n n n
+TD425 ? ␅
+TD254065 ␆
+TD109 ? 
+TD136 question done
+TD611 > ␅
+TD1122149 ␆*
+TD75 > *
+TD1211086 try? ␅
+TD13816466 ␆2
+TD112 try? 2
+TD379 questioning: ["noise", "#2"]
+TD346 #1 S____ ~IR -ADETW  📋 "noise" ? ␅
+TD3991381 ␆.
+TD125 #1 S____ ~IR -ADETW  📋 "noise" ? .
+TD327 attempt 0 NOISE n n m n n
+TD123 #2 __I_E ~S -ADERTW  📋 "noise" ? ␅
+TD848833 ␆/it
+TD124 #2 __I_E ~S -ADERTW  📋 "noise" ? /it
+TD371 attempt 1 NOISE Y Y Y Y Y
+TD126 #3 ____E ~A -DEIRSTW  📋 "noise" ? ␅
+TD1399706 ␆.
+TD86 #3 ____E ~A -DEIRSTW  📋 "noise" ? .
+TD261 attempt 2 NOISE n n n n Y
+TD97 #4 _R_E_ -ADISTW  📋 "noise" ? ␅
+TD3933086 ␆_R_E_ ~ E
+TD126 #4 _R_E_ -ADISTW  📋 "noise" ? _R_E_ ~ E
+TD419 attempt 3 NOISE n n n n m
+TD193 #5 _____ ~ARST -DEIW  📋 "noise" ? ␅
+TD741154 ␆.
+TD87 #5 _____ ~ARST -DEIW  📋 "noise" ? .
+TD282 attempt 4 NOISE n n n m n
+TD361 ? ␅
+TD132606 ␆
+TD125 ? 
+TD113 question done
+TD299 > ␅
+TD516619 ␆*
+TD108 > *
+TD1082793 questioning: ["apple", "#3"]
+TD158 #1 S____ ~IR -ADENOSTW  📋 "apple" ? ␅
+TD5197272 ␆S____ ~ RIP
+TD143 #1 S____ ~IR -ADENOSTW  📋 "apple" ? S____ ~ RIP
+TD299 attempt 0 APPLE n m m n n
+TD265 #3 ____E ~A -DINORSTW  📋 "apple" ? ␅
+TD749839 ␆/it
+TD171 #3 ____E ~A -DINORSTW  📋 "apple" ? /it
+TD293 attempt 2 APPLE Y Y Y Y Y
+TD106 #4 _R_E_ -ADINOSTW  📋 "apple" ? ␅
+TD3681355 ␆_R_E_ ~ E
+TD108 #4 _R_E_ -ADINOSTW  📋 "apple" ? _R_E_ ~ E
+TD262 attempt 3 APPLE n n n n m
+TD151 #5 _____ ~ARST -DEINOW  📋 "apple" ? ␅
+TD656069 ␆.
+TD112 #5 _____ ~ARST -DEINOW  📋 "apple" ? .
+TD314 attempt 4 APPLE m n n n n
+TD379 ? ␅
+TD156591 ␆
+TD77 ? 
+TD119 question done
+TD310 > ␅
+TD1590551 ␆*
+TD128 > *
+TD1837986 questioning: ["scrip", "#1"]
+TD157 #1 S____ ~IPR -ADELNOSTW  📋 "scrip" ? ␅
+TD5929699 ␆/it
+TD114 #1 S____ ~IPR -ADELNOSTW  📋 "scrip" ? /it
+TD267 attempt 0 SCRIP Y Y Y Y Y
+TD106 #4 _R_E_ -ADILNOPSTW  📋 "scrip" ? ␅
+TD3598773 ␆_R_E_ ~ EC
+TD124 #4 _R_E_ -ADILNOPSTW  📋 "scrip" ? _R_E_ ~ EC
+TD327 attempt 3 SCRIP n m n n n
+TD196 #5 _____ ~ARST -DEILNOPW  📋 "scrip" ? ␅
+TD4808471 ␆__R__ ~ SAT
+TD107 #5 _____ ~ARST -DEILNOPW  📋 "scrip" ? __R__ ~ SAT
+TD265 attempt 4 SCRIP m n Y n n
+TD345 ? ␅
+TD256846 ␆
+TD109 ? 
+TD138 question done
+TD304 > ␅
+TD564941 ␆*
+TD137 > *
+TD1796506 questioning: ["creek", "#4"]
+TD169 #4 _R_E_ ~C -ADILNOPRSTW  📋 "creek" ? ␅
+TD3288270 ␆/it
+TD73 #4 _R_E_ ~C -ADILNOPRSTW  📋 "creek" ? /it
+TD209 attempt 3 CREEK Y Y Y Y Y
+TD84 #5 __R__ ~AST -CDEILNOPW  📋 "creek" ? ␅
+TD3388314 ␆__R__ ~ SATK
+TD116 #5 __R__ ~AST -CDEILNOPW  📋 "creek" ? __R__ ~ SATK
+TD255 attempt 4 CREEK n n n n m
+TD357 ? ␅
+TD207482 ␆
+TD108 ? 
+TD123 question done
+TD323 > ␅
+TD507396 ␆*
+TD109 > *
+TD1467269 questioning: ["karts", "#5"]
+TD161 #5 __R__ ~AKST -CDEILNOPRW  📋 "karts" ? ␅
+TD3441783 ␆/it
+TD73 #5 __R__ ~AKST -CDEILNOPRW  📋 "karts" ? /it
+TD205 attempt 4 KARTS Y Y Y Y Y
+TD278 ? ␅
+TD368238 ␆
+TD109 ? 
+TD114 question done
+TD42076 📋> ␅
+TD6533154 ␆squareword.org 1779: 7 guesses
+TD116 📋> squareword.org 1779: 7 guesses
+TD13 📋> ␅
+TD65 ␆
+TD9 📋> 
+TD7 📋> ␅
+TD18 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD6 📋> ␅
+TD15 ␆🟩🟩🟩🟩🟩
+TD6 📋> 🟩🟩🟩🟩🟩
+TD6 📋> ␅
+TD13 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD15 ␆🟨🟩🟨🟩🟨
+TD4 📋> 🟨🟩🟨🟩🟨
+TD6 📋> ␅
+TD10 ␆🟨🟨🟩🟨🟨
+TD6 📋> 🟨🟨🟩🟨🟨
+TD6 📋> ␅
+TD15 ␆
+TD11 📋> 
+TD9 📋> ␅
+TD20 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD9 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD9 📋> ␅
+TD128456 ␆#squareword #squareword1779
+TD106 📋> #squareword #squareword1779
+TD13 📋> ␅
+TD297535 ␄
+TD197 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1779: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1779"}
+TD930 result: "squareword.org 1779: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1779"
+TD237 📆 2026-12-15 ? ␅
+TD340489 ␆
+TD119 📆 2026-12-15 ? 
