@@ -1,0 +1,154 @@
+T428.82173725200005 now: 2026-12-16T12:58:39EST
+TD133 site: https://www.merriam-webster.com/games/quordle/#/
+TD23 wordlist: nwl2023.txt
+TD7 num_words: 4
+TD125  ...␅
+TD427237 ␆
+TD109  ...
+TD346653 > ␅
+TD18723534 ␆*
+TD95 > *
+TD41779 ? ␅
+TD437236 ␆1
+TD104 ? 1
+TD171 questioning: arose
+TD175 Classic #1 _____? ␅
+TD2901182 ␆nMnnM
+TD120 Classic #1 _____? nMnnM
+TD625 attempt: 0 AROSE n m n n m
+TD231 Classic #2 _____? ␅
+TD1625252 ␆MMnnM
+TD132 Classic #2 _____? MMnnM
+TD302 attempt: 1 AROSE m m n n m
+TD107 Classic #3 _____? ␅
+TD1542952 ␆nYnYn
+TD114 Classic #3 _____? nYnYn
+TD256 attempt: 2 AROSE n Y n Y n
+TD107 Classic #4 _____? ␅
+TD1629797 ␆nnMnY
+TD118 Classic #4 _____? nnMnY
+TD266 attempt: 3 AROSE n n m n Y
+TD390244 > ␅
+TD672530 ␆*
+TD89 > *
+TD2000 ? ␅
+TD2132721 ␆3
+TD109 ? 3
+TD191 questioning: remit
+TD196 Classic #1 _____ ~ER -AOS? ␅
+TD2839646 ␆MYnnn
+TD96 Classic #1 _____ ~ER -AOS? MYnnn
+TD154 attempt: 0 REMIT m Y n n n
+TD83 Classic #2 _____ ~AER -OS? ␅
+TD2364518 ␆YMnnn
+TD89 Classic #2 _____ ~AER -OS? YMnnn
+TD163 attempt: 1 REMIT Y m n n n
+TD74 Classic #3 _R_S_ -AEO? ␅
+TD3115343 ␆MnnMn
+TD123 Classic #3 _R_S_ -AEO? MnnMn
+TD224 attempt: 2 REMIT m n n m n
+TD92 Classic #4 ____E ~O -ARS? ␅
+TD1574107 ␆nMnnn
+TD84 Classic #4 ____E ~O -ARS? nMnnn
+TD161 attempt: 3 REMIT n m n n n
+TD324902 > ␅
+TD790659 ␆*
+TD231 > *
+TD1056 ? ␅
+TD2850233 ␆2
+TD87 ? 2
+TD145 questioning: henry
+TD132 Classic #1 _E___ ~R -AIMOST? ␅
+TD3895789 ␆MYnMn
+TD115 Classic #1 _E___ ~R -AIMOST? MYnMn
+TD234 attempt: 0 HENRY m Y n m n
+TD124 Classic #2 R____ ~AE -IMOST? ␅
+TD1413662 ␆nMMMn
+TD108 Classic #2 R____ ~AE -IMOST? nMMMn
+TD197 attempt: 1 HENRY n m m m n
+TD88 Classic #3 _R_S_ ~I -AEMOT? ␅
+TD1505486 ␆nnnMn
+TD104 Classic #3 _R_S_ ~I -AEMOT? nnnMn
+TD263 attempt: 2 HENRY n n n m n
+TD135 Classic #4 ____E ~O -AIMRST? ␅
+TD1432911 ␆nMMnn
+TD142 Classic #4 ____E ~O -AIMRST? nMMnn
+TD199 attempt: 3 HENRY n m m n n
+TD325023 > ␅
+TD1807379 ␆* 4
+TD85 > * 4
+TD81615 questioning: noble
+TD87 Classic #1 _E___ ~HR -AIMNOSTY? ␅
+TD4030862 ␆nnnnM
+TD118 Classic #1 _E___ ~HR -AIMNOSTY? nnnnM
+TD236 attempt: 0 NOBLE n n n n m
+TD217 Classic #2 R____ ~AEN -HIMOSTY? ␅
+TD1570995 ␆MnnnM
+TD112 Classic #2 R____ ~AEN -HIMOSTY? MnnnM
+TD247 attempt: 1 NOBLE m n n n m
+TD134 Classic #3 _R_S_ ~I -AEHMNOTY? ␅
+TD1657977 ␆nnnnn
+TD110 Classic #3 _R_S_ ~I -AEHMNOTY? nnnnn
+TD232 attempt: 2 NOBLE n n n n n
+TD205 Classic #4 ____E ~NO -AHIMRSTY? ␅
+TD1239097 ␆YYYYY
+TD113 Classic #4 ____E ~NO -AHIMRSTY? YYYYY
+TD323 attempt: 3 NOBLE Y Y Y Y Y
+TD240029 > ␅
+TD1262603 ␆*
+TD349 > *
+TD573 questioning: perch
+TD100 Classic #1 _E___ ~HR -ABILMNOSTY? ␅
+TD3048706 ␆YYYYY
+TD99 Classic #1 _E___ ~HR -ABILMNOSTY? YYYYY
+TD177 attempt: 0 PERCH Y Y Y Y Y
+TD83 Classic #2 R____ ~AEN -BHILMOSTY? ␅
+TD1521030 ␆nMMnn
+TD105 Classic #2 R____ ~AEN -BHILMOSTY? nMMnn
+TD227 attempt: 1 PERCH n m m n n
+TD108 Classic #3 _R_S_ ~I -ABEHLMNOTY? ␅
+TD2203024 ␆MnMMn
+TD341 Classic #3 _R_S_ ~I -ABEHLMNOTY? MnMMn
+TD484 attempt: 2 PERCH m n m m n
+TD166804 > ␅
+TD711663 ␆*
+TD104 > *
+TD405 questioning: raven
+TD145 Classic #2 R____ ~AEN -BCHILMOPSTY? ␅
+TD3699193 ␆YYYYY
+TD99 Classic #2 R____ ~AEN -BCHILMOPSTY? YYYYY
+TD185 attempt: 1 RAVEN Y Y Y Y Y
+TD106 Classic #3 _R_S_ ~CIP -ABEHLMNOTY? ␅
+TD2203405 ␆Mnnnn
+TD85 Classic #3 _R_S_ ~CIP -ABEHLMNOTY? Mnnnn
+TD171 attempt: 2 RAVEN m n n n n
+TD89791 > ␅
+TD1042521 ␆*
+TD90 > *
+TD304 questioning: crisp
+TD102 Classic #3 _R_S_ ~CIP -ABEHLMNOTVY? ␅
+TD4573525 ␆YYYYY
+TD106 Classic #3 _R_S_ ~CIP -ABEHLMNOTVY? YYYYY
+TD223 attempt: 2 CRISP Y Y Y Y Y
+TD135 📋> ␅
+TD4668636 ␆🙂 Daily Quordle 1787
+TD106 📋> 🙂 Daily Quordle 1787
+TD12 📋> ␅
+TD49 ␆5️⃣6️⃣
+TD7 📋> 5️⃣6️⃣
+TD6 📋> ␅
+TD11 ␆7️⃣4️⃣
+TD4 📋> 7️⃣4️⃣
+TD4 📋> ␅
+TD12 ␆m-w.com/games/quordle/
+TD5 📋> m-w.com/games/quordle/
+TD4 📋> ␅
+TD310399 ␆
+TD112 📋> 
+TD8 📋> ␅
+TD211792 ␄
+TD193 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1787\n5\ufe0f\u20e36\ufe0f\u20e3\n7\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1725 result: "\ud83d\ude42 Daily Quordle 1787\n5\ufe0f\u20e36\ufe0f\u20e3\n7\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD147 📆 2026-12-16 ? ␅
+TD384926 ␆
+TD108 📆 2026-12-16 ? 
