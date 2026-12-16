@@ -1,0 +1,267 @@
+T6767.248387286 now: 2026-12-16T14:44:17EST
+TD61 site: squareword.org
+TD14 wordlist: nwl2023.txt
+TD20  ...␅
+TD435088 ␆
+TD59  ...
+TD47 🧩  ? ␅
+TD7757012 ␆#1780
+TD62 🧩  ? #1780
+TD128 puzzle_id: #1780
+TD152 > ␅
+TD522228 ␆
+TD86 > 
+TD250 > ␅
+TD1126835 ␆*
+TD112 > *
+TD206310 try? ␅
+TD975442 ␆1
+TD63 try? 1
+TD177 questioning: ["store", "#5"]
+TD180 #1 <IndexError>  📋 "store" ? ␅
+TD3439257 ␆___R_ ~ T
+TD67 #1 <IndexError>  📋 "store" ? ___R_ ~ T
+TD425 attempt 0 STORE n m n Y n
+TD78 #2 <IndexError>  📋 "store" ? ␅
+TD2654323 ␆_____ ~ OE
+TD63 #2 <IndexError>  📋 "store" ? _____ ~ OE
+TD159 attempt 1 STORE n n m n m
+TD73 #3 <IndexError>  📋 "store" ? ␅
+TD3876731 ␆__O__ ~ R
+TD76 #3 <IndexError>  📋 "store" ? __O__ ~ R
+TD229 attempt 2 STORE n n Y m n
+TD102 #4 <IndexError>  📋 "store" ? ␅
+TD3113197 ␆S___E ~ SE
+TD354 #4 <IndexError>  📋 "store" ? S___E ~ SE
+TD607 attempt 3 STORE Y n n n Y
+TD292 #5 <IndexError>  📋 "store" ? ␅
+TD3427419 ␆_____ ~ SE
+TD72 #5 <IndexError>  📋 "store" ? _____ ~ SE
+TD209 attempt 4 STORE m n n n m
+TD310 ? ␅
+TD1790671 ␆
+TD125 ? 
+TD126 question done
+TD183 > ␅
+TD2522981274 ␆*
+TD121 > *
+TD819477 try? ␅
+TD1670432 ␄
+TD120 <EOF>
+TD392 > ␅
+TD1846870 ␆* 5
+TD90 > * 5
+TD6782 try? ␅
+TD1037478 ␄
+TD145 <EOF>
+TD325 > ␅
+TD696510 ␆* 
+TD104 > * 
+TD17894 try? ␅
+TD1439974 ␄
+TD99 <EOF>
+TD308 > ␅
+TD728543 ␆* 2
+TD108 > * 2
+TD6790 try? ␅
+TD1753046 ␄
+TD149 <EOF>
+TD330 > ␅
+TD1171862 ␆* 5
+TD212 > * 5
+TD6856 try? ␅
+TD2602584 ␆1
+TD137 try? 1
+TD353 questioning: ["kales", "#5"]
+TD390 #1 ___R_ ~T -EOS  📋 "kales" ? ␅
+TD6575497 ␆___R_ ~ TA
+TD120 #1 ___R_ ~T -EOS  📋 "kales" ? ___R_ ~ TA
+TD302 attempt 0 KALES n m n n n
+TD187 #2 _____ ~EO -RST  📋 "kales" ? ␅
+TD2378283 ␆___E_ ~ O
+TD107 #2 _____ ~EO -RST  📋 "kales" ? ___E_ ~ O
+TD252 attempt 1 KALES n n n Y n
+TD168 #3 __O__ ~R -EST  📋 "kales" ? ␅
+TD2751603 ␆__O__ ~ RA
+TD106 #3 __O__ ~R -EST  📋 "kales" ? __O__ ~ RA
+TD251 attempt 2 KALES n m n n n
+TD163 #4 S___E -ORT  📋 "kales" ? ␅
+TD6911440 ␆S___E ~ SE
+TD142 #4 S___E -ORT  📋 "kales" ? S___E ~ SE
+TD293 attempt 3 KALES n n n m m
+TD163 #5 _____ ~ES -ORT  📋 "kales" ? ␅
+TD2782057 ␆___ES ~ E
+TD134 #5 _____ ~ES -ORT  📋 "kales" ? ___ES ~ E
+TD298 attempt 4 KALES n n n Y Y
+TD332 ? ␅
+TD344509 ␆
+TD84 ? 
+TD162 question done
+TD348 > ␅
+TD1423301 ␆*
+TD79 > *
+TD1067001 try? ␅
+TD5446386 ␆4
+TD107 try? 4
+TD311 questioning: ["groan", "#3"]
+TD321 #1 ___R_ ~AT -EKLOS  📋 "groan" ? ␅
+TD13045760 ␆___R_ ~ TA
+TD107 #1 ___R_ ~AT -EKLOS  📋 "groan" ? ___R_ ~ TA
+TD255 attempt 0 GROAN n n n m n
+TD146 #2 ___E_ ~O -AKLRST  📋 "groan" ? ␅
+TD3679603 ␆.
+TD108 #2 ___E_ ~O -AKLRST  📋 "groan" ? .
+TD267 attempt 1 GROAN n n m n n
+TD96 #3 __O__ ~AR -EKLST  📋 "groan" ? ␅
+TD2226411 ␆.
+TD109 #3 __O__ ~AR -EKLST  📋 "groan" ? .
+TD275 attempt 2 GROAN n m Y m n
+TD102 #4 S___E -AKLORT  📋 "groan" ? ␅
+TD3319231 ␆S___E ~ SEN
+TD140 #4 S___E -AKLORT  📋 "groan" ? S___E ~ SEN
+TD257 attempt 3 GROAN n n n n m
+TD152 #5 ___ES -AKLORT  📋 "groan" ? ␅
+TD3586432 ␆___ES ~ EG
+TD80 #5 ___ES -AKLORT  📋 "groan" ? ___ES ~ EG
+TD198 attempt 4 GROAN m n n n n
+TD286 ? ␅
+TD309415 ␆
+TD90 ? 
+TD96 question done
+TD331 > ␅
+TD480117 ␆*
+TD97 > *
+TD840495 questioning: ["amour", "#3"]
+TD310 #1 ___R_ ~AT -EGKLNORS  📋 "amour" ? ␅
+TD4100953 ␆.
+TD120 #1 ___R_ ~AT -EGKLNORS  📋 "amour" ? .
+TD317 attempt 0 AMOUR m n n n n
+TD117 #2 ___E_ ~O -AGKLNRST  📋 "amour" ? ␅
+TD4585722 ␆___E_ ~ OM
+TD129 #2 ___E_ ~O -AGKLNRST  📋 "amour" ? ___E_ ~ OM
+TD488 attempt 1 AMOUR n m m n n
+TD254 #3 __O__ ~AR -EGKLNST  📋 "amour" ? ␅
+TD726184 ␆/it
+TD106 #3 __O__ ~AR -EGKLNST  📋 "amour" ? /it
+TD277 attempt 2 AMOUR Y Y Y Y Y
+TD98 #4 S___E ~N -AGKLORT  📋 "amour" ? ␅
+TD3912559 ␆S___E ~ SEN
+TD109 #4 S___E ~N -AGKLORT  📋 "amour" ? S___E ~ SEN
+TD277 attempt 3 AMOUR n n n n n
+TD156 #5 ___ES ~G -AKLNORT  📋 "amour" ? ␅
+TD1626182 ␆.
+TD137 #5 ___ES ~G -AKLNORT  📋 "amour" ? .
+TD365 attempt 4 AMOUR n n n n n
+TD378 ? ␅
+TD151458 ␆
+TD136 ? 
+TD120 question done
+TD313 > ␅
+TD476527 ␆*
+TD118 > *
+TD2174731 questioning: ["sense", "#4"]
+TD163 #1 ___R_ ~AT -EGKLMNORSU  📋 "sense" ? ␅
+TD4051398 ␆.
+TD116 #1 ___R_ ~AT -EGKLMNORSU  📋 "sense" ? .
+TD249 attempt 0 SENSE n n n n n
+TD100 #2 ___E_ ~MO -AGKLNRSTU  📋 "sense" ? ␅
+TD1167588 ␆.
+TD126 #2 ___E_ ~MO -AGKLNRSTU  📋 "sense" ? .
+TD294 attempt 1 SENSE n n n n n
+TD122 #4 S___E ~N -AGKLMORTU  📋 "sense" ? ␅
+TD1663242 ␆/it
+TD106 #4 S___E ~N -AGKLMORTU  📋 "sense" ? /it
+TD252 attempt 3 SENSE Y Y Y Y Y
+TD99 #5 ___ES ~G -AKLMNORTU  📋 "sense" ? ␅
+TD7401724 ␆___ES ~ EG
+TD69 #5 ___ES ~G -AKLMNORTU  📋 "sense" ? ___ES ~ EG
+TD166 attempt 4 SENSE n m n n m
+TD255 ? ␅
+TD177713 ␆
+TD98 ? 
+TD121 question done
+TD414 > ␅
+TD514758 ␆*
+TD108 > *
+TD1512918 questioning: ["chart", "#1"]
+TD167 #1 ___R_ ~AT -EGKLMNORSU  📋 "chart" ? ␅
+TD3678571 ␆/it
+TD83 #1 ___R_ ~AT -EGKLMNORSU  📋 "chart" ? /it
+TD257 attempt 0 CHART Y Y Y Y Y
+TD125 #2 ___E_ ~MO -AEGKLNRSTU  📋 "chart" ? ␅
+TD5071939 ␆___E_ ~ OMH
+TD109 #2 ___E_ ~MO -AEGKLNRSTU  📋 "chart" ? ___E_ ~ OMH
+TD255 attempt 1 CHART n m n n n
+TD153 #5 ___ES ~G -AKLMNORSTU  📋 "chart" ? ␅
+TD3528619 ␆___ES ~ EG
+TD106 #5 ___ES ~G -AKLMNORSTU  📋 "chart" ? ___ES ~ EG
+TD262 attempt 4 CHART n n n n n
+TD538 ? ␅
+TD199185 ␆
+TD105 ? 
+TD127 question done
+TD311 > ␅
+TD482884 ␆*
+TD106 > *
+TD1886967 questioning: ["homey", "#2"]
+TD173 #2 ___E_ ~HMO -ACEGKLNRSTU  📋 "homey" ? ␅
+TD8406710 ␆/it
+TD103 #2 ___E_ ~HMO -ACEGKLNRSTU  📋 "homey" ? /it
+TD276 attempt 1 HOMEY Y Y Y Y Y
+TD117 #5 ___ES ~G -ACHKLMNORSTU  📋 "homey" ? ␅
+TD4499379 ␆___ES ~ EG
+TD109 #5 ___ES ~G -ACHKLMNORSTU  📋 "homey" ? ___ES ~ EG
+TD278 attempt 4 HOMEY n n n Y n
+TD361 ? ␅
+TD222906 ␆
+TD102 ? 
+TD124 question done
+TD316 > ␅
+TD779191 ␆*
+TD121 > *
+TD1491176 questioning: ["edges", "#5"]
+TD169 #5 ___ES ~G -ACHKLMNORSTUY  📋 "edges" ? ␅
+TD4173980 ␆/it
+TD105 #5 ___ES ~G -ACHKLMNORSTUY  📋 "edges" ? /it
+TD258 attempt 4 EDGES Y Y Y Y Y
+TD295 ? ␅
+TD542149 ␆
+TD106 ? 
+TD110 question done
+TD41388 📋> ␅
+TD5218611 ␆squareword.org 1780: 8 guesses
+TD108 📋> squareword.org 1780: 8 guesses
+TD13 📋> ␅
+TD46 ␆
+TD8 📋> 
+TD7 📋> ␅
+TD16 ␆🟨🟨🟨🟩🟨
+TD7 📋> 🟨🟨🟨🟩🟨
+TD6 📋> ␅
+TD10 ␆🟨🟨🟨🟩🟨
+TD6 📋> 🟨🟨🟨🟩🟨
+TD6 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD6 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD6 📋> 🟩🟩🟩🟩🟩
+TD6 📋> ␅
+TD10 ␆🟨🟨🟨🟩🟩
+TD4 📋> 🟨🟨🟨🟩🟩
+TD7 📋> ␅
+TD13 ␆
+TD7 📋> 
+TD6 📋> ␅
+TD13 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD7 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD7 📋> ␅
+TD95423 ␆#squareword #squareword1780
+TD110 📋> #squareword #squareword1780
+TD11 📋> ␅
+TD178501 ␄
+TD269 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1780: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1780"}
+TD1211 result: "squareword.org 1780: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1780"
+TD225 📆 2026-12-16 ? ␅
+TD150554 ␆
+TD106 📆 2026-12-16 ? 
