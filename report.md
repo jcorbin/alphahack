@@ -1,6 +1,6 @@
 # 2026-12-19
 
-- 🔗 spaceword.org 🧩 2026-12-18 🏗️ score 2160 current ranking 78/140 ⏱️ 0:03:30.089882
+- 🔗 spaceword.org 🧩 2026-12-18 🏗️ score 2168 current ranking 58/145 ⏱️ 0:09:19.352321
 
 ## WIP
 
@@ -236,20 +236,21 @@
   ```
 
 
-# [spaceword.org](spaceword.org) 🧩 2026-12-18 🏗️ score 2160 current ranking 78/140 ⏱️ 0:03:30.089882
+# [spaceword.org](spaceword.org) 🧩 2026-12-18 🏗️ score 2168 current ranking 58/145 ⏱️ 0:09:19.352321
 
-📜 1 sessions
+📜 2 sessions
 - tiles: 21/21
-- score: 2160 bonus: +60
-- rank: 78/140
+- score: 2168 bonus: +68
+- rank: 58/145
 
       _ _ _ _ _ _ _ _ _ _   
+      _ _ _ B I Z _ _ _ _   
+      _ _ _ _ _ O F _ _ _   
+      _ _ _ _ _ N E _ _ _   
+      _ _ _ _ V U M _ _ _   
+      _ _ _ _ _ L I _ _ _   
+      _ _ _ W E A N _ _ _   
+      _ _ _ _ _ _ I _ _ _   
+      _ _ _ S I R E _ _ _   
       _ _ _ _ _ _ _ _ _ _   
-      _ _ _ _ _ _ _ _ _ _   
-      _ _ W _ Z _ F A _ _   
-      _ N O B E L I U M _   
-      _ _ V I N I E R _ _   
-      _ _ E _ _ _ _ I _ _   
-      _ _ _ _ _ _ _ S _ _   
-      _ _ _ _ _ _ _ _ _ _   
-      _ _ _ _ _ _ _ _ _ _   
+
