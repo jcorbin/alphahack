@@ -1,0 +1,244 @@
+T103.35392924300686 now: 2026-12-18T09:10:20EST
+TD73 site: squareword.org
+TD15 wordlist: nwl2023.txt
+TD19  ...␅
+TD299405 ␆
+TD97  ...
+TD81 🧩  ? ␅
+TD5388592 ␆#1782
+TD101 🧩  ? #1782
+TD240 puzzle_id: #1782
+TD303 > ␅
+TD914593 ␆*
+TD108 > *
+TD176367 try? ␅
+TD710353 ␆1
+TD110 try? 1
+TD364 questioning: ["dares", "#5"]
+TD259 #1 <IndexError>  📋 "dares" ? ␅
+TD4506793 ␆_A_E_ ~ D
+TD82 #1 <IndexError>  📋 "dares" ? _A_E_ ~ D
+TD544 attempt 0 DARES m Y n Y n
+TD59 #2 <IndexError>  📋 "dares" ? ␅
+TD2457813 ␆_____ ~ DAE
+TD112 #2 <IndexError>  📋 "dares" ? _____ ~ DAE
+TD308 attempt 1 DARES m m n m n
+TD143 #3 <IndexError>  📋 "dares" ? ␅
+TD3027791 ␆_A___ ~ RE
+TD112 #3 <IndexError>  📋 "dares" ? _A___ ~ RE
+TD289 attempt 2 DARES n Y m m n
+TD126 #4 <IndexError>  📋 "dares" ? ␅
+TD2462159 ␆___E_ ~ DES
+TD108 #4 <IndexError>  📋 "dares" ? ___E_ ~ DES
+TD302 attempt 3 DARES m n n Y m
+TD170 #5 <IndexError>  📋 "dares" ? ␅
+TD2293821 ␆__R_S ~ DE
+TD108 #5 <IndexError>  📋 "dares" ? __R_S ~ DE
+TD226 attempt 4 DARES m n Y m Y
+TD299 ? ␅
+TD576741 ␆
+TD70 ? 
+TD101 question done
+TD165 > ␅
+TD2112371 ␆* 2
+TD65 > * 2
+TD372017 try? ␅
+TD1733828 ␄
+TD155 <EOF>
+TD359 > ␅
+TD1244960 ␆* 3
+TD116 > * 3
+TD78375 try? ␅
+TD912247 ␄
+TD149 <EOF>
+TD361 > ␅
+TD799689 ␆* 1
+TD87 > * 1
+TD71548 try? ␅
+TD11312850 ␆5
+TD132 try? 5
+TD329 questioning: ["waged", "#1"]
+TD195 #1 _A_E_ ~D -RS  📋 "waged" ? ␅
+TD3588340 ␆_A_ED
+TD109 #1 _A_E_ ~D -RS  📋 "waged" ? _A_ED
+TD273 attempt 0 WAGED n Y n Y Y
+TD183 #2 _____ ~ADE -RS  📋 "waged" ? ␅
+TD1262080 ␆.
+TD75 #2 _____ ~ADE -RS  📋 "waged" ? .
+TD239 attempt 1 WAGED n m n m m
+TD82 #3 _A___ ~ER -DS  📋 "waged" ? ␅
+TD2628555 ␆_A___ ~ REG
+TD88 #3 _A___ ~ER -DS  📋 "waged" ? _A___ ~ REG
+TD188 attempt 2 WAGED n Y m m n
+TD185 #4 ___E_ ~DS -AR  📋 "waged" ? ␅
+TD3118936 ␆___ED ~ ES
+TD95 #4 ___E_ ~DS -AR  📋 "waged" ? ___ED ~ ES
+TD207 attempt 3 WAGED n n n Y Y
+TD116 #5 __R_S ~DE -A  📋 "waged" ? ␅
+TD3993903 ␆__R_S ~ DE
+TD110 #5 __R_S ~DE -A  📋 "waged" ? __R_S ~ DE
+TD219 attempt 4 WAGED n n n m m
+TD209 ? ␅
+TD257002 ␆
+TD366 ? 
+TD364 question done
+TD407 > ␅
+TD435891 ␆*
+TD54 > *
+TD483612 questioning: ["range", "#3"]
+TD146 #1 _A_ED -GRSW  📋 "range" ? ␅
+TD3974862 ␆.
+TD64 #1 _A_ED -GRSW  📋 "range" ? .
+TD140 attempt 0 RANGE n Y n n n
+TD47 #2 _____ ~ADE -GRSW  📋 "range" ? ␅
+TD2436755 ␆____E ~ DA
+TD84 #2 _____ ~ADE -GRSW  📋 "range" ? ____E ~ DA
+TD195 attempt 1 RANGE n m n n Y
+TD113 #3 _A___ ~EGR -DSW  📋 "range" ? ␅
+TD727677 ␆/it
+TD108 #3 _A___ ~EGR -DSW  📋 "range" ? /it
+TD294 attempt 2 RANGE Y Y Y Y Y
+TD106 #4 ___ED ~S -AGRW  📋 "range" ? ␅
+TD4458453 ␆___ED ~ ES
+TD114 #4 ___ED ~S -AGRW  📋 "range" ? ___ED ~ ES
+TD267 attempt 3 RANGE n n n n m
+TD155 #5 __R_S ~DE -AGW  📋 "range" ? ␅
+TD964327 ␆.
+TD129 #5 __R_S ~DE -AGW  📋 "range" ? .
+TD374 attempt 4 RANGE n n n n m
+TD244 ? ␅
+TD183123 ␆
+TD112 ? 
+TD138 question done
+TD301 > ␅
+TD410089 ␆*
+TD91 > *
+TD539095 questioning: ["herds", "#5"]
+TD167 #1 _A_ED -EGNRSW  📋 "herds" ? ␅
+TD3888657 ␆.
+TD130 #1 _A_ED -EGNRSW  📋 "herds" ? .
+TD278 attempt 0 HERDS n n n n n
+TD123 #2 ____E ~AD -GNRSW  📋 "herds" ? ␅
+TD2117542 ␆___DE ~ A
+TD76 #2 ____E ~AD -GNRSW  📋 "herds" ? ___DE ~ A
+TD197 attempt 1 HERDS n n n Y n
+TD108 #4 ___ED ~S -AGNRW  📋 "herds" ? ␅
+TD5617466 ␆___ED ~ ES
+TD90 #4 ___ED ~S -AGNRW  📋 "herds" ? ___ED ~ ES
+TD184 attempt 3 HERDS n m n n m
+TD109 #5 __R_S ~DE -AGNRW  📋 "herds" ? ␅
+TD836081 ␆/it
+TD148 #5 __R_S ~DE -AGNRW  📋 "herds" ? /it
+TD342 attempt 4 HERDS Y Y Y Y Y
+TD392 ? ␅
+TD136841 ␆
+TD86 ? 
+TD91 question done
+TD178 > ␅
+TD379299 ␆*
+TD85 > *
+TD827127 try? ␅
+TD3726880 ␆1
+TD109 try? 1
+TD642 questioning: ["abide", "#2"]
+TD208 #1 _A_ED -DEGHNRSW  📋 "abide" ? ␅
+TD4120983 ␆.
+TD120 #1 _A_ED -DEGHNRSW  📋 "abide" ? .
+TD354 attempt 0 ABIDE n n n n n
+TD126 #2 ___DE ~A -EGHNRSW  📋 "abide" ? ␅
+TD2238367 ␆AB_DE
+TD78 #2 ___DE ~A -EGHNRSW  📋 "abide" ? AB_DE
+TD160 attempt 1 ABIDE Y Y n Y Y
+TD90 #4 ___ED ~S -ADGHNRW  📋 "abide" ? ␅
+TD3218635 ␆___ED ~ ES
+TD108 #4 ___ED ~S -ADGHNRW  📋 "abide" ? ___ED ~ ES
+TD278 attempt 3 ABIDE n n n n m
+TD378 ? ␅
+TD147288 ␆
+TD52 ? 
+TD63 question done
+TD128 > ␅
+TD965400 ␆*
+TD119 > *
+TD1307668 questioning: ["abode", "#2"]
+TD170 #1 _A_ED -ABDEGHINRSW  📋 "abode" ? ␅
+TD4305562 ␆.
+TD79 #1 _A_ED -ABDEGHINRSW  📋 "abode" ? .
+TD234 attempt 0 ABODE n n n n n
+TD91 #2 AB_DE -GHINRSW  📋 "abode" ? ␅
+TD636605 ␆/it
+TD89 #2 AB_DE -GHINRSW  📋 "abode" ? /it
+TD183 attempt 1 ABODE Y Y Y Y Y
+TD67 #4 ___ED ~S -ABDGHINRW  📋 "abode" ? ␅
+TD2719596 ␆___ED ~ ES
+TD89 #4 ___ED ~S -ABDGHINRW  📋 "abode" ? ___ED ~ ES
+TD200 attempt 3 ABODE n n n n m
+TD274 ? ␅
+TD175567 ␆
+TD113 ? 
+TD132 question done
+TD351 > ␅
+TD444791 ␆*
+TD88 > *
+TD1130901 questioning: ["steed", "#4"]
+TD190 #1 _A_ED -ABDEGHINORSW  📋 "steed" ? ␅
+TD5078529 ␆_A_ED ~ T
+TD123 #1 _A_ED -ABDEGHINORSW  📋 "steed" ? _A_ED ~ T
+TD307 attempt 0 STEED n m n Y Y
+TD192 #4 ___ED ~S -ABDGHINORW  📋 "steed" ? ␅
+TD1016786 ␆/it
+TD112 #4 ___ED ~S -ABDGHINORW  📋 "steed" ? /it
+TD306 attempt 3 STEED Y Y Y Y Y
+TD185 ? ␅
+TD232351 ␆
+TD148 ? 
+TD131 question done
+TD320 > ␅
+TD499348 ␆*
+TD124 > *
+TD783578 questioning: ["mated", "#1"]
+TD174 #1 _A_ED ~T -ABGHINORSW  📋 "mated" ? ␅
+TD2660371 ␆/it
+TD63 #1 _A_ED ~T -ABGHINORSW  📋 "mated" ? /it
+TD161 attempt 0 MATED Y Y Y Y Y
+TD270 ? ␅
+TD222496 ␆
+TD313 ? 
+TD116 question done
+TD21333 📋> ␅
+TD6172846 ␆squareword.org 1782: 8 guesses
+TD55 📋> squareword.org 1782: 8 guesses
+TD5 📋> ␅
+TD20 ␆
+TD2 📋> 
+TD2 📋> ␅
+TD7 ␆🟨🟩🟨🟩🟩
+TD3 📋> 🟨🟩🟨🟩🟩
+TD2 📋> ␅
+TD5 ␆🟩🟩🟨🟩🟩
+TD2 📋> 🟩🟩🟨🟩🟩
+TD2 📋> ␅
+TD5 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD5 ␆🟨🟨🟨🟩🟩
+TD3 📋> 🟨🟨🟨🟩🟩
+TD2 📋> ␅
+TD6 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD3 ␆
+TD2 📋> 
+TD1 📋> ␅
+TD4 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD69292 ␆#squareword #squareword1782
+TD66 📋> #squareword #squareword1782
+TD6 📋> ␅
+TD158601 ␄
+TD101 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1782: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1782"}
+TD373 result: "squareword.org 1782: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1782"
+TD51 📆 2026-12-18 ? ␅
+TD187836 ␆
+TD59 📆 2026-12-18 ? 
