@@ -1,0 +1,105 @@
+T152.83250154199777 now: 2026-12-18T08:56:54EST
+TD165 site: alphaguess.com
+TD141875 loaded 196500 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (104 words excluded) asof 8108a01de192725e45a0986bf245394226c4e10e
+TD99  ...␅
+TD128695 ␆
+TD187  ...
+TD202 [0 : 98136 : 196500] mac? ␅
+TD5944935 ␆
+TD129 [0 : 98136 : 196500] mac? 
+TD155 [0 : 98136 : 196500] mac? ␅
+TD1982434 ␆a
+TD56 [0 : 98136 : 196500] mac? a
+TD57 progress: 1 98136 mac
+TD54 [98137 : 147296 : 196500] rho? ␅
+TD1881753 ␆a
+TD112 [98137 : 147296 : 196500] rho? a
+TD119 progress: 1 147296 rho
+TD116 [147297 : 171895 : 196500] tag? ␅
+TD1520253 ␆b
+TD111 [147297 : 171895 : 196500] tag? b
+TD118 progress: -1 171895 tag
+TD198 [147297 : 159578 : 171895] slug? ␅
+TD1555312 ␆a
+TD84 [147297 : 159578 : 171895] slug? a
+TD103 progress: 1 159578 slug
+TD242 [159579 : 165737 : 171895] stipe? ␅
+TD1748844 ␆b
+TD86 [159579 : 165737 : 171895] stipe? b
+TD81 progress: -1 165737 stipe
+TD203 [159579 : 162657 : 165737] speel? ␅
+TD3383694 ␆b
+TD111 [159579 : 162657 : 165737] speel? b
+TD131 progress: -1 162657 speel
+TD117 [159579 : 161106 : 162657] sole? ␅
+TD1472662 ␆a
+TD395 [159579 : 161106 : 162657] sole? a
+TD233 progress: 1 161106 sole
+TD214 [161107 : 161799 : 162657] sou? ␅
+TD1536152 ␆b
+TD111 [161107 : 161799 : 162657] sou? b
+TD126 progress: -1 161799 sou
+TD117 [161107 : 161442 : 161799] son? ␅
+TD1503262 ␆b
+TD94 [161107 : 161442 : 161799] son? b
+TD101 progress: -1 161442 son
+TD86 [161107 : 161269 : 161442] solo? ␅
+TD1381619 ␆a
+TD52 [161107 : 161269 : 161442] solo? a
+TD54 progress: 1 161269 solo
+TD57 [161270 : 161340 : 161442] soma? ␅
+TD1425872 ␆a
+TD113 [161270 : 161340 : 161442] soma? a
+TD87 progress: 1 161340 soma
+TD77 [161341 : 161380 : 161442] some? ␅
+TD1579296 ␆a
+TD120 [161341 : 161380 : 161442] some? a
+TD156 progress: 1 161380 some
+TD165 [161381 : 161411 : 161442] somewhither? ␅
+TD1474374 ␆b
+TD83 [161381 : 161411 : 161442] somewhither? b
+TD81 progress: -1 161411 somewhither
+TD105 [161381 : 161394 : 161411] somerset? ␅
+TD1684901 ␆b
+TD88 [161381 : 161394 : 161411] somerset? b
+TD88 progress: -1 161394 somerset
+TD177 [161381 : 161387 : 161394] someones? ␅
+TD1518036 ␆a
+TD108 [161381 : 161387 : 161394] someones? a
+TD112 progress: 1 161387 someones
+TD166 [161388 : 161390 : 161394] somersault? ␅
+TD1504347 ␆b
+TD110 [161388 : 161390 : 161394] somersault? b
+TD155 progress: -1 161390 somersault
+TD316 [161388 : 161389 : 161390] someplaces? ␅
+TD1565788 ␆b
+TD154 [161388 : 161389 : 161390] someplaces? b
+TD123 progress: -1 161389 someplaces
+TD202 [161388 : 161388 : 161389] someplace? ␅
+TD2763124 ␆it
+TD82 [161388 : 161388 : 161389] someplace? it
+TD84 progress: 0 161388 someplace
+TD16 [161388 : 161388 : 161389] <Done>.
+TD66 📋> ␅
+TD3021024 ␆🧩 Puzzle #1243
+TD111 📋> 🧩 Puzzle #1243
+TD14 📋> ␅
+TD47 ␆🤔 18 guesses
+TD7 📋> 🤔 18 guesses
+TD6 📋> ␅
+TD13 ␆⏱️ 28s
+TD6 📋> ⏱️ 28s
+TD5 📋> ␅
+TD81755 ␆🔗 alphaguess.com/1243
+TD73 📋> 🔗 alphaguess.com/1243
+TD11 📋> ␅
+TD155427 ␄
+TD146 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1243\n\ud83e\udd14 18 guesses\n\u23f1\ufe0f 28s\n\ud83d\udd17 alphaguess.com/1243"}
+TD84 result: "\ud83e\udde9 Puzzle #1243\n\ud83e\udd14 18 guesses\n\u23f1\ufe0f 28s\n\ud83d\udd17 alphaguess.com/1243"
+TD8 result puzzle: 1243
+TD3 result guesses: 18
+TD2 result time: 28s
+TD2 result link: alphaguess.com/1243
+TD71 📆 2026-12-18 ? ␅
+TD245618 ␆
+TD100 📆 2026-12-18 ? 
