@@ -1,0 +1,197 @@
+T772.9726140830026 now: 2026-12-19T09:22:36EST
+TD120 site: dontwordle.com
+TD18 wordlist: nwl2023.txt
+TD38  ...␅
+TD498510 ␆
+TD115  ...
+TD124 1> ␅
+TD12172437 ␆* -bot 10
+TD116 1> * -bot 10
+TD330375 ? ␅
+TD2352786 ␆1
+TD74 ? 1
+TD211 📋 "arose" ? ␅
+TD6915306 ␆nMnMM
+TD131 📋 "arose" ? nMnMM
+TD735 tried: AROSE n m n m m
+TD246 2> ␅
+TD2196355 ␆undo
+TD108 2> undo
+TD158 undo
+TD154 1> ␅
+TD2260664 ␆*
+TD122 1> *
+TD205205 ? ␅
+TD1069082 ␆1
+TD101 ? 1
+TD271 📋 "mimic" ? ␅
+TD3433412 ␆Mnnnn
+TD106 📋 "mimic" ? Mnnnn
+TD223 tried: MIMIC m n n n n
+TD241 2> ␅
+TD767519 ␆undo
+TD83 2> undo
+TD134 undo
+TD139 1> ␅
+TD3192449 ␆*
+TD125 1> *
+TD192905 ? ␅
+TD698193 ␆1
+TD95 ? 1
+TD242 📋 "kayak" ? ␅
+TD3522088 ␆nnnnn
+TD146 📋 "kayak" ? nnnnn
+TD593 tried: KAYAK n n n n n
+TD388 2> ␅
+TD553380 ␆*
+TD107 2> *
+TD175279 ? ␅
+TD841990 ␆1
+TD155 ? 1
+TD262 📋 "widow" ? ␅
+TD3466331 ␆nnnnn
+TD112 📋 "widow" ? nnnnn
+TD234 tried: WIDOW n n n n n
+TD251 3> ␅
+TD446291 ␆*
+TD132 3> *
+TD174871 ? ␅
+TD899045 ␆1
+TD75 ? 1
+TD184 📋 "phpht" ? ␅
+TD3799851 ␆Mnnnn
+TD77 📋 "phpht" ? Mnnnn
+TD173 tried: PHPHT m n n n n
+TD165 4> ␅
+TD817858 ␆undo
+TD103 4> undo
+TD147 undo
+TD229 3> ␅
+TD3165139 ␆*
+TD78 3> *
+TD193408 ? ␅
+TD5946781 ␆nnnnn
+TD131 ? nnnnn
+TD548 ? ␅
+TD1873550 ␆1
+TD112 ? 1
+TD253 📋 "butut" ? ␅
+TD1819528 ␆nnnnn
+TD110 📋 "butut" ? nnnnn
+TD219 tried: BUTUT n n n n n
+TD192 4> ␅
+TD2370208 ␆*
+TD107 4> *
+TD341365 📋 "grrrl" ? ␅
+TD6419262 ␆nnnYn
+TD108 📋 "grrrl" ? nnnYn
+TD227 tried: GRRRL n n n Y n
+TD247 5> ␅
+TD454403 ␆*
+TD331 5> *
+TD341453 ? ␅
+TD1159452 ␆1
+TD109 ? 1
+TD262 📋 "jeers" ? ␅
+TD4417088 ␆nnYYM
+TD121 📋 "jeers" ? nnYYM
+TD258 tried: JEERS n n Y Y m
+TD193 6> ␅
+TD3859706 ␆undo
+TD75 6> undo
+TD109 undo
+TD318 5> ␅
+TD3538046 ␆undo
+TD108 5> undo
+TD149 undo
+TD331 4> ␅
+TD2416623 ␆*
+TD80 4> *
+TD366932 📋 "grrrl" ? ␅
+TD469534 ␄
+TD147 <EOF>
+TD204 4> ␅
+TD1209190 ␆* -sans
+TD80 4> * -sans
+TD182727 ? ␅
+TD12846925 ␆2
+TD89 ? 2
+TD186 📋 "jeeze" ? ␅
+TD4788821 ␆nnYnn
+TD122 📋 "jeeze" ? nnYnn
+TD245 tried: JEEZE n n Y n n
+TD245 5> ␅
+TD1130048 ␆*
+TD106 5> *
+TD335079 📋 "cheep" ? ␅
+TD4913218 ␄
+TD158 <EOF>
+TD317 5> ␅
+TD2160301 ␆* -sans
+TD75 5> * -sans
+TD190330 ? ␅
+TD6532799 ␆8
+TD108 ? 8
+TD242 📋 "chess" ? ␅
+TD4310689 ␆nnYMn
+TD113 📋 "chess" ? nnYMn
+TD215 tried: CHESS n n Y m n
+TD323 6> ␅
+TD1255350 ␆*
+TD84 6> *
+TD170573 📋 "snell" ? ␅
+TD4991211 ␆YnYnn
+TD101 📋 "snell" ? YnYnn
+TD197 tried: SNELL Y n Y n n
+TD227 📋> ␅
+TD5019280 ␆Don't Wordle 1670 - SURVIVED
+TD108 📋> Don't Wordle 1670 - SURVIVED
+TD13 📋> ␅
+TD45 ␆Hooray! I didn't Wordle today! I didn't even use a hint!
+TD8 📋> Hooray! I didn't Wordle today! I didn't even use a hint!
+TD7 📋> ␅
+TD14 ␆⬜⬜⬜⬜⬜5564
+TD5 📋> ⬜⬜⬜⬜⬜5564
+TD5 📋> ␅
+TD9 ␆⬜⬜⬜⬜⬜1210
+TD4 📋> ⬜⬜⬜⬜⬜1210
+TD6 📋> ␅
+TD9 ␆⬜⬜⬜⬜⬜321
+TD4 📋> ⬜⬜⬜⬜⬜321
+TD4 📋> ␅
+TD10 ␆⬜⬜🟩⬜⬜26
+TD4 📋> ⬜⬜🟩⬜⬜26
+TD4 📋> ␅
+TD8 ␆⬜⬜🟩🟨⬜4
+TD4 📋> ⬜⬜🟩🟨⬜4
+TD4 📋> ␅
+TD10 ␆🟩⬜🟩⬜⬜1
+TD5 📋> 🟩⬜🟩⬜⬜1
+TD5 📋> ␅
+TD8 ␆Undos used: 5
+TD9 📋> Undos used: 5
+TD8 📋> ␅
+TD8 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD10 ␆  1 words remaining
+TD10 📋>   1 words remaining
+TD4 📋> ␅
+TD8 ␆x 8 unused letters
+TD6 📋> x 8 unused letters
+TD4 📋> ␅
+TD8 ␆= 8 total score
+TD8 📋> = 8 total score
+TD4 📋> ␅
+TD8 ␆
+TD5 📋> 
+TD4 📋> ␅
+TD234554 ␆https://dontwordle.com
+TD111 📋> https://dontwordle.com
+TD12 📋> ␅
+TD188794 ␄
+TD167 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Don't Wordle 1670 - SURVIVED\nHooray! I didn't Wordle today! I didn't even use a hint!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5564\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1210\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c321\n\u2b1c\u2b1c\ud83d\udfe9\u2b1c\u2b1c26\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe8\u2b1c4\n\ud83d\udfe9\u2b1c\ud83d\udfe9\u2b1c\u2b1c1\nUndos used: 5\n\n  1 words remaining\nx 8 unused letters\n= 8 total score\n\nhttps://dontwordle.com"}
+TD1461 result: "Don't Wordle 1670 - SURVIVED\nHooray! I didn't Wordle today! I didn't even use a hint!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5564\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1210\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c321\n\u2b1c\u2b1c\ud83d\udfe9\u2b1c\u2b1c26\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe8\u2b1c4\n\ud83d\udfe9\u2b1c\ud83d\udfe9\u2b1c\u2b1c1\nUndos used: 5\n\n  1 words remaining\nx 8 unused letters\n= 8 total score\n\nhttps://dontwordle.com"
+TD96 📆 2026-12-19 ? ␅
+TD383220 ␆
+TD117 📆 2026-12-19 ? 
