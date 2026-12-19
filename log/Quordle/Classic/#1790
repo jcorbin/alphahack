@@ -1,0 +1,149 @@
+T1580.4445822489943 now: 2026-12-19T09:36:03EST
+TD179 site: https://www.merriam-webster.com/games/quordle/#/
+TD29 wordlist: nwl2023.txt
+TD10 num_words: 4
+TD164  ...␅
+TD401715 ␆
+TD148  ...
+TD734023 > ␅
+TD9366391 ␆*
+TD84 > *
+TD84378 ? ␅
+TD606659 ␆1
+TD352 ? 1
+TD519 questioning: steal
+TD296 Classic #1 _____? ␅
+TD3433489 ␆nnMnn
+TD106 Classic #1 _____? nnMnn
+TD466 attempt: 0 STEAL n n m n n
+TD116 Classic #2 _____? ␅
+TD1331797 ␆nMMMn
+TD95 Classic #2 _____? nMMMn
+TD264 attempt: 1 STEAL n m m m n
+TD109 Classic #3 _____? ␅
+TD2082172 ␆YnnMn
+TD129 Classic #3 _____? YnnMn
+TD308 attempt: 2 STEAL Y n n m n
+TD125 Classic #4 _____? ␅
+TD1323739 ␆nnMnn
+TD122 Classic #4 _____? nnMnn
+TD249 attempt: 3 STEAL n n m n n
+TD825617 > ␅
+TD975868 ␆*
+TD116 > *
+TD8549 ? ␅
+TD1053472 ␆1
+TD116 ? 1
+TD197 questioning: redon
+TD186 Classic #1 _____ ~E -ALST? ␅
+TD2584307 ␆nMMnn
+TD79 Classic #1 _____ ~E -ALST? nMMnn
+TD193 attempt: 0 REDON n m m n n
+TD106 Classic #2 _____ ~AET -LS? ␅
+TD1509757 ␆nMYnn
+TD127 Classic #2 _____ ~AET -LS? nMYnn
+TD297 attempt: 1 REDON n m Y n n
+TD142 Classic #3 S____ ~A -ELT? ␅
+TD1780191 ␆nnnnM
+TD127 Classic #3 S____ ~A -ELT? nnnnM
+TD283 attempt: 2 REDON n n n n m
+TD133 Classic #4 _____ ~E -ALST? ␅
+TD1918404 ␆MMMnn
+TD95 Classic #4 _____ ~E -ALST? MMMnn
+TD237 attempt: 3 REDON m m m n n
+TD822460 > ␅
+TD873712 ␆*
+TD93 > *
+TD415 questioning: cadet
+TD149 Classic #1 _____ ~DE -ALNORST? ␅
+TD4779563 ␆MnMYn
+TD106 Classic #1 _____ ~DE -ALNORST? MnMYn
+TD252 attempt: 0 CADET m n m Y n
+TD123 Classic #2 __D__ ~AET -LNORS? ␅
+TD2278492 ␆YYYYY
+TD86 Classic #2 __D__ ~AET -LNORS? YYYYY
+TD238 attempt: 1 CADET Y Y Y Y Y
+TD127 Classic #3 S____ ~AN -DELORT? ␅
+TD1832031 ␆MMnnn
+TD91 Classic #3 S____ ~AN -DELORT? MMnnn
+TD235 attempt: 2 CADET m m n n n
+TD125 Classic #4 _____ ~DER -ALNOST? ␅
+TD1375720 ␆nnMYn
+TD94 Classic #4 _____ ~DER -ALNOST? nnMYn
+TD236 attempt: 3 CADET n n m Y n
+TD560105 > ␅
+TD770200 ␆*
+TD77 > *
+TD436 ? ␅
+TD1458281 ␆1
+TD77 ? 1
+TD197 questioning: snack
+TD175 Classic #1 ___E_ ~CD -ALNORST? ␅
+TD3106996 ␆nnnMn
+TD94 Classic #1 ___E_ ~CD -ALNORST? nnnMn
+TD231 attempt: 0 SNACK n n n m n
+TD124 Classic #3 S____ ~ACN -DELORT? ␅
+TD1523149 ␆YYYYY
+TD138 Classic #3 S____ ~ACN -DELORT? YYYYY
+TD356 attempt: 2 SNACK Y Y Y Y Y
+TD147 Classic #4 ___E_ ~DR -ACLNOST? ␅
+TD1180591 ␆nnnnn
+TD100 Classic #4 ___E_ ~DR -ACLNOST? nnnnn
+TD237 attempt: 3 SNACK n n n n n
+TD349306 > ␅
+TD794022 ␆*
+TD104 > *
+TD1129 ? ␅
+TD1767584 ␆1
+TD103 ? 1
+TD183 questioning: mired
+TD203 Classic #1 ___E_ ~CD -AKLNORST? ␅
+TD3615682 ␆nYnYM
+TD128 Classic #1 ___E_ ~CD -AKLNORST? nYnYM
+TD298 attempt: 0 MIRED n Y n Y m
+TD144 Classic #4 ___E_ ~DR -ACKLNOST? ␅
+TD2409130 ␆nMMYM
+TD93 Classic #4 ___E_ ~DR -ACKLNOST? nMMYM
+TD235 attempt: 3 MIRED n m m Y m
+TD364715 > ␅
+TD693529 ␆*
+TD92 > *
+TD310 questioning: dicey
+TD130 Classic #1 _I_E_ ~CD -AKLMNORST? ␅
+TD2872480 ␆YYYYY
+TD109 Classic #1 _I_E_ ~CD -AKLMNORST? YYYYY
+TD174 attempt: 0 DICEY Y Y Y Y Y
+TD97 Classic #4 ___E_ ~DIR -ACKLMNOST? ␅
+TD2509110 ␆YMnYn
+TD111 Classic #4 ___E_ ~DIR -ACKLMNOST? YMnYn
+TD262 attempt: 3 DICEY Y m n Y n
+TD172897 > ␅
+TD696464 ␆*
+TD75 > *
+TD301 questioning: drier
+TD119 Classic #4 D__E_ ~IR -ACKLMNOSTY? ␅
+TD3462891 ␆YYYYY
+TD141 Classic #4 D__E_ ~IR -ACKLMNOSTY? YYYYY
+TD260 attempt: 3 DRIER Y Y Y Y Y
+TD112 📋> ␅
+TD5322011 ␆🙂 Daily Quordle 1790
+TD91 📋> 🙂 Daily Quordle 1790
+TD13 📋> ␅
+TD45 ␆6️⃣3️⃣
+TD9 📋> 6️⃣3️⃣
+TD7 📋> ␅
+TD15 ␆4️⃣7️⃣
+TD6 📋> 4️⃣7️⃣
+TD6 📋> ␅
+TD13 ␆m-w.com/games/quordle/
+TD6 📋> m-w.com/games/quordle/
+TD6 📋> ␅
+TD115007 ␆
+TD86 📋> 
+TD14 📋> ␅
+TD153129 ␄
+TD164 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1790\n6\ufe0f\u20e33\ufe0f\u20e3\n4\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD2143 result: "\ud83d\ude42 Daily Quordle 1790\n6\ufe0f\u20e33\ufe0f\u20e3\n4\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD104 📆 2026-12-19 ? ␅
+TD425757 ␆
+TD108 📆 2026-12-19 ? 
