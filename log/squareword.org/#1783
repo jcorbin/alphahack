@@ -1,0 +1,230 @@
+T2091.5522976549983 now: 2026-12-19T09:44:34EST
+TD157 site: squareword.org
+TD41 wordlist: nwl2023.txt
+TD85  ...␅
+TD490994 ␆
+TD116  ...
+TD82 🧩  ? ␅
+TD7366952 ␆#1783
+TD111 🧩  ? #1783
+TD299 puzzle_id: #1783
+TD292 > ␅
+TD1937949 ␆*
+TD115 > *
+TD470158 try? ␅
+TD538381 ␆1
+TD90 try? 1
+TD244 questioning: ["roset", "#5"]
+TD260 #1 <IndexError>  📋 "roset" ? ␅
+TD5369890 ␆_____ ~ SE
+TD98 #1 <IndexError>  📋 "roset" ? _____ ~ SE
+TD783 attempt 0 ROSET n n m m n
+TD269 #2 <IndexError>  📋 "roset" ? ␅
+TD2113308 ␆____T ~ R
+TD94 #2 <IndexError>  📋 "roset" ? ____T ~ R
+TD234 attempt 1 ROSET m n n n Y
+TD139 #3 <IndexError>  📋 "roset" ? ␅
+TD2656568 ␆__S__ ~ OS
+TD119 #3 <IndexError>  📋 "roset" ? __S__ ~ OS
+TD260 attempt 2 ROSET n m Y n n
+TD126 #4 <IndexError>  📋 "roset" ? ␅
+TD2370441 ␆___E_ ~ RST
+TD127 #4 <IndexError>  📋 "roset" ? ___E_ ~ RST
+TD261 attempt 3 ROSET m n m Y m
+TD154 #5 <IndexError>  📋 "roset" ? ␅
+TD3835677 ␆__S__ ET
+TD87 #5 <IndexError>  📋 "roset" ? __S__ ET
+TD254 attempt 4 ROSET n n Y n n
+TD392 ? ␅
+TD550817 ␆
+TD78 ? 
+TD115 question done
+TD262 > ␅
+TD1655010 ␆* 1
+TD106 > * 1
+TD738720 try? ␅
+TD2210857 ␆1
+TD113 try? 1
+TD353 questioning: ["spale", "#1"]
+TD353 #1 _____ ~ES -ORT  📋 "spale" ? ␅
+TD4859087 ␆S____ ~ SE
+TD95 #1 _____ ~ES -ORT  📋 "spale" ? S____ ~ SE
+TD314 attempt 0 SPALE Y n n n m
+TD182 #2 ____T ~R -EOS  📋 "spale" ? ␅
+TD4296414 ␆____T ~ RP
+TD94 #2 ____T ~R -EOS  📋 "spale" ? ____T ~ RP
+TD317 attempt 1 SPALE n m n n n
+TD169 #3 __S__ ~O -ERT  📋 "spale" ? ␅
+TD3963272 ␆__S__ ~ OSAL
+TD98 #3 __S__ ~O -ERT  📋 "spale" ? __S__ ~ OSAL
+TD263 attempt 2 SPALE m n m m n
+TD203 #4 ___E_ ~RST -O  📋 "spale" ? ␅
+TD9001309 ␆___E_ ~ RSTA
+TD131 #4 ___E_ ~RST -O  📋 "spale" ? ___E_ ~ RSTA
+TD323 attempt 3 SPALE m n m n n
+TD412 #5 __S__ -EORT  📋 "spale" ? ␅
+TD6281439 ␆__S__ ~ ET
+TD104 #5 __S__ -EORT  📋 "spale" ? __S__ ~ ET
+TD331 attempt 4 SPALE n n n n m
+TD451 ? ␅
+TD27687359 ␆
+TD120 ? 
+TD146 question done
+TD289 > ␅
+TD990370 ␆*
+TD116 > *
+TD1061901 questioning: ["lasso", "#3"]
+TD321 #1 S____ ~E -ALOPRT  📋 "lasso" ? ␅
+TD7984341 ␆S____ ~ SE
+TD106 #1 S____ ~E -ALOPRT  📋 "lasso" ? S____ ~ SE
+TD267 attempt 0 LASSO n n m m n
+TD157 #2 ____T ~PR -AELOS  📋 "lasso" ? ␅
+TD1209476 ␆.
+TD105 #2 ____T ~PR -AELOS  📋 "lasso" ? .
+TD294 attempt 1 LASSO n n n n n
+TD109 #3 __S__ ~ALO -EPRT  📋 "lasso" ? ␅
+TD718920 ␆/it
+TD136 #3 __S__ ~ALO -EPRT  📋 "lasso" ? /it
+TD316 attempt 2 LASSO Y Y Y Y Y
+TD133 #4 ___E_ ~ARST -ELOP  📋 "lasso" ? ␅
+TD2932194 ␆.
+TD76 #4 ___E_ ~ARST -ELOP  📋 "lasso" ? .
+TD224 attempt 3 LASSO n m m m n
+TD82 #5 __S__ ~E -AELOPRST  📋 "lasso" ? ␅
+TD3402048 ␆__S__ ~ ET
+TD103 #5 __S__ ~E -AELOPRST  📋 "lasso" ? __S__ ~ ET
+TD253 attempt 4 LASSO n n Y n n
+TD339 ? ␅
+TD324491 ␆
+TD105 ? 
+TD122 question done
+TD329 > ␅
+TD11498749 ␆*
+TD75 > *
+TD1014321 questioning: ["print", "#2"]
+TD328 #1 S____ ~E -ALOPRT  📋 "print" ? ␅
+TD5342777 ␆S____ ~ SEI
+TD106 #1 S____ ~E -ALOPRT  📋 "print" ? S____ ~ SEI
+TD259 attempt 0 PRINT n n m n n
+TD148 #2 ____T ~PR -AELOS  📋 "print" ? ␅
+TD1132245 ␆/it
+TD82 #2 ____T ~PR -AELOS  📋 "print" ? /it
+TD227 attempt 1 PRINT Y Y Y Y Y
+TD91 #4 ___E_ ~ARST -ELOP  📋 "print" ? ␅
+TD1937311 ␆.
+TD78 #4 ___E_ ~ARST -ELOP  📋 "print" ? .
+TD305 attempt 3 PRINT n m n n m
+TD109 #5 __S__ ~E -AELOPRT  📋 "print" ? ␅
+TD2447177 ␆__S__ ~ ET
+TD77 #5 __S__ ~E -AELOPRT  📋 "print" ? __S__ ~ ET
+TD208 attempt 4 PRINT n n n n m
+TD322 ? ␅
+TD341846 ␆
+TD104 ? 
+TD181 question done
+TD364 > ␅
+TD502149 ␆*
+TD107 > *
+TD986616 questioning: ["semis", "#1"]
+TD364 #1 S____ ~EI -ALNOPRT  📋 "semis" ? ␅
+TD4030015 ␆/it
+TD77 #1 S____ ~EI -ALNOPRT  📋 "semis" ? /it
+TD228 attempt 0 SEMIS Y Y Y Y Y
+TD90 #4 ___E_ ~ARST -EILNOP  📋 "semis" ? ␅
+TD2610345 ␆.
+TD133 #4 ___E_ ~ARST -EILNOP  📋 "semis" ? .
+TD367 attempt 3 SEMIS m n n n m
+TD131 #5 __S__ ~ET -AEILNOPRT  📋 "semis" ? ␅
+TD3325426 ␆_ES__ ~ T
+TD131 #5 __S__ ~ET -AEILNOPRT  📋 "semis" ? _ES__ ~ T
+TD377 attempt 4 SEMIS n Y n n n
+TD471 ? ␅
+TD359654 ␆
+TD133 ? 
+TD164 question done
+TD422 > ␅
+TD475310 ␆*
+TD140 > *
+TD1795999 questioning: ["aster", "#4"]
+TD316 #4 ___E_ ~ARST -EILMNOP  📋 "aster" ? ␅
+TD2778434 ␆/it
+TD131 #4 ___E_ ~ARST -EILMNOP  📋 "aster" ? /it
+TD339 attempt 3 ASTER Y Y Y Y Y
+TD141 #5 _ES__ ~T -AILMNOPRST  📋 "aster" ? ␅
+TD2417198 ␆_ES__ ~ T
+TD99 #5 _ES__ ~T -AILMNOPRST  📋 "aster" ? _ES__ ~ T
+TD272 attempt 4 ASTER n n m n n
+TD497 ? ␅
+TD223486 ␆
+TD82 ? 
+TD100 question done
+TD281 > ␅
+TD400175 ␆*
+TD118 > *
+TD661865 > ␅
+TD1318654 ␆*
+TD107 > *
+TD664291 > ␅
+TD7589138 ␆
+TD110 > 
+TD467 > ␅
+TD174753 ␆
+TD122 > 
+TD695 > ␅
+TD2013841 ␆/help
+TD114 > /help
+TD643 > ␅
+TD2007211 ␆/man
+TD116 > /man
+TD414 > ␅
+TD1504498 ␆/man 5
+TD85 > /man 5
+TD520 > ␅
+TD4497283 ␆/man 5 _ES__ ~T
+TD109 > /man 5 _ES__ ~T
+TD677317 questioning: ["TESTY", "#5"]
+TD392 #5 _ES__ ~T -AEILMNOPRST  📋 "TESTY" ? ␅
+TD3118573 ␆/it
+TD110 #5 _ES__ ~T -AEILMNOPRST  📋 "TESTY" ? /it
+TD356 attempt 4 TESTY Y Y Y Y Y
+TD481 ? ␅
+TD281379 ␆
+TD121 ? 
+TD135 question done
+TD43327 📋> ␅
+TD8314421 ␆squareword.org 1783: 7 guesses
+TD111 📋> squareword.org 1783: 7 guesses
+TD13 📋> ␅
+TD42 ␆
+TD6 📋> 
+TD5 📋> ␅
+TD15 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD10 ␆🟨🟨🟨🟩🟨
+TD3 📋> 🟨🟨🟨🟩🟨
+TD14 📋> ␅
+TD10 ␆🟨🟩🟩🟨🟨
+TD4 📋> 🟨🟩🟩🟨🟨
+TD4 📋> ␅
+TD10 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD13 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> ␅
+TD76642 ␆#squareword #squareword1783
+TD79 📋> #squareword #squareword1783
+TD11 📋> ␅
+TD568244 ␄
+TD200 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1783: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1783"}
+TD1068 result: "squareword.org 1783: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1783"
+TD106 📆 2026-12-19 ? ␅
+TD363888 ␆
+TD124 📆 2026-12-19 ? 
