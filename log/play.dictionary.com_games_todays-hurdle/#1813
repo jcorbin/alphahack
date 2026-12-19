@@ -1,0 +1,326 @@
+T1152.757874995994 now: 2026-12-19T09:28:55EST
+TD127 site: https://play.dictionary.com/games/todays-hurdle
+TD19 wordlist: nwl2023.txt
+TD50  ...␅
+TD2767586 ␆
+TD78  ...
+TD111 1.1> ␅
+TD159193 ␆
+TD127 1.1> 
+TD179 1.1> ␅
+TD12954356 ␆
+TD155 1.1> 
+TD662 1.1> ␅
+TD1941287 ␆*
+TD158 1.1> *
+TD393064 1.1 ? ␅
+TD1134126 ␆1
+TD107 1.1 ? 1
+TD257 1.1 📋 "nares" ? ␅
+TD4636285 ␆nnYMM
+TD108 1.1 📋 "nares" ? nnYMM
+TD297 tried: NARES n n Y m m
+TD664 1.2> ␅
+TD675937 ␆*
+TD123 1.2> *
+TD196359 1.2 ? ␅
+TD931831 ␆1
+TD128 1.2 ? 1
+TD314 1.2 📋 "verso" ? ␅
+TD4479790 ␆nMYYn
+TD231 1.2 📋 "verso" ? nMYYn
+TD262 tried: VERSO n m Y Y n
+TD445 1.3> ␅
+TD526949 ␆*
+TD104 1.3> *
+TD187097 1.3 ? ␅
+TD3272082 ␄
+TD116 <EOF>
+TD154 1.3> ␅
+TD7690488 ␆probe bcpiu
+TD93 1.3> probe bcpiu
+TD395032 1.3> ␅
+TD6924719 ␆tried bicep
+TD72 1.3> tried bicep
+TD275 1.3> ␅
+TD2264034 ␆nnMMn
+TD74 1.3> nnMMn
+TD130 1.3> ␅
+TD1343077 ␆*
+TD116 1.3> *
+TD180178 1.3 ? ␅
+TD4790175 ␄
+TD143 <EOF>
+TD193 1.3> ␅
+TD3449078 ␆tried bicep nnMMn
+TD119 1.3> tried bicep nnMMn
+TD234 tried: BICEP n n m m n
+TD241 1.4> ␅
+TD944986 ␆*
+TD126 1.4> *
+TD207113 1.4 📋 "curse" ? ␅
+TD3947827 ␆YYYYY
+TD105 1.4 📋 "curse" ? YYYYY
+TD211 tried: CURSE Y Y Y Y Y
+TD736 2.1 📋 "curse" ? ␅
+TD7328328 ␆nnYMY
+TD108 2.1 📋 "curse" ? nnYMY
+TD216 tried: CURSE n n Y m Y
+TD231 2.2> ␅
+TD677287 ␆*
+TD89 2.2> *
+TD183317 2.2 ? ␅
+TD5732299 ␆1
+TD82 2.2 ? 1
+TD203 2.2 📋 "sarge" ? ␅
+TD3627374 ␆YnYnY
+TD84 2.2 📋 "sarge" ? YnYnY
+TD225 tried: SARGE Y n Y n Y
+TD228 2.3> ␅
+TD432590 ␆*
+TD76 2.3> *
+TD174991 2.3 ? ␅
+TD4021675 ␄
+TD109 <EOF>
+TD178 2.3> ␅
+TD5835861 ␆probe vpi
+TD80 2.3> probe vpi
+TD229713 2.3> ␅
+TD11071919 ␆tried pavid Mnnnn
+TD125 2.3> tried pavid Mnnnn
+TD255 tried: PAVID m n n n n
+TD362 2.4> ␅
+TD698914 ␆*
+TD125 2.4> *
+TD182863 2.4 📋 "spree" ? ␅
+TD3707471 ␆YYYYY
+TD211 2.4 📋 "spree" ? YYYYY
+TD265 tried: SPREE Y Y Y Y Y
+TD677 3.1 📋 "spree" ? ␅
+TD32341580 ␆nnnMn
+TD108 3.1 📋 "spree" ? nnnMn
+TD235 tried: SPREE n n n m n
+TD279 3.2> ␅
+TD642418 ␆*
+TD99 3.2> *
+TD192727 3.2 ? ␅
+TD3361768 ␆8
+TD119 3.2 ? 8
+TD304 3.2 📋 "fecal" ? ␅
+TD3991943 ␆nYnnn
+TD79 3.2 📋 "fecal" ? nYnnn
+TD166 tried: FECAL n Y n n n
+TD221 3.3> ␅
+TD734376 ␆*
+TD292 3.3> *
+TD186368 3.3 ? ␅
+TD16799363 ␆2
+TD96 3.3 ? 2
+TD241 3.3 📋 "deity" ? ␅
+TD3674225 ␆nYYnn
+TD142 3.3 📋 "deity" ? nYYnn
+TD262 tried: DEITY n Y Y n n
+TD398 3.4> ␅
+TD684461 ␆*
+TD124 3.4> *
+TD177891 3.4 ? ␅
+TD1391025 ␄
+TD124 <EOF>
+TD171 3.4> ␅
+TD6415847 ␆probe nbwh
+TD75 3.4> probe nbwh
+TD283380 3.4> ␅
+TD6319768 ␆tried bench nYnnY
+TD100 3.4> tried bench nYnnY
+TD235 tried: BENCH n Y n n Y
+TD261 3.5> ␅
+TD1088725 ␆*
+TD94 3.5> *
+TD190306 3.5 ? ␅
+TD4310551 ␆1
+TD83 3.5 ? 1
+TD204 3.5 📋 "weigh" ? ␅
+TD15293720 ␆YYYYY
+TD187 3.5 📋 "weigh" ? YYYYY
+TD194 tried: WEIGH Y Y Y Y Y
+TD352 4.1 📋 "weigh" ? ␅
+TD20793725 ␆nnnnn
+TD78 4.1 📋 "weigh" ? nnnnn
+TD165 tried: WEIGH n n n n n
+TD186 4.2> ␅
+TD1172305 ␆*
+TD82 4.2> *
+TD192980 4.2 ? ␅
+TD1785810 ␆2
+TD106 4.2 ? 2
+TD250 4.2 📋 "arson" ? ␅
+TD3704389 ␆nnMnn
+TD100 4.2 📋 "arson" ? nnMnn
+TD248 tried: ARSON n n m n n
+TD407 4.3> ␅
+TD626540 ␆*
+TD105 4.3> *
+TD188659 4.3 ? ␅
+TD986805 ␆1
+TD74 4.3 ? 1
+TD208 4.3 📋 "slump" ? ␅
+TD3722729 ␆YnYnn
+TD240 4.3 📋 "slump" ? YnYnn
+TD251 tried: SLUMP Y n Y n n
+TD387 4.4> ␅
+TD22507845 ␆*
+TD92 4.4> *
+TD189035 4.4 ? ␅
+TD1235585 ␆1
+TD90 4.4 ? 1
+TD262 4.4 📋 "stuck" ? ␅
+TD3829873 ␆YnYMn
+TD76 4.4 📋 "stuck" ? YnYMn
+TD161 tried: STUCK Y n Y m n
+TD215 4.5> ␅
+TD31255969 ␆*
+TD86 4.5> *
+TD170689 4.5 ? ␅
+TD6194424 ␄
+TD168 <EOF>
+TD243 4.5> ␅
+TD2850168 ␆probe fzd
+TD107 4.5> probe fzd
+TD197549 4.5> ␅
+TD10048968 ␆tried fazed Mnnnn
+TD107 4.5> tried fazed Mnnnn
+TD214 tried: FAZED m n n n n
+TD234 4.6> ␅
+TD7208970 ␆*
+TD89 4.6> *
+TD178442 4.6 📋 "scuff" ? ␅
+TD3445989 ␆YYYYY
+TD105 4.6 📋 "scuff" ? YYYYY
+TD203 tried: SCUFF Y Y Y Y Y
+TD314 5.1 📋 "curse" ? ␅
+TD53915531 ␆nnMYn
+TD176 5.1 📋 "curse" ? nnMYn
+TD239 tried: CURSE n n m Y n
+TD273 5.2 📋 "spree" ? ␅
+TD3379326 ␆MnMnn
+TD85 5.2 📋 "spree" ? MnMnn
+TD180 tried: SPREE m n m n n
+TD228 5.3 📋 "weigh" ? ␅
+TD1542681 ␆nnnnn
+TD91 5.3 📋 "weigh" ? nnnnn
+TD280 tried: WEIGH n n n n n
+TD412 5.4 📋 "scuff" ? ␅
+TD1499745 ␆Mnnnn
+TD249 5.4 📋 "scuff" ? Mnnnn
+TD236 tried: SCUFF m n n n n
+TD389 5.5> ␅
+TD1416763 ␆*
+TD98 5.5> *
+TD210914 5.5 ? ␅
+TD5144322 ␆1
+TD88 5.5 ? 1
+TD195 5.5 📋 "artsy" ? ␅
+TD3852150 ␆MYnYn
+TD106 5.5 📋 "artsy" ? MYnYn
+TD233 tried: ARTSY m Y n Y n
+TD388 5.6> ␅
+TD446346 ␆*
+TD94 5.6> *
+TD183041 5.6 📋 "brass" ? ␅
+TD3776276 ␆YYYYY
+TD99 5.6 📋 "brass" ? YYYYY
+TD256 tried: BRASS Y Y Y Y Y
+TD279 📋> ␅
+TD8039406 ␆Hurdle 1813
+TD116 📋> Hurdle 1813
+TD16 📋> ␅
+TD41 ␆
+TD8 📋> 
+TD7 📋> ␅
+TD14 ␆4/6
+TD7 📋> 4/6
+TD6 📋> ␅
+TD17 ␆⬜⬜🟩🟨🟨
+TD6 📋> ⬜⬜🟩🟨🟨
+TD6 📋> ␅
+TD12 ␆⬜🟨🟩🟩⬜
+TD5 📋> ⬜🟨🟩🟩⬜
+TD5 📋> ␅
+TD12 ␆⬜⬜🟨🟨⬜
+TD5 📋> ⬜⬜🟨🟨⬜
+TD5 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD11 ␆4/6
+TD5 📋> 4/6
+TD5 📋> ␅
+TD12 ␆⬜⬜🟩🟨🟩
+TD5 📋> ⬜⬜🟩🟨🟩
+TD6 📋> ␅
+TD12 ␆🟩⬜🟩⬜🟩
+TD5 📋> 🟩⬜🟩⬜🟩
+TD5 📋> ␅
+TD13 ␆🟨⬜⬜⬜⬜
+TD5 📋> 🟨⬜⬜⬜⬜
+TD5 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD12 ␆5/6
+TD6 📋> 5/6
+TD5 📋> ␅
+TD12 ␆⬜⬜⬜🟨⬜
+TD5 📋> ⬜⬜⬜🟨⬜
+TD6 📋> ␅
+TD12 ␆⬜🟩⬜⬜⬜
+TD6 📋> ⬜🟩⬜⬜⬜
+TD5 📋> ␅
+TD12 ␆⬜🟩🟩⬜⬜
+TD5 📋> ⬜🟩🟩⬜⬜
+TD5 📋> ␅
+TD12 ␆⬜🟩⬜⬜🟩
+TD5 📋> ⬜🟩⬜⬜🟩
+TD5 📋> ␅
+TD12 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD11 ␆6/6
+TD6 📋> 6/6
+TD5 📋> ␅
+TD12 ␆⬜⬜⬜⬜⬜
+TD6 📋> ⬜⬜⬜⬜⬜
+TD7 📋> ␅
+TD18 ␆⬜⬜🟨⬜⬜
+TD8 📋> ⬜⬜🟨⬜⬜
+TD9 📋> ␅
+TD17 ␆🟩⬜🟩⬜⬜
+TD9 📋> 🟩⬜🟩⬜⬜
+TD7 📋> ␅
+TD12 ␆🟩⬜🟩🟨⬜
+TD5 📋> 🟩⬜🟩🟨⬜
+TD5 📋> ␅
+TD12 ␆🟨⬜⬜⬜⬜
+TD5 📋> 🟨⬜⬜⬜⬜
+TD5 📋> ␅
+TD12 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD12 ␆Final 2/2
+TD6 📋> Final 2/2
+TD5 📋> ␅
+TD13 ␆🟨🟩⬜🟩⬜
+TD5 📋> 🟨🟩⬜🟩⬜
+TD5 📋> ␅
+TD12 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD125727 ␆score: 9,500
+TD91 📋> score: 9,500
+TD15 📋> ␅
+TD171358 ␄
+TD161 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Hurdle 1813\n\n4/6\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\u2b1c\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\u2b1c\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe9\n\ud83d\udfe8\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n5/6\n\u2b1c\u2b1c\u2b1c\ud83d\udfe8\u2b1c\n\u2b1c\ud83d\udfe9\u2b1c\u2b1c\u2b1c\n\u2b1c\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\n\u2b1c\ud83d\udfe9\u2b1c\u2b1c\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n6/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\u2b1c\n\ud83d\udfe9\u2b1c\ud83d\udfe9\u2b1c\u2b1c\n\ud83d\udfe9\u2b1c\ud83d\udfe9\ud83d\udfe8\u2b1c\n\ud83d\udfe8\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 2/2\n\ud83d\udfe8\ud83d\udfe9\u2b1c\ud83d\udfe9\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 9,500"}
+TD898 result: "Hurdle 1813\n\n4/6\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\u2b1c\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\u2b1c\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe9\n\ud83d\udfe8\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n5/6\n\u2b1c\u2b1c\u2b1c\ud83d\udfe8\u2b1c\n\u2b1c\ud83d\udfe9\u2b1c\u2b1c\u2b1c\n\u2b1c\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\n\u2b1c\ud83d\udfe9\u2b1c\u2b1c\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n6/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\u2b1c\n\ud83d\udfe9\u2b1c\ud83d\udfe9\u2b1c\u2b1c\n\ud83d\udfe9\u2b1c\ud83d\udfe9\ud83d\udfe8\u2b1c\n\ud83d\udfe8\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 2/2\n\ud83d\udfe8\ud83d\udfe9\u2b1c\ud83d\udfe9\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 9,500"
+TD117 📆 2026-12-19 ? ␅
+TD373751 ␆
+TD99 📆 2026-12-19 ? 
