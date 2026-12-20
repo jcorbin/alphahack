@@ -1,0 +1,220 @@
+T5500.407605591 now: 2026-12-20T14:30:23EST
+TD76 site: squareword.org
+TD14 wordlist: nwl2023.txt
+TD20  ...␅
+TD1110878 ␆
+TD115  ...
+TD84 🧩  ? ␅
+TD16070395 ␆#1784
+TD112 🧩  ? #1784
+TD420 puzzle_id: #1784
+TD364 > ␅
+TD1583941 ␆*
+TD85 > *
+TD175312 try? ␅
+TD963672 ␆1
+TD110 try? 1
+TD360 questioning: ["laser", "#5"]
+TD263 #1 <IndexError>  📋 "laser" ? ␅
+TD4128679 ␆_____ ~ S
+TD50 #1 <IndexError>  📋 "laser" ? _____ ~ S
+TD306 attempt 0 LASER n n m n n
+TD52 #2 <IndexError>  📋 "laser" ? ␅
+TD2236090 ␆_A___ ~ E
+TD111 #2 <IndexError>  📋 "laser" ? _A___ ~ E
+TD304 attempt 1 LASER n Y n m n
+TD148 #3 <IndexError>  📋 "laser" ? ␅
+TD2228405 ␆_____ ~ LA
+TD88 #3 <IndexError>  📋 "laser" ? _____ ~ LA
+TD178 attempt 2 LASER m m n n n
+TD84 #4 <IndexError>  📋 "laser" ? ␅
+TD3200746 ␆L____ ~ ASE
+TD128 #4 <IndexError>  📋 "laser" ? L____ ~ ASE
+TD293 attempt 3 LASER Y m m m n
+TD204 #5 <IndexError>  📋 "laser" ? ␅
+TD2513900 ␆___ER ~ R
+TD84 #5 <IndexError>  📋 "laser" ? ___ER ~ R
+TD181 attempt 4 LASER n n n Y Y
+TD196 ? ␅
+TD325663 ␆
+TD92 ? 
+TD119 question done
+TD179 > ␅
+TD845978 ␆*
+TD110 > *
+TD645653 try? ␅
+TD1489851 ␆2
+TD113 try? 2
+TD329 questioning: ["lease", "#4"]
+TD411 #1 _____ ~S -AELR  📋 "lease" ? ␅
+TD5780064 ␆.
+TD121 #1 _____ ~S -AELR  📋 "lease" ? .
+TD329 attempt 0 LEASE n n n m n
+TD106 #2 _A___ ~E -LRS  📋 "lease" ? ␅
+TD3777947 ␆_A__E
+TD125 #2 _A___ ~E -LRS  📋 "lease" ? _A__E
+TD309 attempt 1 LEASE n n n n Y
+TD200 #3 _____ ~AL -ERS  📋 "lease" ? ␅
+TD1581787 ␆.
+TD78 #3 _____ ~AL -ERS  📋 "lease" ? .
+TD233 attempt 2 LEASE m n m n n
+TD89 #4 L____ ~AES -R  📋 "lease" ? ␅
+TD747708 ␆/it
+TD111 #4 L____ ~AES -R  📋 "lease" ? /it
+TD283 attempt 3 LEASE Y Y Y Y Y
+TD104 #5 ___ER -ALS  📋 "lease" ? ␅
+TD4644781 ␆___ER ~ R
+TD112 #5 ___ER -ALS  📋 "lease" ? ___ER ~ R
+TD296 attempt 4 LEASE n n n n n
+TD406 ? ␅
+TD363024 ␆
+TD129 ? 
+TD165 question done
+TD416 > ␅
+TD1486773 ␆*
+TD112 > *
+TD555990 try? ␅
+TD4284542 ␆8
+TD84 try? 8
+TD226 questioning: ["maybe", "#2"]
+TD278 #1 _____ ~S -AELR  📋 "maybe" ? ␅
+TD4186105 ␆.
+TD124 #1 _____ ~S -AELR  📋 "maybe" ? .
+TD284 attempt 0 MAYBE n n n n n
+TD103 #2 _A__E -ALRS  📋 "maybe" ? ␅
+TD1368986 ␆.
+TD112 #2 _A__E -ALRS  📋 "maybe" ? .
+TD306 attempt 1 MAYBE n Y n n Y
+TD105 #3 _____ ~AL -ERS  📋 "maybe" ? ␅
+TD1180074 ␆.
+TD56 #3 _____ ~AL -ERS  📋 "maybe" ? .
+TD141 attempt 2 MAYBE n m n n n
+TD244 #5 ___ER -AELS  📋 "maybe" ? ␅
+TD4244042 ␆__YER ~ R
+TD116 #5 ___ER -AELS  📋 "maybe" ? __YER ~ R
+TD287 attempt 4 MAYBE n n Y n n
+TD350 ? ␅
+TD317074 ␆
+TD125 ? 
+TD265 question done
+TD1147 > ␅
+TD291845 ␆
+TD106 > 
+TD639 > ␅
+TD542160 ␆*
+TD113 > *
+TD369436 try? ␅
+TD1161267 ␆1
+TD90 try? 1
+TD306 questioning: ["canoe", "#2"]
+TD293 #1 _____ ~S -ABELMRY  📋 "canoe" ? ␅
+TD4409074 ␆_____ ~ SN
+TD108 #1 _____ ~S -ABELMRY  📋 "canoe" ? _____ ~ SN
+TD272 attempt 0 CANOE n n m n n
+TD157 #2 _A__E -BLMRSY  📋 "canoe" ? ␅
+TD677264 ␆/it
+TD86 #2 _A__E -BLMRSY  📋 "canoe" ? /it
+TD269 attempt 1 CANOE Y Y Y Y Y
+TD95 #3 _____ ~AL -BEMRSY  📋 "canoe" ? ␅
+TD3431559 ␆___O_ ~ LA
+TD113 #3 _____ ~AL -BEMRSY  📋 "canoe" ? ___O_ ~ LA
+TD281 attempt 2 CANOE n m n Y n
+TD164 #5 __YER -ABELMS  📋 "canoe" ? ␅
+TD4288632 ␆__YER ~ R
+TD110 #5 __YER -ABELMS  📋 "canoe" ? __YER ~ R
+TD272 attempt 4 CANOE n n n n n
+TD439 ? ␅
+TD239172 ␆
+TD85 ? 
+TD93 question done
+TD184 > ␅
+TD407178 ␆*
+TD130 > *
+TD1086822 try? ␅
+TD1727813 ␆1
+TD124 try? 1
+TD389 questioning: ["dryer", "#5"]
+TD230 #1 _____ ~NS -ABCELMORY  📋 "dryer" ? ␅
+TD3302393 ␆.
+TD112 #1 _____ ~NS -ABCELMORY  📋 "dryer" ? .
+TD291 attempt 0 DRYER n n n n n
+TD116 #3 ___O_ ~AL -BCEMNRSY  📋 "dryer" ? ␅
+TD1898063 ␆.
+TD59 #3 ___O_ ~AL -BCEMNRSY  📋 "dryer" ? .
+TD127 attempt 2 DRYER n n n n n
+TD47 #5 __YER -ABCELMNOS  📋 "dryer" ? ␅
+TD648998 ␆/it
+TD86 #5 __YER -ABCELMNOS  📋 "dryer" ? /it
+TD173 attempt 4 DRYER Y Y Y Y Y
+TD241 ? ␅
+TD206291 ␆
+TD112 ? 
+TD118 question done
+TD170 > ␅
+TD432441 ␆*
+TD110 > *
+TD1232050 try? ␅
+TD2482486 ␆1
+TD101 try? 1
+TD212 questioning: ["aglow", "#3"]
+TD183 #1 _____ ~NS -ABCDELMORY  📋 "aglow" ? ␅
+TD3002001 ␆.
+TD53 #1 _____ ~NS -ABCDELMORY  📋 "aglow" ? .
+TD515 attempt 0 AGLOW n n n n n
+TD45 #3 ___O_ ~AL -BCDEMNRSY  📋 "aglow" ? ␅
+TD759776 ␆/it
+TD114 #3 ___O_ ~AL -BCDEMNRSY  📋 "aglow" ? /it
+TD305 attempt 2 AGLOW Y Y Y Y Y
+TD310 ? ␅
+TD159036 ␆
+TD92 ? 
+TD82 question done
+TD188 > ␅
+TD404282 ␆*
+TD87 > *
+TD800403 questioning: ["spins", "#1"]
+TD237 #1 _____ ~NS -ABCDEGLMORWY  📋 "spins" ? ␅
+TD2687190 ␆/it
+TD86 #1 _____ ~NS -ABCDEGLMORWY  📋 "spins" ? /it
+TD188 attempt 0 SPINS Y Y Y Y Y
+TD172 ? ␅
+TD189304 ␆
+TD98 ? 
+TD84 question done
+TD20606 📋> ␅
+TD6523245 ␆squareword.org 1784: 7 guesses
+TD99 📋> squareword.org 1784: 7 guesses
+TD7 📋> ␅
+TD35 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD8 ␆🟨🟨🟨🟨🟨
+TD3 📋> 🟨🟨🟨🟨🟨
+TD1 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD12 ␆🟨🟨🟨🟩🟨
+TD1 📋> 🟨🟨🟨🟩🟨
+TD1 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆
+TD2 📋> 
+TD1 📋> ␅
+TD10 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> ␅
+TD149156 ␆#squareword #squareword1784
+TD105 📋> #squareword #squareword1784
+TD7 📋> ␅
+TD121760 ␄
+TD103 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1784: 7 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1784"}
+TD506 result: "squareword.org 1784: 7 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1784"
+TD52 📆 2026-12-20 ? ␅
+TD255942 ␆
+TD84 📆 2026-12-20 ? 
