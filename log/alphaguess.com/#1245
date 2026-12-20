@@ -1,0 +1,93 @@
+T124.67992530100037 now: 2026-12-20T13:00:47EST
+TD181 site: alphaguess.com
+TD262440 loaded 196499 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (105 words excluded) asof a5c9bbde6b3294a1ffb89704536e018b131c0b06
+TD120  ...␅
+TD83705 ␆
+TD120  ...
+TD200 [0 : 98135 : 196499] mac? ␅
+TD1028773 ␆
+TD126 [0 : 98135 : 196499] mac? 
+TD126 [0 : 98135 : 196499] mac? ␅
+TD4925326 ␆b
+TD110 [0 : 98135 : 196499] mac? b
+TD128 progress: -1 98135 mac
+TD117 [0 : 49063 : 98135] disturb? ␅
+TD1464561 ␆a
+TD112 [0 : 49063 : 98135] disturb? a
+TD114 progress: 1 49063 disturb
+TD115 [49064 : 73593 : 98135] guide? ␅
+TD1417827 ␆a
+TD107 [49064 : 73593 : 98135] guide? a
+TD111 progress: 1 73593 guide
+TD141 [73594 : 85486 : 98135] ins? ␅
+TD1342703 ␆b
+TD109 [73594 : 85486 : 98135] ins? b
+TD121 progress: -1 85486 ins
+TD123 [73594 : 79531 : 85486] hos? ␅
+TD1381178 ␆b
+TD110 [73594 : 79531 : 85486] hos? b
+TD118 progress: -1 79531 hos
+TD130 [73594 : 76555 : 79531] heft? ␅
+TD1452101 ␆b
+TD74 [73594 : 76555 : 79531] heft? b
+TD82 progress: -1 76555 heft
+TD88 [73594 : 75035 : 76555] hand? ␅
+TD1340345 ␆b
+TD106 [73594 : 75035 : 76555] hand? b
+TD110 progress: -1 75035 hand
+TD109 [73594 : 74293 : 75035] hack? ␅
+TD1470491 ␆a
+TD105 [73594 : 74293 : 75035] hack? a
+TD115 progress: 1 74293 hack
+TD108 [74294 : 74599 : 75035] hair? ␅
+TD1354248 ␆b
+TD85 [74294 : 74599 : 75035] hair? b
+TD101 progress: -1 74599 hair
+TD109 [74294 : 74373 : 74599] haem? ␅
+TD2166754 ␆a
+TD107 [74294 : 74373 : 74599] haem? a
+TD115 progress: 1 74373 haem
+TD252 [74374 : 74487 : 74599] haft? ␅
+TD1318147 ␆a
+TD107 [74374 : 74487 : 74599] haft? a
+TD114 progress: 1 74487 haft
+TD122 [74488 : 74505 : 74599] hag? ␅
+TD1350592 ␆a
+TD107 [74488 : 74505 : 74599] hag? a
+TD116 progress: 1 74505 hag
+TD533 [74506 : 74552 : 74599] hagiographic? ␅
+TD1393137 ␆a
+TD125 [74506 : 74552 : 74599] hagiographic? a
+TD143 progress: 1 74552 hagiographic
+TD146 [74553 : 74573 : 74599] hah? ␅
+TD1506046 ␆a
+TD292 [74553 : 74573 : 74599] hah? a
+TD146 progress: 1 74573 hah
+TD196 [74574 : 74586 : 74599] hail? ␅
+TD2832126 ␆it
+TD112 [74574 : 74586 : 74599] hail? it
+TD114 progress: 0 74586 hail
+TD27 [74574 : 74586 : 74599] <Done>.
+TD88 📋> ␅
+TD2866327 ␆🧩 Puzzle #1245
+TD109 📋> 🧩 Puzzle #1245
+TD12 📋> ␅
+TD41 ␆🤔 15 guesses
+TD6 📋> 🤔 15 guesses
+TD5 📋> ␅
+TD11 ␆⏱️ 20s
+TD8 📋> ⏱️ 20s
+TD7 📋> ␅
+TD77766 ␆🔗 alphaguess.com/1245
+TD79 📋> 🔗 alphaguess.com/1245
+TD10 📋> ␅
+TD173566 ␄
+TD221 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1245\n\ud83e\udd14 15 guesses\n\u23f1\ufe0f 20s\n\ud83d\udd17 alphaguess.com/1245"}
+TD189 result: "\ud83e\udde9 Puzzle #1245\n\ud83e\udd14 15 guesses\n\u23f1\ufe0f 20s\n\ud83d\udd17 alphaguess.com/1245"
+TD24 result puzzle: 1245
+TD11 result guesses: 15
+TD7 result time: 20s
+TD6 result link: alphaguess.com/1245
+TD108 📆 2026-12-20 ? ␅
+TD379936 ␆
+TD101 📆 2026-12-20 ? 
