@@ -1,0 +1,261 @@
+T273.2508972479991 now: 2026-12-21T10:47:31EST
+TD77 site: squareword.org
+TD16 wordlist: nwl2023.txt
+TD22  ...␅
+TD628615 ␆
+TD97  ...
+TD79 🧩  ? ␅
+TD6087737 ␆#1785
+TD110 🧩  ? #1785
+TD316 puzzle_id: #1785
+TD305 > ␅
+TD1223506 ␆*
+TD110 > *
+TD175229 try? ␅
+TD859015 ␆1
+TD53 try? 1
+TD195 questioning: ["lares", "#5"]
+TD278 #1 <IndexError>  📋 "lares" ? ␅
+TD4000905 ␆_____ ~ LA
+TD494 #1 <IndexError>  📋 "lares" ? _____ ~ LA
+TD2305 attempt 0 LARES m m n n n
+TD267 #2 <IndexError>  📋 "lares" ? ␅
+TD2413848 ␆_A___ ~ RES
+TD108 #2 <IndexError>  📋 "lares" ? _A___ ~ RES
+TD297 attempt 1 LARES n Y m m m
+TD138 #3 <IndexError>  📋 "lares" ? ␅
+TD1826169 ␆_____ ~ R
+TD77 #3 <IndexError>  📋 "lares" ? _____ ~ R
+TD227 attempt 2 LARES n n m n n
+TD112 #4 <IndexError>  📋 "lares" ? ␅
+TD3152522 ␆____S ~ E
+TD145 #4 <IndexError>  📋 "lares" ? ____S ~ E
+TD291 attempt 3 LARES n n n m Y
+TD134 #5 <IndexError>  📋 "lares" ? ␅
+TD1907817 ␆_A___ ~ ES
+TD108 #5 <IndexError>  📋 "lares" ? _A___ ~ ES
+TD279 attempt 4 LARES n Y n m m
+TD386 ? ␅
+TD210626 ␆
+TD109 ? 
+TD195 question done
+TD292 > ␅
+TD474479 ␆*
+TD141 > *
+TD532184 try? ␅
+TD1989949 ␆1
+TD111 try? 1
+TD356 questioning: ["raise", "#2"]
+TD319 #1 _____ ~AL -ERS  📋 "raise" ? ␅
+TD4266738 ␆.
+TD75 #1 _____ ~AL -ERS  📋 "raise" ? .
+TD225 attempt 0 RAISE n m n n n
+TD98 #2 _A___ ~ERS -L  📋 "raise" ? ␅
+TD2877449 ␆_A__E ~ RS
+TD126 #2 _A___ ~ERS -L  📋 "raise" ? _A__E ~ RS
+TD312 attempt 1 RAISE m Y n m Y
+TD192 #3 _____ ~R -AELS  📋 "raise" ? ␅
+TD1884048 ␆.
+TD105 #3 _____ ~R -AELS  📋 "raise" ? .
+TD305 attempt 2 RAISE m n n n n
+TD100 #4 ____S ~E -ALR  📋 "raise" ? ␅
+TD1474364 ␆.
+TD50 #4 ____S ~E -ALR  📋 "raise" ? .
+TD134 attempt 3 RAISE n n n n m
+TD44 #5 _A___ ~ES -LR  📋 "raise" ? ␅
+TD2718548 ␆_A__E ~ S
+TD80 #5 _A___ ~ES -LR  📋 "raise" ? _A__E ~ S
+TD209 attempt 4 RAISE n Y n m Y
+TD196 ? ␅
+TD215511 ␆
+TD85 ? 
+TD106 question done
+TD160 > ␅
+TD508608 ␆*
+TD91 > *
+TD454991 questioning: ["sabre", "#2"]
+TD151 #1 _____ ~AL -EIRS  📋 "sabre" ? ␅
+TD3764303 ␆.
+TD115 #1 _____ ~AL -EIRS  📋 "sabre" ? .
+TD284 attempt 0 SABRE n m n n n
+TD98 #2 _A__E ~RS -IL  📋 "sabre" ? ␅
+TD889416 ␆/it
+TD118 #2 _A__E ~RS -IL  📋 "sabre" ? /it
+TD342 attempt 1 SABRE Y Y Y Y Y
+TD119 #3 _____ ~R -AEILS  📋 "sabre" ? ␅
+TD1109508 ␆.
+TD112 #3 _____ ~R -AEILS  📋 "sabre" ? .
+TD286 attempt 2 SABRE n n n m n
+TD96 #4 ____S ~E -AILRS  📋 "sabre" ? ␅
+TD1381632 ␆.
+TD113 #4 ____S ~E -AILRS  📋 "sabre" ? .
+TD297 attempt 3 SABRE n n n n m
+TD137 #5 _A__E ~S -ILR  📋 "sabre" ? ␅
+TD1368056 ␆.
+TD111 #5 _A__E ~S -ILR  📋 "sabre" ? .
+TD307 attempt 4 SABRE m Y n n Y
+TD297 ? ␅
+TD155698 ␆
+TD114 ? 
+TD121 question done
+TD309 > ␅
+TD463387 ␆*
+TD113 > *
+TD504056 try? ␅
+TD4781076 ␄
+TD155 <EOF>
+TD393 > ␅
+TD825575 ␆* 3
+TD116 > * 3
+TD1498 try? ␅
+TD2608551 ␆1
+TD84 try? 1
+TD260 questioning: ["crown", "#3"]
+TD360 #1 _____ ~AL -BEIRS  📋 "crown" ? ␅
+TD4557016 ␆__O__ ~ LA
+TD53 #1 _____ ~AL -BEIRS  📋 "crown" ? __O__ ~ LA
+TD128 attempt 0 CROWN n n Y n n
+TD74 #3 _____ ~R -ABEILS  📋 "crown" ? ␅
+TD4459104 ␆CRO_N ~ O
+TD164 #3 _____ ~R -ABEILS  📋 "crown" ? CRO_N ~ O
+TD271 attempt 2 CROWN Y Y Y n Y
+TD151 #4 ____S ~E -ABILRS  📋 "crown" ? ␅
+TD7118069 ␆____S ~ EON
+TD108 #4 ____S ~E -ABILRS  📋 "crown" ? ____S ~ EON
+TD281 attempt 3 CROWN n n m n m
+TD154 #5 _A__E ~S -BILR  📋 "crown" ? ␅
+TD2638270 ␆_A__E ~ S
+TD87 #5 _A__E ~S -BILR  📋 "crown" ? _A__E ~ S
+TD197 attempt 4 CROWN n n n n n
+TD296 ? ␅
+TD626092 ␆
+TD54 ? 
+TD72 question done
+TD148 > ␅
+TD570976 ␆*
+TD107 > *
+TD1192453 questioning: ["croon", "#3"]
+TD164 #1 __O__ ~AL -BCEINRSW  📋 "croon" ? ␅
+TD1376611 ␄
+TD151 question done
+TD370 > ␅
+TD1084414 ␆* 4
+TD116 > * 4
+TD266083 try? ␅
+TD1392612 ␄
+TD147 <EOF>
+TD407 > ␅
+TD1383762 ␆* 5
+TD172 > * 5
+TD200418 questioning: ["taste", "#5"]
+TD156 #1 __O__ ~AL -BCEINRSW  📋 "taste" ? ␅
+TD7147624 ␆__O__ ~ LAT
+TD80 #1 __O__ ~AL -BCEINRSW  📋 "taste" ? __O__ ~ LAT
+TD188 attempt 0 TASTE m m n m n
+TD118 #3 CRO_N -ABEILSW  📋 "taste" ? ␅
+TD2858447 ␆CRO_N ~ O
+TD122 #3 CRO_N -ABEILSW  📋 "taste" ? CRO_N ~ O
+TD310 attempt 2 TASTE n n n n n
+TD194 #4 ____S ~ENO -ABCILRSW  📋 "taste" ? ␅
+TD1537775 ␆.
+TD82 #4 ____S ~ENO -ABCILRSW  📋 "taste" ? .
+TD267 attempt 3 TASTE n n n n m
+TD112 #5 _A__E ~S -BCILNORW  📋 "taste" ? ␅
+TD957114 ␆/it
+TD89 #5 _A__E ~S -BCILNORW  📋 "taste" ? /it
+TD282 attempt 4 TASTE Y Y Y Y Y
+TD350 ? ␅
+TD129099 ␆
+TD101 ? 
+TD157 question done
+TD324 > ␅
+TD1048488 ␆* 4
+TD147 > * 4
+TD341580 try? ␅
+TD1907977 ␄
+TD107 <EOF>
+TD386 > ␅
+TD708480 ␆* 1
+TD79 > * 1
+TD339723 questioning: ["aloft", "#1"]
+TD171 #1 __O__ ~ALT -BCEINRSW  📋 "aloft" ? ␅
+TD3254234 ␆/it
+TD56 #1 __O__ ~ALT -BCEINRSW  📋 "aloft" ? /it
+TD164 attempt 0 ALOFT Y Y Y Y Y
+TD69 #3 CRO_N -ABEILSTW  📋 "aloft" ? ␅
+TD3877042 ␆CRO_N ~ O
+TD116 #3 CRO_N -ABEILSTW  📋 "aloft" ? CRO_N ~ O
+TD264 attempt 2 ALOFT n n Y n n
+TD162 #4 ____S ~ENO -ABCILRSTW  📋 "aloft" ? ␅
+TD1435296 ␆.
+TD118 #4 ____S ~ENO -ABCILRSTW  📋 "aloft" ? .
+TD284 attempt 3 ALOFT n n m n n
+TD304 ? ␅
+TD354933 ␆
+TD87 ? 
+TD86 question done
+TD199 > ␅
+TD735210 ␆* 4
+TD88 > * 4
+TD343776 questioning: ["ovens", "#4"]
+TD190 #3 CRO_N -ABEFILSTW  📋 "ovens" ? ␅
+TD7354683 ␆CRO_N ~ O
+TD128 #3 CRO_N -ABEFILSTW  📋 "ovens" ? CRO_N ~ O
+TD271 attempt 2 OVENS m n n n n
+TD168 #4 ____S ~ENO -ABCFILRSTW  📋 "ovens" ? ␅
+TD891842 ␆/it
+TD58 #4 ____S ~ENO -ABCFILRSTW  📋 "ovens" ? /it
+TD137 attempt 3 OVENS Y Y Y Y Y
+TD137 ? ␅
+TD226701 ␆
+TD286 ? 
+TD124 question done
+TD448 > ␅
+TD537243 ␆*
+TD114 > *
+TD795181 questioning: ["croon", "#3"]
+TD161 #3 CRO_N -ABEFILNSTVW  📋 "croon" ? ␅
+TD5124836 ␆/it
+TD265 #3 CRO_N -ABEFILNSTVW  📋 "croon" ? /it
+TD1050 attempt 2 CROON Y Y Y Y Y
+TD401 ? ␅
+TD319445 ␆
+TD82 ? 
+TD88 question done
+TD25095 📋> ␅
+TD5297797 ␆squareword.org 1785: 8 guesses
+TD102 📋> squareword.org 1785: 8 guesses
+TD8 📋> ␅
+TD40 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD8 ␆🟨🟨🟩🟨🟨
+TD3 📋> 🟨🟨🟩🟨🟨
+TD2 📋> ␅
+TD4 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD12 ␆🟩🟩🟩🟨🟩
+TD2 📋> 🟩🟩🟩🟨🟩
+TD2 📋> ␅
+TD5 ␆🟨🟨🟨🟨🟩
+TD2 📋> 🟨🟨🟨🟨🟩
+TD2 📋> ␅
+TD5 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆
+TD2 📋> 
+TD1 📋> ␅
+TD7 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD204731 ␆#squareword #squareword1785
+TD109 📋> #squareword #squareword1785
+TD9 📋> ␅
+TD198572 ␄
+TD203 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1785: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1785"}
+TD901 result: "squareword.org 1785: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1785"
+TD107 📆 2026-12-21 ? ␅
+TD354494 ␆
+TD105 📆 2026-12-21 ? 
