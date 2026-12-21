@@ -1,0 +1,128 @@
+T220.76193832599893 now: 2026-12-21T09:24:42EST
+TD77 site: dontwordle.com
+TD10 wordlist: nwl2023.txt
+TD19  ...␅
+TD939021 ␆
+TD175  ...
+TD161 1> ␅
+TD148729 ␆
+TD140 1> 
+TD411 1> ␅
+TD6197662 ␆* -bot 10
+TD113 1> * -bot 10
+TD143747 ? ␅
+TD899394 ␆1
+TD109 ? 1
+TD293 📋 "arose" ? ␅
+TD4216176 ␆YnMnn
+TD77 📋 "arose" ? YnMnn
+TD540 tried: AROSE Y n m n n
+TD198 2> ␅
+TD766906 ␆undo
+TD105 2> undo
+TD173 undo
+TD246 1> ␅
+TD7001107 ␆* :v [arose] -bot 10
+TD120 1> * :v [arose] -bot 10
+TD94262 ? ␅
+TD3037983 ␆1
+TD54 ? 1
+TD128 📋 "unity" ? ␅
+TD6083954 ␆nnnMn
+TD121 📋 "unity" ? nnnMn
+TD257 tried: UNITY n n n m n
+TD140 2> ␅
+TD703857 ␆undo
+TD96 2> undo
+TD173 undo
+TD164 1> ␅
+TD2683627 ␆* 1
+TD122 1> * 1
+TD91687 📋 "fezzy" ? ␅
+TD4435807 ␆nnnnn
+TD140 📋 "fezzy" ? nnnnn
+TD271 tried: FEZZY n n n n n
+TD251 2> ␅
+TD1093324 ␆*  1
+TD134 2> *  1
+TD72539 📋 "sulus" ? ␅
+TD6004819 ␆nnnnn
+TD114 📋 "sulus" ? nnnnn
+TD230 tried: SULUS n n n n n
+TD303 3> ␅
+TD7650596 ␆*
+TD113 3> *
+TD74558 ? ␅
+TD793616 ␆1
+TD133 ? 1
+TD335 📋 "immix" ? ␅
+TD3491227 ␆nnnnn
+TD120 📋 "immix" ? nnnnn
+TD221 tried: IMMIX n n n n n
+TD285 4> ␅
+TD540454 ␆*
+TD105 4> *
+TD269264 ? ␅
+TD1358357 ␆1
+TD106 ? 1
+TD217 📋 "crwth" ? ␅
+TD8826195 ␆nnnMn
+TD371 📋 "crwth" ? nnnMn
+TD533 tried: CRWTH n n n m n
+TD430 5> ␅
+TD612388 ␆*
+TD116 5> *
+TD156782 📋 "tondo" ? ␅
+TD5559515 ␆MMnnn
+TD111 📋 "tondo" ? MMnnn
+TD222 tried: TONDO m m n n n
+TD245 6> ␅
+TD1141249 ␆*
+TD134 6> *
+TD151040 ? ␅
+TD1090247 ␆1
+TD111 ? 1
+TD250 📋 "abbot" ? ␅
+TD4167077 ␆YYYYY
+TD95 📋 "abbot" ? YYYYY
+TD156 tried: ABBOT Y Y Y Y Y
+TD141 📋> ␅
+TD5104484 ␆Don't Wordle 1672 - WORDLED
+TD154 📋> Don't Wordle 1672 - WORDLED
+TD9 📋> ␅
+TD29 ␆I must admit that I Wordled!
+TD3 📋> I must admit that I Wordled!
+TD3 📋> ␅
+TD10 ␆⬜⬜⬜⬜⬜5247
+TD5 📋> ⬜⬜⬜⬜⬜5247
+TD5 📋> ␅
+TD7 ␆⬜⬜⬜⬜⬜1236
+TD5 📋> ⬜⬜⬜⬜⬜1236
+TD2 📋> ␅
+TD7 ␆⬜⬜⬜⬜⬜498
+TD6 📋> ⬜⬜⬜⬜⬜498
+TD5 📋> ␅
+TD9 ␆⬜⬜⬜🟨⬜22
+TD4 📋> ⬜⬜⬜🟨⬜22
+TD2 📋> ␅
+TD10 ␆🟨🟨⬜⬜⬜3
+TD3 📋> 🟨🟨⬜⬜⬜3
+TD2 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩0
+TD4 📋> 🟩🟩🟩🟩🟩0
+TD2 📋> ␅
+TD6 ␆Undos used: 2
+TD5 📋> Undos used: 2
+TD9 📋> ␅
+TD9 ␆
+TD3 📋> 
+TD3 📋> ␅
+TD61855 ␆https://dontwordle.com
+TD94 📋> https://dontwordle.com
+TD12 📋> ␅
+TD320146 ␄
+TD152 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Don't Wordle 1672 - WORDLED\nI must admit that I Wordled!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5247\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1236\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c498\n\u2b1c\u2b1c\u2b1c\ud83d\udfe8\u2b1c22\n\ud83d\udfe8\ud83d\udfe8\u2b1c\u2b1c\u2b1c3\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe90\nUndos used: 2\n\nhttps://dontwordle.com"}
+TD886 result: "Don't Wordle 1672 - WORDLED\nI must admit that I Wordled!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c5247\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1236\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c498\n\u2b1c\u2b1c\u2b1c\ud83d\udfe8\u2b1c22\n\ud83d\udfe8\ud83d\udfe8\u2b1c\u2b1c\u2b1c3\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe90\nUndos used: 2\n\nhttps://dontwordle.com"
+TD93 📆 2026-12-21 ? ␅
+TD540826 ␆
+TD99 📆 2026-12-21 ? 
