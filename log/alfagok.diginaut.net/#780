@@ -1,0 +1,105 @@
+T51690.618223050005 now: 2026-12-22T09:15:04EST
+TD176 site: alfagok.diginaut.net
+TD673946 loaded 399399 words from opentaal-wordlist.txt 12e5fb5e3c73840b583b30016926d1f63a75e9bf1652a3a6634b2ba7c49ad7be (1453 words excluded) asof d88149ab3d73358ef03dab3c2b2eddfc0f9196ef
+TD141  ...␅
+TD1150636 ␆
+TD118  ...
+TD178 [0 : 199620 : 399399] lijk? ␅
+TD143179 ␆
+TD110 [0 : 199620 : 399399] lijk? 
+TD118 [0 : 199620 : 399399] lijk? ␅
+TD155401 ␆
+TD87 [0 : 199620 : 399399] lijk? 
+TD146 [0 : 199620 : 399399] lijk? ␅
+TD5953667 ␆
+TD83 [0 : 199620 : 399399] lijk? 
+TD93 [0 : 199620 : 399399] lijk? ␅
+TD3116972 ␆a
+TD75 [0 : 199620 : 399399] lijk? a
+TD89 progress: 1 199620 lijk
+TD88 [199621 : 299495 : 399399] schroot? ␅
+TD1586264 ␆b
+TD49 [199621 : 299495 : 399399] schroot? b
+TD53 progress: -1 299495 schroot
+TD54 [199621 : 249514 : 299495] opi? ␅
+TD1772261 ␆a
+TD60 [199621 : 249514 : 299495] opi? a
+TD57 progress: 1 249514 opi
+TD57 [249515 : 274430 : 299495] prop? ␅
+TD1721322 ␆b
+TD130 [249515 : 274430 : 299495] prop? b
+TD115 progress: -1 274430 prop
+TD100 [249515 : 261900 : 274430] peper? ␅
+TD1801952 ␆b
+TD61 [249515 : 261900 : 274430] peper? b
+TD61 progress: -1 261900 peper
+TD72 [249515 : 254135 : 261900] over? ␅
+TD1595363 ␆b
+TD51 [249515 : 254135 : 261900] over? b
+TD49 progress: -1 254135 over
+TD115 [249515 : 251818 : 254135] opvijzel? ␅
+TD2210845 ␆b
+TD95 [249515 : 251818 : 254135] opvijzel? b
+TD100 progress: -1 251818 opvijzel
+TD91 [249515 : 250662 : 251818] opricht? ␅
+TD1500673 ␆b
+TD217 [249515 : 250662 : 251818] opricht? b
+TD109 progress: -1 250662 opricht
+TD109 [249515 : 250055 : 250662] oplos? ␅
+TD1634446 ␆a
+TD90 [249515 : 250055 : 250662] oplos? a
+TD72 progress: 1 250055 oplos
+TD175 [250056 : 250359 : 250662] oppensioenstelling? ␅
+TD1567754 ␆b
+TD96 [250056 : 250359 : 250662] oppensioenstelling? b
+TD104 progress: -1 250359 oppensioenstelling
+TD115 [250056 : 250202 : 250359] opname? ␅
+TD1881360 ␆b
+TD90 [250056 : 250202 : 250359] opname? b
+TD102 progress: -1 250202 opname
+TD108 [250056 : 250108 : 250202] opmaak? ␅
+TD1670483 ␆a
+TD257 [250056 : 250108 : 250202] opmaak? a
+TD216 progress: 1 250108 opmaak
+TD303 [250109 : 250154 : 250202] opmeer? ␅
+TD2220983 ␆!
+TD188 [250109 : 250154 : 250202] opmeer? !
+TD610 [250109 : 250155 : 250201] opmeers? ␅
+TD4650584 ␆!
+TD155 [250109 : 250155 : 250201] opmeers? !
+TD476 [250109 : 250156 : 250200] opmerk? ␅
+TD2543055 ␆a
+TD730 [250109 : 250156 : 250200] opmerk? a
+TD505 progress: 1 250156 opmerk
+TD563 [250157 : 250172 : 250200] opmerking? ␅
+TD1774993 ␆b
+TD97 [250157 : 250172 : 250200] opmerking? b
+TD102 progress: -1 250172 opmerking
+TD185 [250157 : 250164 : 250172] opmerken? ␅
+TD4105932 ␆it
+TD130 [250157 : 250164 : 250172] opmerken? it
+TD148 progress: 0 250164 opmerken
+TD34 [250157 : 250164 : 250172] <Done>.
+TD108 📋> ␅
+TD3442273 ␆🧩 Puzzel #780
+TD93 📋> 🧩 Puzzel #780
+TD14 📋> ␅
+TD42 ␆🤔 15 gokken
+TD8 📋> 🤔 15 gokken
+TD7 📋> ␅
+TD16 ␆⏱️ 34s
+TD7 📋> ⏱️ 34s
+TD6 📋> ␅
+TD137120 ␆🔗 alfagok.diginaut.net
+TD96 📋> 🔗 alfagok.diginaut.net
+TD14 📋> ␅
+TD188414 ␄
+TD171 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzel #780\n\ud83e\udd14 15 gokken\n\u23f1\ufe0f 34s\n\ud83d\udd17 alfagok.diginaut.net"}
+TD104 result: "\ud83e\udde9 Puzzel #780\n\ud83e\udd14 15 gokken\n\u23f1\ufe0f 34s\n\ud83d\udd17 alfagok.diginaut.net"
+TD18 result puzzle: 780
+TD9 result guesses: 15
+TD7 result time: 34s
+TD6 result link: alfagok.diginaut.net
+TD99 📆 2026-12-22 ? ␅
+TD431607 ␆
+TD138 📆 2026-12-22 ? 
