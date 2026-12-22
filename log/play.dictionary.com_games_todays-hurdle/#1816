@@ -1,0 +1,227 @@
+T51776.999104454 now: 2026-12-22T09:16:30EST
+TD162 site: https://play.dictionary.com/games/todays-hurdle
+TD23 wordlist: nwl2023.txt
+TD43  ...␅
+TD790849 ␆
+TD108  ...
+TD144 1.1> ␅
+TD156235 ␆
+TD105 1.1> 
+TD164 1.1> ␅
+TD13147035 ␆*
+TD76 1.1> *
+TD398951 1.1 ? ␅
+TD3226586 ␆1
+TD105 1.1 ? 1
+TD270 1.1 📋 "neats" ? ␅
+TD4144130 ␆nnnMM
+TD112 1.1 📋 "neats" ? nnnMM
+TD452 tried: NEATS n n n m m
+TD444 1.2> ␅
+TD503459 ␆*
+TD83 1.2> *
+TD247699 1.2 ? ␅
+TD763243 ␆1
+TD105 1.2 ? 1
+TD263 1.2 📋 "prost" ? ␅
+TD3746954 ␆MnnMY
+TD79 1.2 📋 "prost" ? MnnMY
+TD211 tried: PROST m n n m Y
+TD275 1.3> ␅
+TD442956 ␆*
+TD104 1.3> *
+TD212690 1.3 ? ␅
+TD4889419 ␆3
+TD84 1.3 ? 3
+TD188 1.3 📋 "split" ? ␅
+TD4079725 ␆YYYYY
+TD105 1.3 📋 "split" ? YYYYY
+TD205 tried: SPLIT Y Y Y Y Y
+TD501 2.1 📋 "split" ? ␅
+TD8522178 ␆nnnnn
+TD102 2.1 📋 "split" ? nnnnn
+TD208 tried: SPLIT n n n n n
+TD223 2.2> ␅
+TD631343 ␆*
+TD72 2.2> *
+TD216525 2.2 ? ␅
+TD1343228 ␆1
+TD121 2.2 ? 1
+TD271 2.2 📋 "adorn" ? ␅
+TD4427525 ␆MnnnY
+TD128 2.2 📋 "adorn" ? MnnnY
+TD260 tried: ADORN m n n n Y
+TD429 2.3> ␅
+TD460852 ␆*
+TD120 2.3> *
+TD197646 2.3 ? ␅
+TD848880 ␆1
+TD71 2.3 ? 1
+TD186 2.3 📋 "maven" ? ␅
+TD4014675 ␆nMMMY
+TD114 2.3 📋 "maven" ? nMMMY
+TD245 tried: MAVEN n m m m Y
+TD400 2.4> ␅
+TD409517 ␆*
+TD94 2.4> *
+TD202878 2.4 📋 "vegan" ? ␅
+TD3492052 ␆YYYYY
+TD76 2.4 📋 "vegan" ? YYYYY
+TD159 tried: VEGAN Y Y Y Y Y
+TD346 3.1 📋 "vegan" ? ␅
+TD10161174 ␆nMYnn
+TD120 3.1 📋 "vegan" ? nMYnn
+TD217 tried: VEGAN n m Y n n
+TD234 3.2> ␅
+TD565289 ␆*
+TD126 3.2> *
+TD212314 3.2 ? ␅
+TD2476008 ␆2
+TD214 3.2 ? 2
+TD424 3.2 📋 "urged" ? ␅
+TD3968656 ␆nMYYn
+TD108 3.2 📋 "urged" ? nMYYn
+TD207 tried: URGED n m Y Y n
+TD227 3.3> ␅
+TD432879 ␆*
+TD76 3.3> *
+TD208549 3.3 ? ␅
+TD2102494 ␆2
+TD130 3.3 ? 2
+TD324 3.3 📋 "tiger" ? ␅
+TD3346286 ␆YYYYY
+TD132 3.3 📋 "tiger" ? YYYYY
+TD260 tried: TIGER Y Y Y Y Y
+TD523 4.1 📋 "tiger" ? ␅
+TD7658486 ␆nnMMM
+TD125 4.1 📋 "tiger" ? nnMMM
+TD272 tried: TIGER n n m m m
+TD370 4.2> ␅
+TD455502 ␆*
+TD130 4.2> *
+TD293541 4.2 ? ␅
+TD839115 ␆1
+TD108 4.2 ? 1
+TD265 4.2 📋 "sarge" ? ␅
+TD3421728 ␆nnYYY
+TD73 4.2 📋 "sarge" ? nnYYY
+TD168 tried: SARGE n n Y Y Y
+TD203 4.3> ␅
+TD441279 ␆*
+TD104 4.3> *
+TD207912 4.3 ? ␅
+TD5936048 ␆1
+TD85 4.3 ? 1
+TD189 4.3 📋 "forge" ? ␅
+TD3306650 ␆nnYYY
+TD155 4.3 📋 "forge" ? nnYYY
+TD769 tried: FORGE n n Y Y Y
+TD426 4.4> ␅
+TD471889 ␆*
+TD78 4.4> *
+TD190763 4.4 ? ␅
+TD2122255 ␆1
+TD116 4.4 ? 1
+TD260 4.4 📋 "purge" ? ␅
+TD3258856 ␆YYYYY
+TD76 4.4 📋 "purge" ? YYYYY
+TD155 tried: PURGE Y Y Y Y Y
+TD259 5.1 📋 "split" ? ␅
+TD9547616 ␆nnnMn
+TD143 5.1 📋 "split" ? nnnMn
+TD244 tried: SPLIT n n n m n
+TD221 5.2 📋 "vegan" ? ␅
+TD1485998 ␆nnnnM
+TD119 5.2 📋 "vegan" ? nnnnM
+TD219 tried: VEGAN n n n n m
+TD278 5.3 📋 "tiger" ? ␅
+TD1692164 ␆nYnnY
+TD72 5.3 📋 "tiger" ? nYnnY
+TD161 tried: TIGER n Y n n Y
+TD243 5.4 📋 "purge" ? ␅
+TD1220824 ␆nnMnn
+TD315 5.4 📋 "purge" ? nnMnn
+TD420 tried: PURGE n n m n n
+TD436 5.5> ␅
+TD859416 ␆*
+TD105 5.5> *
+TD195310 5.5 📋 "minor" ? ␅
+TD3893329 ␆YYYYY
+TD105 5.5 📋 "minor" ? YYYYY
+TD446 tried: MINOR Y Y Y Y Y
+TD288 📋> ␅
+TD5130868 ␆Hurdle 1816
+TD101 📋> Hurdle 1816
+TD13 📋> ␅
+TD37 ␆
+TD6 📋> 
+TD27 📋> ␅
+TD16 ␆3/6
+TD5 📋> 3/6
+TD5 📋> ␅
+TD13 ␆⬜⬜⬜🟨🟨
+TD5 📋> ⬜⬜⬜🟨🟨
+TD4 📋> ␅
+TD11 ␆🟨⬜⬜🟨🟩
+TD5 📋> 🟨⬜⬜🟨🟩
+TD6 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD12 ␆4/6
+TD7 📋> 4/6
+TD6 📋> ␅
+TD17 ␆⬜⬜⬜⬜⬜
+TD6 📋> ⬜⬜⬜⬜⬜
+TD4 📋> ␅
+TD16 ␆🟨⬜⬜⬜🟩
+TD7 📋> 🟨⬜⬜⬜🟩
+TD6 📋> ␅
+TD14 ␆⬜🟨🟨🟨🟩
+TD8 📋> ⬜🟨🟨🟨🟩
+TD7 📋> ␅
+TD15 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD14 ␆3/6
+TD5 📋> 3/6
+TD5 📋> ␅
+TD10 ␆⬜🟨🟩⬜⬜
+TD4 📋> ⬜🟨🟩⬜⬜
+TD4 📋> ␅
+TD9 ␆⬜🟨🟩🟩⬜
+TD4 📋> ⬜🟨🟩🟩⬜
+TD4 📋> ␅
+TD25 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD8 📋> ␅
+TD18 ␆4/6
+TD12 📋> 4/6
+TD11 📋> ␅
+TD20 ␆⬜⬜🟨🟨🟨
+TD7 📋> ⬜⬜🟨🟨🟨
+TD6 📋> ␅
+TD45 ␆⬜⬜🟩🟩🟩
+TD6 📋> ⬜⬜🟩🟩🟩
+TD6 📋> ␅
+TD17 ␆⬜⬜🟩🟩🟩
+TD10 📋> ⬜⬜🟩🟩🟩
+TD8 📋> ␅
+TD13 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD6 📋> ␅
+TD13 ␆Final 1/2
+TD6 📋> Final 1/2
+TD5 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD10 📋> 🟩🟩🟩🟩🟩
+TD7 📋> ␅
+TD114122 ␆score: 10,100
+TD100 📋> score: 10,100
+TD13 📋> ␅
+TD158184 ␄
+TD140 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Hurdle 1816\n\n3/6\n\u2b1c\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe8\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe8\u2b1c\u2b1c\u2b1c\ud83d\udfe9\n\u2b1c\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\ud83d\udfe8\ud83d\udfe9\u2b1c\u2b1c\n\u2b1c\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 1/2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 10,100"}
+TD657 result: "Hurdle 1816\n\n3/6\n\u2b1c\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe8\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\ud83d\udfe8\u2b1c\u2b1c\u2b1c\ud83d\udfe9\n\u2b1c\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\ud83d\udfe8\ud83d\udfe9\u2b1c\u2b1c\n\u2b1c\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 1/2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 10,100"
+TD98 📆 2026-12-22 ? ␅
+TD336477 ␆
+TD129 📆 2026-12-22 ? 
