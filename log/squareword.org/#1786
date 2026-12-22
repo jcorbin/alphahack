@@ -1,0 +1,274 @@
+T521.261398237999 now: 2026-12-22T09:30:04EST
+TD145 site: squareword.org
+TD29 wordlist: nwl2023.txt
+TD46  ...␅
+TD728785 ␆
+TD77  ...
+TD59 🧩  ? ␅
+TD7928584 ␆#1786
+TD76 🧩  ? #1786
+TD240 puzzle_id: #1786
+TD260 > ␅
+TD554354 ␆
+TD80 > 
+TD362 > ␅
+TD460357 ␆(*
+TD294 > (*
+TD1402 > ␅
+TD740227 ␆*
+TD112 > *
+TD428329 try? ␅
+TD665362 ␆1
+TD85 try? 1
+TD263 questioning: ["aisle", "#5"]
+TD271 #1 <IndexError>  📋 "aisle" ? ␅
+TD4164918 ␆_____ ~ ASL
+TD110 #1 <IndexError>  📋 "aisle" ? _____ ~ ASL
+TD846 attempt 0 AISLE m n m m n
+TD255 #2 <IndexError>  📋 "aisle" ? ␅
+TD2589988 ␆A____ ~ SE
+TD106 #2 <IndexError>  📋 "aisle" ? A____ ~ SE
+TD297 attempt 1 AISLE Y n m n m
+TD128 #3 <IndexError>  📋 "aisle" ? ␅
+TD2807349 ␆____E ~ AS
+TD128 #3 <IndexError>  📋 "aisle" ? ____E ~ AS
+TD338 attempt 2 AISLE m n m n Y
+TD224 #4 <IndexError>  📋 "aisle" ? ␅
+TD2339215 ␆____E ~ SE
+TD107 #4 <IndexError>  📋 "aisle" ? ____E ~ SE
+TD282 attempt 3 AISLE n n m n Y
+TD141 #5 <IndexError>  📋 "aisle" ? ␅
+TD1847622 ␆_____ ~ IE
+TD110 #5 <IndexError>  📋 "aisle" ? _____ ~ IE
+TD290 attempt 4 AISLE n m n n m
+TD425 ? ␅
+TD208805 ␆
+TD84 ? 
+TD143 question done
+TD334 > ␅
+TD709293 ␆*
+TD111 > *
+TD1156173 try? ␅
+TD1184423 ␄
+TD151 <EOF>
+TD382 > ␅
+TD770093 ␆* 5
+TD314 > * 5
+TD7517 try? ␅
+TD2343474 ␆1
+TD110 try? 1
+TD355 questioning: ["tried", "#5"]
+TD385 #1 _____ ~ALS -EI  📋 "tried" ? ␅
+TD3112482 ␆.
+TD297 #1 _____ ~ALS -EI  📋 "tried" ? .
+TD707 attempt 0 TRIED n n n n n
+TD255 #2 A____ ~ES -IL  📋 "tried" ? ␅
+TD2324063 ␆A__E_ ~ S
+TD110 #2 A____ ~ES -IL  📋 "tried" ? A__E_ ~ S
+TD284 attempt 1 TRIED n n n Y n
+TD239 #3 ____E ~AS -IL  📋 "tried" ? ␅
+TD3186780 ␆____E ~ ASR
+TD88 #3 ____E ~AS -IL  📋 "tried" ? ____E ~ ASR
+TD285 attempt 2 TRIED n m n n n
+TD157 #4 ____E ~S -AIL  📋 "tried" ? ␅
+TD2860657 ␆____E ~ SER
+TD151 #4 ____E ~S -AIL  📋 "tried" ? ____E ~ SER
+TD297 attempt 3 TRIED n m n m n
+TD195 #5 _____ ~EI -ALS  📋 "tried" ? ␅
+TD7937609 ␆___E_ ~ IR
+TD80 #5 _____ ~EI -ALS  📋 "tried" ? ___E_ ~ IR
+TD222 attempt 4 TRIED n m m Y n
+TD293 ? ␅
+TD966920 ␆
+TD89 ? 
+TD148 question done
+TD220 > ␅
+TD1820017 ␆*
+TD93 > *
+TD569865 try? ␅
+TD3659365 ␆1
+TD297 try? 1
+TD739 questioning: ["ashen", "#2"]
+TD364 #1 _____ ~ALS -DEIRT  📋 "ashen" ? ␅
+TD5841508 ␆_____ ~ ASLN
+TD72 #1 _____ ~ALS -DEIRT  📋 "ashen" ? _____ ~ ASLN
+TD211 attempt 0 ASHEN m m n n m
+TD137 #2 A__E_ ~S -DILRT  📋 "ashen" ? ␅
+TD766191 ␆/it
+TD107 #2 A__E_ ~S -DILRT  📋 "ashen" ? /it
+TD280 attempt 1 ASHEN Y Y Y Y Y
+TD101 #3 ____E ~ARS -DEILT  📋 "ashen" ? ␅
+TD1735564 ␆.
+TD181 #3 ____E ~ARS -DEILT  📋 "ashen" ? .
+TD396 attempt 2 ASHEN m m n n n
+TD203 #4 ____E ~RS -ADILT  📋 "ashen" ? ␅
+TD6001787 ␆____E ~ SER
+TD128 #4 ____E ~RS -ADILT  📋 "ashen" ? ____E ~ SER
+TD296 attempt 3 ASHEN n m n m n
+TD162 #5 ___E_ ~IR -ADLST  📋 "ashen" ? ␅
+TD5399718 ␆___E_ ~ IRN
+TD121 #5 ___E_ ~IR -ADLST  📋 "ashen" ? ___E_ ~ IRN
+TD273 attempt 4 ASHEN n n n Y m
+TD326 ? ␅
+TD164704 ␆
+TD134 ? 
+TD134 question done
+TD314 > ␅
+TD479301 ␆*
+TD78 > *
+TD1122422 try? ␅
+TD3577921 ␆2
+TD165 try? 2
+TD414 questioning: ["loans", "#1"]
+TD340 #1 _____ ~ALNS -DEHIRT  📋 "loans" ? ␅
+TD4879173 ␆L__NS ~ A
+TD130 #1 _____ ~ALNS -DEHIRT  📋 "loans" ? L__NS ~ A
+TD273 attempt 0 LOANS Y n m Y Y
+TD169 #3 ____E ~ARS -DEHILNT  📋 "loans" ? ␅
+TD3072940 ␆__A_E ~ SR
+TD112 #3 ____E ~ARS -DEHILNT  📋 "loans" ? __A_E ~ SR
+TD281 attempt 2 LOANS n n Y n m
+TD162 #4 ____E ~RS -ADHILNT  📋 "loans" ? ␅
+TD3687829 ␆____E ~ SER
+TD110 #4 ____E ~RS -ADHILNT  📋 "loans" ? ____E ~ SER
+TD315 attempt 3 LOANS n n n n m
+TD217 #5 ___E_ ~INR -ADHLST  📋 "loans" ? ␅
+TD2581405 ␆___E_ ~ IRN
+TD110 #5 ___E_ ~INR -ADHLST  📋 "loans" ? ___E_ ~ IRN
+TD282 attempt 4 LOANS n n n m n
+TD391 ? ␅
+TD690504 ␆
+TD111 ? 
+TD158 question done
+TD372 > ␅
+TD840733 ␆*
+TD109 > *
+TD1853132 questioning: ["lawns", "#1"]
+TD185 #1 L__NS ~A -DEHIORT  📋 "lawns" ? ␅
+TD743774 ␄
+TD151 question done
+TD369 > ␅
+TD1173313 ␆* 3
+TD194 > * 3
+TD648882 try? ␅
+TD4520458 ␄
+TD109 <EOF>
+TD321 > ␅
+TD1972965 ␆* 5
+TD292 > * 5
+TD482949 try? ␅
+TD3932337 ␆1
+TD113 try? 1
+TD338 questioning: ["infer", "#5"]
+TD357 #1 L__NS ~A -DEHIORT  📋 "infer" ? ␅
+TD3899446 ␆.
+TD109 #1 L__NS ~A -DEHIORT  📋 "infer" ? .
+TD282 attempt 0 INFER n n n n n
+TD105 #3 __A_E ~RS -DEHILNOT  📋 "infer" ? ␅
+TD3368290 ␆__A_E ~ SR
+TD117 #3 __A_E ~RS -DEHILNOT  📋 "infer" ? __A_E ~ SR
+TD283 attempt 2 INFER n n n n m
+TD164 #4 ____E ~RS -ADHILNOT  📋 "infer" ? ␅
+TD3233857 ␆____E ~ SER
+TD117 #4 ____E ~RS -ADHILNOT  📋 "infer" ? ____E ~ SER
+TD280 attempt 3 INFER n n n m m
+TD191 #5 ___E_ ~INR -ADHLOST  📋 "infer" ? ␅
+TD1111628 ␆/it
+TD109 #5 ___E_ ~INR -ADHLOST  📋 "infer" ? /it
+TD315 attempt 4 INFER Y Y Y Y Y
+TD371 ? ␅
+TD257839 ␆
+TD112 ? 
+TD126 question done
+TD308 > ␅
+TD564155 ␆*
+TD113 > *
+TD2063778 questioning: ["lawns", "#1"]
+TD195 #1 L__NS ~A -DEFHINORT  📋 "lawns" ? ␅
+TD451089 ␄
+TD166 question done
+TD477 > ␅
+TD938449 ␆* 4
+TD77 > * 4
+TD673851 questioning: ["serve", "#4"]
+TD173 #1 L__NS ~A -DEFHINORT  📋 "serve" ? ␅
+TD5167743 ␆.
+TD77 #1 L__NS ~A -DEFHINORT  📋 "serve" ? .
+TD220 attempt 0 SERVE n n n n n
+TD88 #3 __A_E ~RS -DEFHILNOT  📋 "serve" ? ␅
+TD2525079 ␆S_A_E ~ R
+TD74 #3 __A_E ~RS -DEFHILNOT  📋 "serve" ? S_A_E ~ R
+TD215 attempt 2 SERVE Y n m n Y
+TD138 #4 ____E ~RS -ADFHILNOT  📋 "serve" ? ␅
+TD674944 ␆/it
+TD112 #4 ____E ~RS -ADFHILNOT  📋 "serve" ? /it
+TD277 attempt 3 SERVE Y Y Y Y Y
+TD297 ? ␅
+TD138115 ␆
+TD78 ? 
+TD120 question done
+TD324 > ␅
+TD633158 ␆* 3
+TD74 > * 3
+TD801446 questioning: ["spare", "#3"]
+TD412 #1 L__NS ~A -DEFHINORSTV  📋 "spare" ? ␅
+TD3260329 ␆.
+TD73 #1 L__NS ~A -DEFHINORSTV  📋 "spare" ? .
+TD245 attempt 0 SPARE n n m n n
+TD91 #3 S_A_E ~R -DFHILNOTV  📋 "spare" ? ␅
+TD635513 ␆/it
+TD75 #3 S_A_E ~R -DFHILNOTV  📋 "spare" ? /it
+TD241 attempt 2 SPARE Y Y Y Y Y
+TD313 ? ␅
+TD258931 ␆
+TD107 ? 
+TD124 question done
+TD317 > ␅
+TD425215 ␆*
+TD172 > *
+TD1507100 questioning: ["lawns", "#1"]
+TD164 #1 L__NS ~A -DEFHINOPRSTV  📋 "lawns" ? ␅
+TD3645979 ␆/it
+TD77 #1 L__NS ~A -DEFHINOPRSTV  📋 "lawns" ? /it
+TD212 attempt 0 LAWNS Y Y Y Y Y
+TD288 ? ␅
+TD471437 ␆
+TD109 ? 
+TD119 question done
+TD52381 📋> ␅
+TD9999057 ␆squareword.org 1786: 8 guesses
+TD113 📋> squareword.org 1786: 8 guesses
+TD12 📋> ␅
+TD50 ␆
+TD9 📋> 
+TD7 📋> ␅
+TD16 ␆🟩🟨🟨🟩🟩
+TD8 📋> 🟩🟨🟨🟩🟩
+TD5 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD6 📋> 🟩🟩🟩🟩🟩
+TD8 📋> ␅
+TD9 ␆🟨🟨🟩🟨🟩
+TD7 📋> 🟨🟨🟩🟨🟩
+TD8 📋> ␅
+TD10 ␆🟨🟨🟨🟨🟩
+TD5 📋> 🟨🟨🟨🟨🟩
+TD7 📋> ␅
+TD9 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD6 📋> ␅
+TD11 ␆
+TD6 📋> 
+TD6 📋> ␅
+TD14 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD6 📋> ␅
+TD83795 ␆#squareword #squareword1786
+TD81 📋> #squareword #squareword1786
+TD11 📋> ␅
+TD216208 ␄
+TD194 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1786: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1786"}
+TD877 result: "squareword.org 1786: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1786"
+TD205 📆 2026-12-22 ? ␅
+TD370516 ␆
+TD113 📆 2026-12-22 ? 
