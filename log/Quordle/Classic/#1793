@@ -1,0 +1,201 @@
+T124.31156107599963 now: 2026-12-22T09:23:27EST
+TD166 site: https://www.merriam-webster.com/games/quordle/#/
+TD23 wordlist: nwl2023.txt
+TD7 num_words: 4
+TD135  ...␅
+TD238104 ␆
+TD111  ...
+TD745771 > ␅
+TD4362935 ␆* 
+TD82 > * 
+TD87987 ? ␅
+TD4502092 ␆1
+TD108 ? 1
+TD175 questioning: ursae
+TD187 Classic #1 _____? ␅
+TD6086253 ␆nnMnn
+TD120 Classic #1 _____? nnMnn
+TD587 attempt: 0 URSAE n n m n n
+TD137 Classic #2 _____? ␅
+TD1379567 ␆nYnnM
+TD96 Classic #2 _____? nYnnM
+TD262 attempt: 1 URSAE n Y n n m
+TD104 Classic #3 _____? ␅
+TD1799508 ␆MnMnn
+TD93 Classic #3 _____? MnMnn
+TD244 attempt: 2 URSAE m n m n n
+TD104 Classic #4 _____? ␅
+TD1659377 ␆MMnYn
+TD104 Classic #4 _____? MMnYn
+TD262 attempt: 3 URSAE m m n Y n
+TD741666 > ␅
+TD795113 ␆*
+TD109 > *
+TD6113 ? ␅
+TD2992540 ␆1
+TD138 ? 1
+TD242 questioning: kilts
+TD365 Classic #1 _____ ~S -AERU? ␅
+TD2666610 ␆nMMMM
+TD128 Classic #1 _____ ~S -AERU? nMMMM
+TD312 attempt: 0 KILTS n m m m m
+TD338 Classic #2 _R___ ~E -ASU? ␅
+TD1207393 ␆nnnnn
+TD96 Classic #2 _R___ ~E -ASU? nnnnn
+TD259 attempt: 1 KILTS n n n n n
+TD115 Classic #3 _____ ~SU -AER? ␅
+TD1269149 ␆nnnnM
+TD96 Classic #3 _____ ~SU -AER? nnnnM
+TD241 attempt: 2 KILTS n n n n m
+TD142 Classic #4 ___A_ ~RU -ES? ␅
+TD1110408 ␆nnMnn
+TD95 Classic #4 ___A_ ~RU -ES? nnMnn
+TD263 attempt: 3 KILTS n n m n n
+TD786025 > ␅
+TD835604 ␆*
+TD74 > *
+TD804 ? ␅
+TD968957 ␆1
+TD105 ? 1
+TD193 questioning: credo
+TD203 Classic #1 _____ ~ILST -AEKRU? ␅
+TD2686505 ␆nnnnn
+TD96 Classic #1 _____ ~ILST -AEKRU? nnnnn
+TD246 attempt: 0 CREDO n n n n n
+TD127 Classic #2 _R___ ~E -AIKLSTU? ␅
+TD1460512 ␆nYYMn
+TD96 Classic #2 _R___ ~E -AIKLSTU? nYYMn
+TD246 attempt: 1 CREDO n Y Y m n
+TD118 Classic #3 _____ ~SU -AEIKLRT? ␅
+TD1134702 ␆nnnnn
+TD92 Classic #3 _____ ~SU -AEIKLRT? nnnnn
+TD184 attempt: 2 CREDO n n n n n
+TD98 Classic #4 ___A_ ~LRU -EIKST? ␅
+TD1170103 ␆nMnnn
+TD133 Classic #4 ___A_ ~LRU -EIKST? nMnnn
+TD308 attempt: 3 CREDO n m n n n
+TD660321 > ␅
+TD1364029 ␆*
+TD103 > *
+TD674 ? ␅
+TD4193279 ␆5
+TD110 ? 5
+TD193 questioning: swung
+TD202 Classic #1 _____ ~ILST -ACDEKORU? ␅
+TD3254652 ␆Ynnnn
+TD77 Classic #1 _____ ~ILST -ACDEKORU? Ynnnn
+TD191 attempt: 0 SWUNG Y n n n n
+TD164 Classic #2 _RE__ ~D -ACIKLOSTU? ␅
+TD1227255 ␆nnnnn
+TD72 Classic #2 _RE__ ~D -ACIKLOSTU? nnnnn
+TD173 attempt: 1 SWUNG n n n n n
+TD88 Classic #3 _____ ~SU -ACDEIKLORT? ␅
+TD1651792 ␆YnYnn
+TD82 Classic #3 _____ ~SU -ACDEIKLORT? YnYnn
+TD231 attempt: 2 SWUNG Y n Y n n
+TD98 Classic #4 ___A_ ~LRU -CDEIKOST? ␅
+TD1087936 ␆nnMnn
+TD109 Classic #4 ___A_ ~LRU -CDEIKOST? nnMnn
+TD240 attempt: 3 SWUNG n n m n n
+TD720097 > ␅
+TD820409 ␆*
+TD155 > *
+TD1210 ? ␅
+TD3715148 ␆3
+TD104 ? 3
+TD260 questioning: shush
+TD218 Classic #1 S____ ~ILT -ACDEGKNORUW? ␅
+TD3593949 ␆Ynnnn
+TD76 Classic #1 S____ ~ILT -ACDEGKNORUW? Ynnnn
+TD181 attempt: 0 SHUSH Y n n n n
+TD100 Classic #2 _RE__ ~D -ACGIKLNOSTUW? ␅
+TD1064905 ␆nnnnn
+TD85 Classic #2 _RE__ ~D -ACGIKLNOSTUW? nnnnn
+TD173 attempt: 1 SHUSH n n n n n
+TD105 Classic #3 S_U__ -ACDEGIKLNORTW? ␅
+TD2211463 ␆YYYYY
+TD80 Classic #3 S_U__ -ACDEGIKLNORTW? YYYYY
+TD184 attempt: 2 SHUSH Y Y Y Y Y
+TD101 Classic #4 ___A_ ~LRU -CDEGIKNOSTW? ␅
+TD1253083 ␆nnMnn
+TD76 Classic #4 ___A_ ~LRU -CDEGIKNOSTW? nnMnn
+TD173 attempt: 3 SHUSH n n m n n
+TD501997 > ␅
+TD720208 ␆*
+TD78 > *
+TD535 ? ␅
+TD2074061 ␆3
+TD108 ? 3
+TD189 questioning: breed
+TD190 Classic #1 S____ ~ILT -ACDEGHKNORUW? ␅
+TD3066921 ␆nnnnn
+TD74 Classic #1 S____ ~ILT -ACDEGHKNORUW? nnnnn
+TD190 attempt: 0 BREED n n n n n
+TD104 Classic #2 _RE__ ~D -ACGHIKLNOSTUW? ␅
+TD1108988 ␆YYYYY
+TD122 Classic #2 _RE__ ~D -ACGHIKLNOSTUW? YYYYY
+TD774 attempt: 1 BREED Y Y Y Y Y
+TD302 Classic #4 ___A_ ~LRU -CDEGHIKNOSTW? ␅
+TD1216119 ␆nMnnn
+TD94 Classic #4 ___A_ ~LRU -CDEGHIKNOSTW? nMnnn
+TD232 attempt: 3 BREED n m n n n
+TD361092 > ␅
+TD739145 ␆*
+TD102 > *
+TD652 ? ␅
+TD3991381 ␆2
+TD127 ? 2
+TD232 questioning: spilt
+TD255 Classic #1 S____ ~ILT -ABCDEGHKNORUW? ␅
+TD3091956 ␆YnYYY
+TD90 Classic #1 S____ ~ILT -ABCDEGHKNORUW? YnYYY
+TD255 attempt: 0 SPILT Y n Y Y Y
+TD145 Classic #4 ___A_ ~LRU -BCDEGHIKNOSTW? ␅
+TD1446290 ␆nnnMn
+TD138 Classic #4 ___A_ ~LRU -BCDEGHIKNOSTW? nnnMn
+TD341 attempt: 3 SPILT n n n m n
+TD358414 > ␅
+TD647639 ␆*
+TD81 > *
+TD324 questioning: stilt
+TD123 Classic #1 S_ILT -ABCDEGHKNOPRUW? ␅
+TD3143778 ␆YYYYY
+TD77 Classic #1 S_ILT -ABCDEGHKNOPRUW? YYYYY
+TD198 attempt: 0 STILT Y Y Y Y Y
+TD117 Classic #4 ___A_ ~LRU -BCDEGHIKNOPSTW? ␅
+TD1299945 ␆nnnMn
+TD123 Classic #4 ___A_ ~LRU -BCDEGHIKNOPSTW? nnnMn
+TD568 attempt: 3 STILT n n n m n
+TD196029 > ␅
+TD765787 ␆*
+TD75 > *
+TD448 ? ␅
+TD3327193 ␆2
+TD115 ? 2
+TD190 questioning: mural
+TD266 Classic #4 ___A_ ~LRU -BCDEGHIKNOPSTW? ␅
+TD3523735 ␆YYYYY
+TD114 Classic #4 ___A_ ~LRU -BCDEGHIKNOPSTW? YYYYY
+TD287 attempt: 3 MURAL Y Y Y Y Y
+TD129 📋> ␅
+TD4157754 ␆🙂 Daily Quordle 1793
+TD104 📋> 🙂 Daily Quordle 1793
+TD12 📋> ␅
+TD52 ␆8️⃣6️⃣
+TD7 📋> 8️⃣6️⃣
+TD6 📋> ␅
+TD11 ␆5️⃣9️⃣
+TD5 📋> 5️⃣9️⃣
+TD5 📋> ␅
+TD12 ␆m-w.com/games/quordle/
+TD6 📋> m-w.com/games/quordle/
+TD5 📋> ␅
+TD134427 ␆
+TD73 📋> 
+TD12 📋> ␅
+TD162752 ␄
+TD208 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1793\n8\ufe0f\u20e36\ufe0f\u20e3\n5\ufe0f\u20e39\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1724 result: "\ud83d\ude42 Daily Quordle 1793\n8\ufe0f\u20e36\ufe0f\u20e3\n5\ufe0f\u20e39\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD102 📆 2026-12-22 ? ␅
+TD194272 ␆
+TD75 📆 2026-12-22 ? 
