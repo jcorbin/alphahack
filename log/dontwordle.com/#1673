@@ -1,0 +1,189 @@
+T51927.307741357006 now: 2026-12-22T09:19:01EST
+TD66 site: dontwordle.com
+TD9 wordlist: nwl2023.txt
+TD21  ...␅
+TD470770 ␆
+TD107  ...
+TD131 1> ␅
+TD7688815 ␆*
+TD106 1> *
+TD361688 ? ␅
+TD26931474 ␄
+TD121 <EOF>
+TD105 1> ␅
+TD2205220 ␆* -bot 10
+TD111 1> * -bot 10
+TD280780 ? ␅
+TD10864256 ␆7
+TD118 ? 7
+TD331 📋 "races" ? ␅
+TD4900929 ␆YnnMn
+TD79 📋 "races" ? YnnMn
+TD250 tried: RACES Y n n m n
+TD184 2> ␅
+TD1589301 ␆undo
+TD110 2> undo
+TD154 undo
+TD154 1> ␅
+TD8438814 ␆* :v [races] -bot 10
+TD106 1> * :v [races] -bot 10
+TD320098 ? ␅
+TD5276480 ␆1
+TD86 ? 1
+TD194 📋 "litho" ? ␅
+TD4158968 ␆nnnnn
+TD111 📋 "litho" ? nnnnn
+TD239 tried: LITHO n n n n n
+TD202 2> ␅
+TD1125201 ␆undo
+TD78 2> undo
+TD115 undo
+TD107 1> ␅
+TD3353894 ␆* 1
+TD75 1> * 1
+TD221921 📋 "halal" ? ␅
+TD3674568 ␆nnnnn
+TD77 📋 "halal" ? nnnnn
+TD157 tried: HALAL n n n n n
+TD146 2> ␅
+TD574539 ␆* 1
+TD78 2> * 1
+TD202410 📋 "buzzy" ? ␅
+TD3780217 ␆nMnnn
+TD158 📋 "buzzy" ? nMnnn
+TD214 tried: BUZZY n m n n n
+TD182 3> ␅
+TD1035475 ␆undo
+TD143 3> undo
+TD146 undo
+TD189 2> ␅
+TD2406886 ␆* 1
+TD352 2> * 1
+TD198139 📋 "boobs" ? ␅
+TD4155627 ␆nnnnn
+TD78 📋 "boobs" ? nnnnn
+TD162 tried: BOOBS n n n n n
+TD153 3> ␅
+TD853837 ␆* 1
+TD105 3> * 1
+TD177818 📋 "immix" ? ␅
+TD3761516 ␆nnnnn
+TD116 📋 "immix" ? nnnnn
+TD241 tried: IMMIX n n n n n
+TD223 4> ␅
+TD1874991 ␆* 1
+TD122 4> * 1
+TD352555 📋 "crypt" ? ␅
+TD11460098 ␆nMnnn
+TD104 📋 "crypt" ? nMnnn
+TD217 tried: CRYPT n m n n n
+TD242 5> ␅
+TD1200504 ␆*
+TD106 5> *
+TD364847 📋 "knurr" ? ␅
+TD7224505 ␆nMMMM
+TD135 📋 "knurr" ? nMMMM
+TD209 tried: KNURR n m m m m
+TD214 6> ␅
+TD787759 ␆undo
+TD117 6> undo
+TD162 undo
+TD354 5> ␅
+TD2256421 ␆*
+TD168 5> *
+TD379051 ? ␅
+TD1004894 ␆1
+TD74 ? 1
+TD178 📋 "defer" ? ␅
+TD4472953 ␆nYnnM
+TD105 📋 "defer" ? nYnnM
+TD219 tried: DEFER n Y n n m
+TD231 6> ␅
+TD903398 ␆undo
+TD119 6> undo
+TD160 undo
+T25.860996388000785 now: 2026-12-22T09:21:49EST
+TD160 5> ␅
+TD1560941 ␆*
+TD127 5> *
+TD410676 ? ␅
+TD16730951 ␄
+TD158 <EOF>
+TD187 5> ␅
+TD4886483 ␆* -sans :v [ER]
+TD113 5> * -sans :v [ER]
+TD165866 5> ␅
+TD8184742 ␆*-sans :v [eu]
+TD128 5> *-sans :v [eu]
+TD222 5> ␅
+TD4541836 ␆* -sans :v [eu]
+TD151 5> * -sans :v [eu]
+TD81517 5> ␅
+TD12365815 ␆* -sans :v [NR]
+TD111 5> * -sans :v [NR]
+TD173905 5> ␅
+TD1298312 ␆*
+TD110 5> *
+TD335419 ? ␅
+TD2471618 ␆10
+TD153 ? 10
+TD284 📋 "rewed" ? ␅
+TD4417761 ␆YYnnn
+TD122 📋 "rewed" ? YYnnn
+TD396 tried: REWED Y Y n n n
+TD221 6> ␅
+TD485138 ␆*
+TD105 6> *
+TD307819 📋 "reeve" ? ␅
+TD4146766 ␄
+TD146 <EOF>
+TD205 6> ␅
+TD1216395 ␆* -sans
+TD128 6> * -sans
+TD155014 ? ␅
+TD12017978 ␆2
+TD71 ? 2
+TD199 📋 "rerun" ? ␅
+TD1368130 ␆YYYYY
+TD133 📋 "rerun" ? YYYYY
+TD235 tried: RERUN Y Y Y Y Y
+TD215 📋> ␅
+TD3816151 ␆Don't Wordle 1673 - WORDLED
+TD79 📋> Don't Wordle 1673 - WORDLED
+TD15 📋> ␅
+TD33 ␆I must admit that I Wordled!
+TD6 📋> I must admit that I Wordled!
+TD5 📋> ␅
+TD14 ␆⬜⬜⬜⬜⬜4961
+TD6 📋> ⬜⬜⬜⬜⬜4961
+TD4 📋> ␅
+TD10 ␆⬜⬜⬜⬜⬜1177
+TD4 📋> ⬜⬜⬜⬜⬜1177
+TD4 📋> ␅
+TD9 ␆⬜⬜⬜⬜⬜466
+TD4 📋> ⬜⬜⬜⬜⬜466
+TD4 📋> ␅
+TD10 ␆⬜🟨⬜⬜⬜46
+TD4 📋> ⬜🟨⬜⬜⬜46
+TD4 📋> ␅
+TD9 ␆🟩🟩⬜⬜⬜2
+TD4 📋> 🟩🟩⬜⬜⬜2
+TD4 📋> ␅
+TD9 ␆🟩🟩🟩🟩🟩0
+TD4 📋> 🟩🟩🟩🟩🟩0
+TD4 📋> ␅
+TD10 ␆Undos used: 5
+TD4 📋> Undos used: 5
+TD5 📋> ␅
+TD9 ␆
+TD16 📋> 
+TD5 📋> ␅
+TD197201 ␆https://dontwordle.com
+TD75 📋> https://dontwordle.com
+TD11 📋> ␅
+TD185847 ␄
+TD212 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Don't Wordle 1673 - WORDLED\nI must admit that I Wordled!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c4961\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1177\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c466\n\u2b1c\ud83d\udfe8\u2b1c\u2b1c\u2b1c46\n\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\u2b1c2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe90\nUndos used: 5\n\nhttps://dontwordle.com"}
+TD1537 result: "Don't Wordle 1673 - WORDLED\nI must admit that I Wordled!\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c4961\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c1177\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c466\n\u2b1c\ud83d\udfe8\u2b1c\u2b1c\u2b1c46\n\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\u2b1c2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe90\nUndos used: 5\n\nhttps://dontwordle.com"
+TD224 📆 2026-12-22 ? ␅
+TD330433 ␆
+TD111 📆 2026-12-22 ? 
