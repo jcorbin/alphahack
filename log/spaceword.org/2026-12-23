@@ -1845,3 +1845,50 @@ TD1474 result: "\u2728 Spaceword.org Daily 2026-12-23 \u2728\n\n\ud83c\udfc6 Sco
 TD43523 [prior:2165 bet:2170]> ␅
 TD926810 ␆/store
 TD141 [prior:2165 bet:2170]> /store
+T830.7847689469927 now: 2026-12-23T16:53:27EST
+TD44403 [prior:2165 bet:2170]> ␅
+TD73513889 ␆/res
+TD92 [prior:2165 bet:2170]> /res
+TD173 📋> ␅
+TD1504811 ␆✨ Spaceword.org Daily 2026-12-23 ✨
+TD113 📋> ✨ Spaceword.org Daily 2026-12-23 ✨
+TD14 📋> ␅
+TD55 ␆
+TD6 📋> 
+TD5 📋> ␅
+TD12 ␆🏆 Score: 2170
+TD5 📋> 🏆 Score: 2170
+TD4 📋> ␅
+TD11 ␆🏅 Rank: 74/230 👏
+TD4 📋> 🏅 Rank: 74/230 👏
+TD4 📋> ␅
+TD11 ␆🧩 Tiles: 21/21 ✅
+TD4 📋> 🧩 Tiles: 21/21 ✅
+TD4 📋> ␅
+TD10 ␆📏 Space Bonus: +70
+TD4 📋> 📏 Space Bonus: +70
+TD4 📋> ␅
+TD10 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD10 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD10 ␆Play at https://spaceword.org
+TD4 📋> Play at https://spaceword.org
+TD5 📋> ␅
+TD303191 ␆#spaceword
+TD106 📋> #spaceword
+TD12 📋> ␅
+TD420550 ␄
+TD428 pasted: {"subject": "content", "method": "read:must:stdin", "content": "\u2728 Spaceword.org Daily 2026-12-23 \u2728\n\n\ud83c\udfc6 Score: 2170\n\ud83c\udfc5 Rank: 74/230 \ud83d\udc4f\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +70\n\n\nPlay at https://spaceword.org\n#spaceword"}
+TD418 result: "\u2728 Spaceword.org Daily 2026-12-23 \u2728\n\n\ud83c\udfc6 Score: 2170\n\ud83c\udfc5 Rank: 74/230 \ud83d\udc4f\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +70\n\n\nPlay at https://spaceword.org\n#spaceword"
+TD45134 [prior:2170]> ␅
+TD1270462 ␆/res
+TD337 [prior:2170]> /res
+TD225 📋> ␅
+TD1215802 ␄
+TD391 pasted: {"subject": "content", "method": "read:must:stdin", "content": ""}
+TD43482 [prior:2170]> ␅
+TD955498 ␆/store
+TD320 [prior:2170]> /store
