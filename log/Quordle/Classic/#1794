@@ -1,0 +1,150 @@
+T39260.233576053986 now: 2026-12-23T16:23:57EST
+TD157 site: https://www.merriam-webster.com/games/quordle/#/
+TD26 wordlist: nwl2023.txt
+TD11 num_words: 4
+TD264  ...␅
+TD441662 ␆
+TD109  ...
+TD750083 > ␅
+TD5649055 ␆*
+TD97 > *
+TD94068 ? ␅
+TD1641458 ␆2
+TD75 ? 2
+TD145 questioning: saner
+TD149 Classic #1 _____? ␅
+TD2575900 ␆nnnMn
+TD87 Classic #1 _____? nnnMn
+TD444 attempt: 0 SANER n n n m n
+TD140 Classic #2 _____? ␅
+TD1346518 ␆nMnnM
+TD88 Classic #2 _____? nMnnM
+TD215 attempt: 1 SANER n m n n m
+TD112 Classic #3 _____? ␅
+TD1327544 ␆nYnMn
+TD99 Classic #3 _____? nYnMn
+TD249 attempt: 2 SANER n Y n m n
+TD121 Classic #4 _____? ␅
+TD1318339 ␆nnMnn
+TD100 Classic #4 _____? nnMnn
+TD254 attempt: 3 SANER n n m n n
+TD791528 > ␅
+TD818033 ␆*
+TD96 > *
+TD6026 ? ␅
+TD1189325 ␆1
+TD76 ? 1
+TD142 questioning: yield
+TD164 Classic #1 _____ ~E -ANRS? ␅
+TD2914637 ␆MnMnn
+TD94 Classic #1 _____ ~E -ANRS? MnMnn
+TD279 attempt: 0 YIELD m n m n n
+TD119 Classic #2 _____ ~AR -ENS? ␅
+TD1672927 ␆nnnnn
+TD99 Classic #2 _____ ~AR -ENS? nnnnn
+TD285 attempt: 1 YIELD n n n n n
+TD125 Classic #3 _A___ ~E -NRS? ␅
+TD1450733 ␆nnMYn
+TD331 Classic #3 _A___ ~E -NRS? nnMYn
+TD497 attempt: 2 YIELD n n m Y n
+TD238 Classic #4 _____ ~N -AERS? ␅
+TD1436531 ␆nMnMY
+TD98 Classic #4 _____ ~N -AERS? nMnMY
+TD286 attempt: 3 YIELD n m n m Y
+TD766600 > ␅
+TD728942 ␆*
+TD84 > *
+TD332 questioning: blind
+TD117 Classic #1 _____ ~EY -ADILNRS? ␅
+TD2883985 ␆nnnnn
+TD81 Classic #1 _____ ~EY -ADILNRS? nnnnn
+TD190 attempt: 0 BLIND n n n n n
+TD100 Classic #2 _____ ~AR -DEILNSY? ␅
+TD1532056 ␆Mnnnn
+TD207 Classic #2 _____ ~AR -DEILNSY? Mnnnn
+TD304 attempt: 1 BLIND m n n n n
+TD222 Classic #3 _A_L_ ~E -DINRSY? ␅
+TD1741517 ␆MMnnn
+TD98 Classic #3 _A_L_ ~E -DINRSY? MMnnn
+TD253 attempt: 2 BLIND m m n n n
+TD126 Classic #4 ____D ~ILN -AERSY? ␅
+TD1908323 ␆YYYYY
+TD148 Classic #4 ____D ~ILN -AERSY? YYYYY
+TD196 attempt: 3 BLIND Y Y Y Y Y
+TD589225 > ␅
+TD894532 ␆*
+TD74 > *
+TD746 ? ␅
+TD1631007 ␆2
+TD111 ? 2
+TD185 questioning: empty
+TD188 Classic #1 _____ ~EY -ABDILNRS? ␅
+TD2925245 ␆MnMYY
+TD98 Classic #1 _____ ~EY -ABDILNRS? MnMYY
+TD275 attempt: 0 EMPTY m n m Y Y
+TD126 Classic #2 _____ ~ABR -DEILNSY? ␅
+TD1238179 ␆nnnnn
+TD155 Classic #2 _____ ~ABR -DEILNSY? nnnnn
+TD258 attempt: 1 EMPTY n n n n n
+TD128 Classic #3 _A_L_ ~BE -DINRSY? ␅
+TD1410988 ␆Mnnnn
+TD112 Classic #3 _A_L_ ~BE -DINRSY? Mnnnn
+TD259 attempt: 2 EMPTY m n n n n
+TD622357 > ␅
+TD670207 ␆*
+TD75 > *
+TD336 questioning: petty
+TD123 Classic #1 ___TY ~EP -ABDILMNRS? ␅
+TD3040585 ␆YYYYY
+TD73 Classic #1 ___TY ~EP -ABDILMNRS? YYYYY
+TD179 attempt: 0 PETTY Y Y Y Y Y
+TD101 Classic #2 _____ ~ABR -DEILMNPSTY? ␅
+TD1318201 ␆nnnnn
+TD77 Classic #2 _____ ~ABR -DEILMNPSTY? nnnnn
+TD177 attempt: 1 PETTY n n n n n
+TD119 Classic #3 _A_L_ ~BE -DIMNPRSTY? ␅
+TD2295758 ␆nMnnn
+TD75 Classic #3 _A_L_ ~BE -DIMNPRSTY? nMnnn
+TD184 attempt: 2 PETTY n m n n n
+TD444864 > ␅
+TD670320 ␆*
+TD166 > *
+TD505 questioning: cobra
+TD221 Classic #2 _____ ~ABR -DEILMNPSTY? ␅
+TD3047148 ␆YYYYY
+TD95 Classic #2 _____ ~ABR -DEILMNPSTY? YYYYY
+TD230 attempt: 1 COBRA Y Y Y Y Y
+TD244 Classic #3 _A_L_ ~BE -DIMNPRSTY? ␅
+TD1860719 ␆YnYnm
+TD74 Classic #3 _A_L_ ~BE -DIMNPRSTY? YnYnm
+TD191 attempt: 2 COBRA Y n Y n m
+TD168773 > ␅
+TD1175462 ␆*
+TD78 > *
+TD338 questioning: cable
+TD126 Classic #3 CABL_ ~E -DIMNOPRSTY? ␅
+TD3133027 ␆YYYYY
+TD75 Classic #3 CABL_ ~E -DIMNOPRSTY? YYYYY
+TD176 attempt: 2 CABLE Y Y Y Y Y
+TD81 📋> ␅
+TD6316715 ␆🙂 Daily Quordle 1794
+TD114 📋> 🙂 Daily Quordle 1794
+TD13 📋> ␅
+TD55 ␆5️⃣6️⃣
+TD7 📋> 5️⃣6️⃣
+TD6 📋> ␅
+TD19 ␆7️⃣3️⃣
+TD6 📋> 7️⃣3️⃣
+TD5 📋> ␅
+TD13 ␆m-w.com/games/quordle/
+TD6 📋> m-w.com/games/quordle/
+TD4 📋> ␅
+TD112563 ␆
+TD76 📋> 
+TD11 📋> ␅
+TD188173 ␄
+TD231 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1794\n5\ufe0f\u20e36\ufe0f\u20e3\n7\ufe0f\u20e33\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD2849 result: "\ud83d\ude42 Daily Quordle 1794\n5\ufe0f\u20e36\ufe0f\u20e3\n7\ufe0f\u20e33\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD405 📆 2026-12-23 ? ␅
+TD317199 ␆
+TD101 📆 2026-12-23 ? 
