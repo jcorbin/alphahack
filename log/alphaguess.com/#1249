@@ -1,0 +1,92 @@
+T112.83163108798908 now: 2026-12-24T13:52:42EST
+TD97 site: alphaguess.com
+TD160477 loaded 196498 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (106 words excluded) asof b750a18faa001a75e8be7458c030ebcadf528c3b
+TD104  ...␅
+TD430052 ␆
+TD125  ...
+TD188 [0 : 98135 : 196498] mac? ␅
+TD613442968 ␆
+TD70 [0 : 98135 : 196498] mac? 
+TD66 [0 : 98135 : 196498] mac? ␅
+TD1952018 ␆b
+TD79 [0 : 98135 : 196498] mac? b
+TD88 progress: -1 98135 mac
+TD98 [0 : 49063 : 98135] disturb? ␅
+TD1447601 ␆b
+TD61 [0 : 49063 : 98135] disturb? b
+TD60 progress: -1 49063 disturb
+TD63 [0 : 24522 : 49063] carabin? ␅
+TD1328048 ␆b
+TD181 [0 : 24522 : 49063] carabin? b
+TD148 progress: -1 24522 carabin
+TD153 [0 : 12254 : 24522] bail? ␅
+TD1399866 ␆a
+TD185 [0 : 12254 : 24522] bail? a
+TD162 progress: 1 12254 bail
+TD192 [12255 : 18351 : 24522] boat? ␅
+TD1702915 ␆b
+TD148 [12255 : 18351 : 24522] boat? b
+TD125 progress: -1 18351 boat
+TD123 [12255 : 13801 : 18351] be? ␅
+TD1304920 ␆a
+TD169 [12255 : 13801 : 18351] be? a
+TD152 progress: 1 13801 be
+TD172 [13802 : 15813 : 18351] bi? ␅
+TD1278288 ␆a
+TD78 [13802 : 15813 : 18351] bi? a
+TD108 progress: 1 15813 bi
+TD104 [15814 : 17076 : 18351] bitch? ␅
+TD1447987 ␆a
+TD109 [15814 : 17076 : 18351] bitch? a
+TD112 progress: 1 17076 bitch
+TD250 [17077 : 17713 : 18351] blin? ␅
+TD1335057 ␆b
+TD61 [17077 : 17713 : 18351] blin? b
+TD63 progress: -1 17713 blin
+TD60 [17077 : 17391 : 17713] blame? ␅
+TD1312029 ␆a
+TD145 [17077 : 17391 : 17713] blame? a
+TD130 progress: 1 17391 blame
+TD151 [17392 : 17551 : 17713] blaw? ␅
+TD1264225 ␆a
+TD79 [17392 : 17551 : 17713] blaw? a
+TD90 progress: 1 17551 blaw
+TD281 [17552 : 17633 : 17713] blemish? ␅
+TD1270742 ␆az
+TD63 [17552 : 17633 : 17713] blemish? az
+TD97 [17552 : 17633 : 17713] blemish? ␅
+TD1616251 ␆a
+TD108 [17552 : 17633 : 17713] blemish? a
+TD114 progress: 1 17633 blemish
+TD132 [17634 : 17670 : 17713] bless? ␅
+TD1631781 ␆a
+TD135 [17634 : 17670 : 17713] bless? a
+TD139 progress: 1 17670 bless
+TD139 [17671 : 17689 : 17713] blew? ␅
+TD3263189 ␆it
+TD81 [17671 : 17689 : 17713] blew? it
+TD90 progress: 0 17689 blew
+TD54 [17671 : 17689 : 17713] <Done>.
+TD98 📋> ␅
+TD4143955 ␆🧩 Puzzle #1249
+TD114 📋> 🧩 Puzzle #1249
+TD13 📋> ␅
+TD41 ␆🤔 14 guesses
+TD7 📋> 🤔 14 guesses
+TD6 📋> ␅
+TD13 ␆⏱️ 19s
+TD7 📋> ⏱️ 19s
+TD5 📋> ␅
+TD127435 ␆🔗 alphaguess.com/1249
+TD71 📋> 🔗 alphaguess.com/1249
+TD9 📋> ␅
+TD232093 ␄
+TD203 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1249\n\ud83e\udd14 14 guesses\n\u23f1\ufe0f 19s\n\ud83d\udd17 alphaguess.com/1249"}
+TD113 result: "\ud83e\udde9 Puzzle #1249\n\ud83e\udd14 14 guesses\n\u23f1\ufe0f 19s\n\ud83d\udd17 alphaguess.com/1249"
+TD14 result puzzle: 1249
+TD7 result guesses: 14
+TD6 result time: 19s
+TD5 result link: alphaguess.com/1249
+TD122 📆 2026-12-24 ? ␅
+TD647405 ␆
+TD75 📆 2026-12-24 ? 
