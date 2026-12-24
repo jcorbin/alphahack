@@ -1,6 +1,7 @@
 # 2026-12-24
 
 - 🔗 spaceword.org 🧩 2026-12-23 🏗️ score 2170 current ranking 74/230 ⏱️ 0:14:51.462248
+- 🔗 wordgrid 🧩 #936 🟪 rarity:0.39 ⏱️ 0:04:02.176589
 
 ## WIP
 
@@ -259,3 +260,11 @@
       _ _ _ _ _ _ _ _ _ _   
       _ _ _ _ _ _ _ _ _ _   
 
+
+# [wordgrid](https://wordgrid.clevergoat.com/) 🧩 #936 🟪 rarity:0.39 ⏱️ 0:04:02.176589
+
+📜 1 sessions
+🌌 🦄 🌌
+🦄 🌌 🦄
+🌌 🌌 🌌
+Rarity: 0.39 🟪
