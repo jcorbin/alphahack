@@ -1,0 +1,233 @@
+T1697.2304092179984 now: 2026-12-24T14:19:07EST
+TD91 site: squareword.org
+TD21 wordlist: nwl2023.txt
+TD27  ...␅
+TD391417 ␆
+TD61  ...
+TD44 🧩  ? ␅
+TD7447313 ␆#1788
+TD130 🧩  ? #1788
+TD392 puzzle_id: #1788
+TD380 > ␅
+TD1591476 ␆*
+TD112 > *
+TD251974 try? ␅
+TD731741 ␆1
+TD89 try? 1
+TD271 questioning: ["lears", "#5"]
+TD287 #1 <IndexError>  📋 "lears" ? ␅
+TD3711480 ␆L____
+TD107 #1 <IndexError>  📋 "lears" ? L____
+TD803 attempt 0 LEARS Y n n n n
+TD227 #2 <IndexError>  📋 "lears" ? ␅
+TD2398464 ␆__A__ ~ E
+TD102 #2 <IndexError>  📋 "lears" ? __A__ ~ E
+TD266 attempt 1 LEARS n m Y n n
+TD131 #3 <IndexError>  📋 "lears" ? ␅
+TD2153742 ␆_____ ~ EAR
+TD236 #3 <IndexError>  📋 "lears" ? _____ ~ EAR
+TD383 attempt 2 LEARS n m m m n
+TD147 #4 <IndexError>  📋 "lears" ? ␅
+TD2349327 ␆_____ ~ LEA
+TD115 #4 <IndexError>  📋 "lears" ? _____ ~ LEA
+TD279 attempt 3 LEARS m m m n n
+TD132 #5 <IndexError>  📋 "lears" ? ␅
+TD2151246 ␆_____ ~ LAS
+TD78 #5 <IndexError>  📋 "lears" ? _____ ~ LAS
+TD226 attempt 4 LEARS m n m n m
+TD333 ? ␅
+TD263582 ␆
+TD98 ? 
+TD138 question done
+TD231 > ␅
+TD431304 ␆*
+TD95 > *
+TD770614 try? ␅
+TD1101288 ␄
+TD106 <EOF>
+TD320 > ␅
+TD1600219 ␆* 3
+TD109 > * 3
+TD6167 try? ␅
+TD1449702 ␄
+TD131 <EOF>
+TD358 > ␅
+TD849699 ␆* 4
+TD189 > * 4
+TD4629 try? ␅
+TD816992 ␄
+TD126 <EOF>
+TD368 > ␅
+TD767739 ␆* 5
+TD157 > * 5
+TD5869 try? ␅
+TD785093 ␄
+TD87 <EOF>
+TD208 > ␅
+TD639612 ␆* 3
+TD62 > * 3
+TD4660 try? ␅
+TD10947415 ␆6
+TD69 try? 6
+TD192 questioning: ["cared", "#3"]
+TD202 #1 L____ -AERS  📋 "cared" ? ␅
+TD5183660 ␆.
+TD85 #1 L____ -AERS  📋 "cared" ? .
+TD246 attempt 0 CARED n n n n n
+TD87 #2 __A__ ~E -LRS  📋 "cared" ? ␅
+TD5503734 ␆__A__ ~ ED
+TD85 #2 __A__ ~E -LRS  📋 "cared" ? __A__ ~ ED
+TD221 attempt 1 CARED n n n m m
+TD124 #3 _____ ~AER -LS  📋 "cared" ? ␅
+TD3279388 ␆___E_ ~ AR
+TD76 #3 _____ ~AER -LS  📋 "cared" ? ___E_ ~ AR
+TD223 attempt 2 CARED n m m Y n
+TD134 #4 _____ ~AEL -RS  📋 "cared" ? ␅
+TD2999496 ␆____D ~ LEA
+TD58 #4 _____ ~AEL -RS  📋 "cared" ? ____D ~ LEA
+TD146 attempt 3 CARED n m n m Y
+TD85 #5 _____ ~ALS -ER  📋 "cared" ? ␅
+TD2783883 ␆_A___ ~ LSD
+TD96 #5 _____ ~ALS -ER  📋 "cared" ? _A___ ~ LSD
+TD215 attempt 4 CARED n Y n n m
+TD226 ? ␅
+TD272078 ␆
+TD100 ? 
+TD119 question done
+TD204 > ␅
+TD478932 ␆*
+TD107 > *
+TD761892 questioning: ["evade", "#2"]
+TD159 #1 L____ -ACDERS  📋 "evade" ? ␅
+TD3981944 ␆.
+TD74 #1 L____ -ACDERS  📋 "evade" ? .
+TD225 attempt 0 EVADE n n n n n
+TD89 #2 __A__ ~DE -ACLRS  📋 "evade" ? ␅
+TD839488 ␆/it
+TD79 #2 __A__ ~DE -ACLRS  📋 "evade" ? /it
+TD213 attempt 1 EVADE Y Y Y Y Y
+TD83 #3 ___E_ ~AR -CDLS  📋 "evade" ? ␅
+TD2287679 ␆.
+TD91 #3 ___E_ ~AR -CDLS  📋 "evade" ? .
+TD218 attempt 2 EVADE n n m n n
+TD76 #4 ____D ~AEL -CRS  📋 "evade" ? ␅
+TD2199855 ␆.
+TD114 #4 ____D ~AEL -CRS  📋 "evade" ? .
+TD327 attempt 3 EVADE m n m n m
+TD132 #5 _A___ ~DLS -CER  📋 "evade" ? ␅
+TD1415229 ␆.
+TD66 #5 _A___ ~DLS -CER  📋 "evade" ? .
+TD152 attempt 4 EVADE n n n m n
+TD157 ? ␅
+TD183870 ␆
+TD114 ? 
+TD126 question done
+TD372 > ␅
+TD495408 ␆*
+TD108 > *
+TD745850 questioning: ["lupin", "#1"]
+TD175 #1 L____ -ACDERSV  📋 "lupin" ? ␅
+TD3181770 ␆/it
+TD96 #1 L____ -ACDERSV  📋 "lupin" ? /it
+TD232 attempt 0 LUPIN Y Y Y Y Y
+TD166 #3 ___E_ ~AR -CDELSV  📋 "lupin" ? ␅
+TD4015465 ␆_U_E_ ~ AR
+TD60 #3 ___E_ ~AR -CDELSV  📋 "lupin" ? _U_E_ ~ AR
+TD151 attempt 2 LUPIN n Y n n n
+TD87 #4 ____D ~AEL -CDRSV  📋 "lupin" ? ␅
+TD8839945 ␆____D ~ LEAP
+TD109 #4 ____D ~AEL -CDRSV  📋 "lupin" ? ____D ~ LEAP
+TD306 attempt 3 LUPIN m n m n n
+TD164 #5 _A___ ~DLS -ACERV  📋 "lupin" ? ␅
+TD2904304 ␆.
+TD113 #5 _A___ ~DLS -ACERV  📋 "lupin" ? .
+TD303 attempt 4 LUPIN m n n n n
+TD322 ? ␅
+TD342380 ␆
+TD110 ? 
+TD126 question done
+TD262 > ␅
+TD487378 ␆*
+TD98 > *
+TD1636658 questioning: ["auger", "#3"]
+TD174 #3 _U_E_ ~AR -CDEILNPSV  📋 "auger" ? ␅
+TD3251590 ␆/it
+TD94 #3 _U_E_ ~AR -CDEILNPSV  📋 "auger" ? /it
+TD305 attempt 2 AUGER Y Y Y Y Y
+TD81 #4 ____D ~AELP -CDINRSUV  📋 "auger" ? ␅
+TD1712163 ␆.
+TD133 #4 ____D ~AELP -CDINRSUV  📋 "auger" ? .
+TD306 attempt 3 AUGER m n n m n
+TD110 #5 _A___ ~DLS -ACEINPRUV  📋 "auger" ? ␅
+TD1526835 ␆.
+TD78 #5 _A___ ~DLS -ACEINPRUV  📋 "auger" ? .
+TD229 attempt 4 AUGER n n n n n
+TD303 ? ␅
+TD167542 ␆
+TD113 ? 
+TD123 question done
+TD229 > ␅
+TD399843 ␆*
+TD138 > *
+TD1412248 questioning: ["plead", "#4"]
+TD174 #4 ____D ~AELP -CDGINRSUV  📋 "plead" ? ␅
+TD4874724 ␆/it
+TD111 #4 ____D ~AELP -CDGINRSUV  📋 "plead" ? /it
+TD224 attempt 3 PLEAD Y Y Y Y Y
+TD164 #5 _A___ ~DLS -ACEGINPRUV  📋 "plead" ? ␅
+TD1968259 ␆.
+TD115 #5 _A___ ~DLS -ACEGINPRUV  📋 "plead" ? .
+TD312 attempt 4 PLEAD n m n n m
+TD317 ? ␅
+TD142683 ␆
+TD79 ? 
+TD95 question done
+TD285 > ␅
+TD384222 ␆*
+TD125 > *
+TD1003739 questioning: ["sadly", "#5"]
+TD166 #5 _A___ ~DLS -ACEGINPRUV  📋 "sadly" ? ␅
+TD4338928 ␆/it
+TD62 #5 _A___ ~DLS -ACEGINPRUV  📋 "sadly" ? /it
+TD164 attempt 4 SADLY Y Y Y Y Y
+TD172 ? ␅
+TD359535 ␆
+TD58 ? 
+TD63 question done
+TD29849 📋> ␅
+TD6411034 ␆squareword.org 1788: 7 guesses
+TD90 📋> squareword.org 1788: 7 guesses
+TD12 📋> ␅
+TD40 ␆
+TD5 📋> 
+TD4 📋> ␅
+TD14 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD3 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩
+TD3 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD6 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD6 ␆🟨🟨🟨🟨🟩
+TD3 📋> 🟨🟨🟨🟨🟩
+TD3 📋> ␅
+TD9 ␆🟨🟩🟨🟨🟨
+TD3 📋> 🟨🟩🟨🟨🟨
+TD3 📋> ␅
+TD12 ␆
+TD3 📋> 
+TD3 📋> ␅
+TD34 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD38 📋> ␅
+TD159120 ␆#squareword #squareword1788
+TD154 📋> #squareword #squareword1788
+TD21 📋> ␅
+TD215477 ␄
+TD163 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1788: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1788"}
+TD871 result: "squareword.org 1788: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1788"
+TD95 📆 2026-12-24 ? ␅
+TD383235 ␆
+TD115 📆 2026-12-24 ? 
