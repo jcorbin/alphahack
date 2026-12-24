@@ -1,0 +1,364 @@
+T12.617377836024389 now: 2026-12-23T21:40:12EST
+TD153 site: https://wordgrid.clevergoat.com/
+TD21 wordlist: nwl2023.txt
+TD69 > ␅
+TD3523505 ␆col 1 #4-6
+TD142 > col 1 #4-6
+TD808 rule col: 1 #4-6
+TD125 > ␅
+TD5597529 ␆col 2 ![DIR]
+TD140 > col 2 ![DIR]
+TD910 rule col: 2 ![DIR]
+TD118 > ␅
+TD3304750 ␆col 3 +T
+TD139 > col 3 +T
+TD710 rule col: 3 +T
+TD125 > ␅
+TD3273072 ␆row 1 ~OG
+TD142 > row 1 ~OG
+TD422 rule row: 1 ~OG
+TD127 > ␅
+TD3630674 ␆row 2 ~ES$
+TD138 > row 2 ~ES$
+TD461 rule row: 2 ~ES$
+TD128 > ␅
+TD3090133 ␆row 3 ~EP
+TD132 > row 3 ~EP
+TD400 rule row: 3 ~EP
+TD110 > ␅
+TD580972 ␆
+TD145 > 
+TD274 > ␅
+TD3567105 ␆*
+TD97 > *
+TD452175 ? ␅
+TD2715686 ␆1
+TD77 ? 1
+TD138 questioning: 0 bogies
+TD63 🌡️ bogies 📋 ? ␅
+TD4501234 ␆.28
+TD152 🌡️ bogies 📋 ? .28
+TD373 word: 0 bogies 0.28
+TD28 questioning: -1 
+TD105 > ␅
+TD780921 ␆*
+TD130 > *
+TD380280 ? ␅
+TD1766682 ␆1
+TD118 ? 1
+TD176 questioning: 1 hogans
+TD63 🌡️ hogans 📋 ? ␅
+TD3310048 ␆.07
+TD76 🌡️ hogans 📋 ? .07
+TD85 word: 1 hogans 0.07
+TD20 questioning: -1 
+TD94 > ␅
+TD806031 ␆* 1 1
+TD86 > * 1 1
+TD377703 ? ␅
+TD3870583 ␆8
+TD105 ? 8
+TD168 questioning: 0 biogen
+TD69 🌡️ biogen 📋 ? ␅
+TD2856428 ␆.04
+TD78 🌡️ biogen 📋 ? .04
+TD83 word: 0 biogen 0.04
+TD18 questioning: -1 
+TD100 > ␅
+TD443037 ␆*
+TD82 > *
+TD757791 ? ␅
+TD4731726 ␆3
+TD104 ? 3
+TD167 questioning: 2 tautog
+TD55 🌡️ tautog 📋 ? ␅
+TD3404910 ␆.85
+TD98 🌡️ tautog 📋 ? .85
+TD117 word: 2 tautog 0.85
+TD22 questioning: -1 
+TD110 > ␅
+TD477593 ␆*
+TD116 > *
+TD398830 ? ␅
+TD3158131 ␆3
+TD100 ? 3
+TD172 questioning: 3 zaires
+TD56 🌡️ zaires 📋 ? ␅
+TD3177680 ␆0
+TD84 🌡️ zaires 📋 ? 0
+TD81 word: 3 zaires 0.0
+TD18 questioning: -1 
+TD92 > ␅
+TD1248400 ␆* 13
+TD105 > * 13
+TD421 > ␅
+TD1168187 ␆* 1 3
+TD91 > * 1 3
+TD377805 ? ␅
+TD3596030 ␆4
+TD123 ? 4
+TD165 questioning: 6 tepoys
+TD55 🌡️ tepoys 📋 ? ␅
+TD4678557 ␆
+TD100 🌡️ tepoys 📋 ? 
+TD84 questioning: -1 
+TD126 > ␅
+TD1430292 ␆* 1 3
+TD105 > * 1 3
+TD389669 ? ␅
+TD2338366 ␆3
+TD136 ? 3
+TD209 questioning: 6 sepal
+TD136 🌡️ sepal 📋 ? ␅
+TD4296100 ␄
+TD182 <EOF>
+TD217 > ␅
+TD949718 ␆* 1 3
+TD96 > * 1 3
+TD378531 ? ␅
+TD3065795 ␄
+TD110 <EOF>
+TD172 > ␅
+TD1925212 ␆* 3 1
+TD109 > * 3 1
+TD798045 ? ␅
+TD1765160 ␆1
+TD110 ? 1
+TD173 questioning: 2 dittography
+TD57 🌡️ dittography 📋 ? ␅
+TD3151735 ␆.06
+TD96 🌡️ dittography 📋 ? .06
+TD85 word: 2 dittography 0.06
+TD20 questioning: -1 
+TD117 > ␅
+TD564867 ␆*
+TD77 > *
+TD441685 ? ␅
+TD3418532 ␆3
+TD98 ? 3
+TD165 questioning: 4 atones
+TD56 🌡️ atones 📋 ? ␅
+TD3316105 ␆.11
+TD150 🌡️ atones 📋 ? .11
+TD137 word: 4 atones 0.11
+TD27 questioning: -1 
+TD182 > ␅
+TD433211 ␆*
+TD136 > *
+TD792905 ? ␅
+TD3835071 ␆3
+TD102 ? 3
+TD176 questioning: 5 trotlines
+TD59 🌡️ trotlines 📋 ? ␅
+TD3088844 ␆0
+TD117 🌡️ trotlines 📋 ? 0
+TD119 word: 5 trotlines 0.0
+TD24 questioning: -1 
+TD144 > ␅
+TD1092003 ␆* 2 2
+TD86 > * 2 2
+TD427944 ? ␅
+TD2152610 ␆3
+TD76 ? 3
+TD127 questioning: 4 taces
+TD43 🌡️ taces 📋 ? ␅
+TD2842975 ␆.07
+TD108 🌡️ taces 📋 ? .07
+TD128 word: 4 taces 0.07
+TD23 questioning: -1 
+TD170 > ␅
+TD477326 ␆*
+TD76 > *
+TD378294 ? ␅
+TD1918375 ␆10
+TD80 ? 10
+TD137 questioning: 6 tepals
+TD46 🌡️ tepals 📋 ? ␅
+TD3620665 ␆.06
+TD85 🌡️ tepals 📋 ? .06
+TD89 word: 6 tepals 0.06
+TD21 questioning: -1 
+TD116 > ␅
+TD584550 ␆*
+TD110 > *
+TD400841 ? ␅
+TD2174714 ␆5
+TD122 ? 5
+TD187 questioning: 7 cephalous
+TD56 🌡️ cephalous 📋 ? ␅
+TD3028232 ␆.03
+TD136 🌡️ cephalous 📋 ? .03
+TD143 word: 7 cephalous 0.03
+TD23 questioning: -1 
+TD153 > ␅
+TD591842 ␆*
+TD125 > *
+TD810350 ? ␅
+TD2057365 ␆1
+TD101 ? 1
+TD126 questioning: 8 reptant
+TD44 🌡️ reptant 📋 ? ␅
+TD2800258 ␆.11
+TD76 🌡️ reptant 📋 ? .11
+TD83 word: 8 reptant 0.11
+TD17 questioning: -1 
+TD105 > ␅
+TD2981051 ␆* 3 3
+TD156 > * 3 3
+TD684757 ? ␅
+TD1781595 ␆1
+TD113 ? 1
+TD216 questioning: 8 crepitant
+TD56 🌡️ crepitant 📋 ? ␅
+TD2905377 ␆.03
+TD117 🌡️ crepitant 📋 ? .03
+TD115 word: 8 crepitant 0.03
+TD23 questioning: -1 
+TD180 > ␅
+TD5643132 ␆* 2 1
+TD111 > * 2 1
+TD381843 ? ␅
+TD2515299 ␆6
+TD79 ? 6
+TD128 questioning: 1 hyalogens
+TD44 🌡️ hyalogens 📋 ? ␅
+TD4016473 ␆0
+TD108 🌡️ hyalogens 📋 ? 0
+TD105 word: 1 hyalogens 0.0
+TD21 questioning: -1 
+TD126 > ␅
+TD2113936 ␆* 3 1
+TD79 > * 3 1
+TD661794 ? ␅
+TD2340650 ␆8
+TD73 ? 8
+TD121 questioning: 2 teratologic
+TD43 🌡️ teratologic 📋 ? ␅
+TD4256682 ␆.03
+TD116 🌡️ teratologic 📋 ? .03
+TD92 word: 2 teratologic 0.03
+TD22 questioning: -1 
+TD123 > ␅
+TD1486362 ␆* 1 3
+TD101 > * 1 3
+TD374360 ? ␅
+TD3425968 ␆5
+TD205 ? 5
+TD407 questioning: 6 alephs
+TD106 🌡️ alephs 📋 ? ␅
+TD3540634 ␆.11
+TD88 🌡️ alephs 📋 ? .11
+TD92 word: 6 alephs 0.11
+TD21 questioning: -1 
+TD145 > ␅
+TD959120 ␆* 1 3
+TD84 > * 1 3
+TD407214 ? ␅
+TD2630715 ␆6
+TD87 ? 6
+TD124 questioning: 6 epacts
+TD43 🌡️ epacts 📋 ? ␅
+TD3436489 ␆.06
+TD120 🌡️ epacts 📋 ? .06
+TD254 word: 6 epacts 0.06
+TD83 questioning: -1 
+TD151 > ␅
+TD828508 ␆* 1 3
+TD89 > * 1 3
+TD400460 ? ␅
+TD5051085 ␆8
+TD83 ? 8
+TD124 questioning: 6 ephor
+TD45 🌡️ ephor 📋 ? ␅
+TD2968313 ␆.08
+TD118 🌡️ ephor 📋 ? .08
+TD123 word: 6 ephor 0.08
+TD23 questioning: -1 
+TD140 > ␅
+TD863756 ␆* 1 3
+TD77 > * 1 3
+TD397683 ? ␅
+TD2131786 ␆3
+TD112 ? 3
+TD191 questioning: 6 septa
+TD59 🌡️ septa 📋 ? ␅
+TD2604720 ␆.24
+TD106 🌡️ septa 📋 ? .24
+TD119 word: 6 septa 0.24
+TD21 questioning: -1 
+TD121 > ␅
+TD840079 ␆* 1 3
+TD79 > * 1 3
+TD391434 ? ␅
+TD1717603 ␆7
+TD113 ? 7
+TD171 questioning: 6 kepis
+TD61 🌡️ kepis 📋 ? ␅
+TD3180074 ␆.19
+TD72 🌡️ kepis 📋 ? .19
+TD79 word: 6 kepis 0.19
+TD19 questioning: -1 
+TD108 > ␅
+TD1490209 ␆* 1 3
+TD82 > * 1 3
+TD388942 ? ␅
+TD4461763 ␆6
+TD86 ? 6
+TD220 questioning: 6 skep
+TD77 🌡️ skep 📋 ? ␅
+TD2912756 ␆.11
+TD79 🌡️ skep 📋 ? .11
+TD81 word: 6 skep 0.11
+TD18 questioning: -1 
+TD97 > ␅
+TD1580306 ␆* 1 3
+TD80 > * 1 3
+TD383106 ? ␅
+TD1672323 ␆1
+TD164 ? 1
+TD247 questioning: 6 epos
+TD83 🌡️ epos 📋 ? ␅
+TD2523245 ␆.18
+TD109 🌡️ epos 📋 ? .18
+TD110 word: 6 epos 0.18
+TD21 questioning: -1 
+TD143 > ␅
+TD4371357 ␆* 1 3 epacts
+TD82 > * 1 3 epacts
+TD700 questioning: 6 epacts
+TD47 🌡️ epacts 📋 ? ␅
+TD1901893 ␆.06
+TD128 🌡️ epacts 📋 ? .06
+TD133 word: 6 epacts 0.06
+TD36 questioning: -1 
+TD153 > ␅
+TD5628624 ␆/res
+TD101 > /res
+TD210 📋> ␅
+TD1344073 ␆Word Grid #936
+TD280 📋> Word Grid #936
+TD25 📋> ␅
+TD191 ␆🌌🦄🌌
+TD174 📋> 🌌🦄🌌
+TD17 📋> ␅
+TD80 ␆🦄🌌🦄
+TD8 📋> 🦄🌌🦄
+TD6 📋> ␅
+TD18 ␆🟪🌌🌌
+TD6 📋> 🟪🌌🌌
+TD6 📋> ␅
+TD20 ␆Rarity: 0.39
+TD8 📋> Rarity: 0.39
+TD8 📋> ␅
+TD157414 ␆https://wordgrid.clevergoat.com/s/936-0.39-95-fufufupff?ref=shared
+TD89 📋> https://wordgrid.clevergoat.com/s/936-0.39-95-fufufupff?ref=shared
+TD15 📋> ␅
+TD717880 ␄
+TD215 pasted: {"subject": "content", "method": "read:must:stdin", "content": "Word Grid #936\n\ud83c\udf0c\ud83e\udd84\ud83c\udf0c\n\ud83e\udd84\ud83c\udf0c\ud83e\udd84\n\ud83d\udfea\ud83c\udf0c\ud83c\udf0c\nRarity: 0.39\nhttps://wordgrid.clevergoat.com/s/936-0.39-95-fufufupff?ref=shared"}
+TD770 result: "Word Grid #936\n\ud83c\udf0c\ud83e\udd84\ud83c\udf0c\n\ud83e\udd84\ud83c\udf0c\ud83e\udd84\n\ud83d\udfea\ud83c\udf0c\ud83c\udf0c\nRarity: 0.39\nhttps://wordgrid.clevergoat.com/s/936-0.39-95-fufufupff?ref=shared"
+TD155 > ␅
+TD6444322 ␆/store
+TD97 > /store
+TD309 📆 2026-12-23 ? ␅
+TD506342 ␆
+TD90 📆 2026-12-23 ? 
