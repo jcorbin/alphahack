@@ -1,0 +1,85 @@
+T90.42482865901547 now: 2026-12-25T08:34:55EST
+TD189 site: alphaguess.com
+TD274612 loaded 196498 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (106 words excluded) asof f42d9f06a4b0c04f28366ac72abcccabcae0669e
+TD148  ...␅
+TD81366 ␆
+TD87  ...
+TD178 [0 : 98135 : 196498] mac? ␅
+TD7597763 ␆
+TD105 [0 : 98135 : 196498] mac? 
+TD132 [0 : 98135 : 196498] mac? ␅
+TD1558918 ␆b
+TD100 [0 : 98135 : 196498] mac? b
+TD107 progress: -1 98135 mac
+TD113 [0 : 49063 : 98135] disturb? ␅
+TD1371432 ␆a
+TD100 [0 : 49063 : 98135] disturb? a
+TD110 progress: 1 49063 disturb
+TD115 [49064 : 73593 : 98135] guide? ␅
+TD1324686 ␆a
+TD96 [49064 : 73593 : 98135] guide? a
+TD109 progress: 1 73593 guide
+TD130 [73594 : 85486 : 98135] ins? ␅
+TD1340002 ␆b
+TD236 [73594 : 85486 : 98135] ins? b
+TD181 progress: -1 85486 ins
+TD172 [73594 : 79531 : 85486] hos? ␅
+TD1323262 ␆b
+TD110 [73594 : 79531 : 85486] hos? b
+TD129 progress: -1 79531 hos
+TD135 [73594 : 76555 : 79531] heft? ␅
+TD1335621 ␆a
+TD98 [73594 : 76555 : 79531] heft? a
+TD109 progress: 1 76555 heft
+TD111 [76556 : 78035 : 79531] hip? ␅
+TD1247731 ␆a
+TD78 [76556 : 78035 : 79531] hip? a
+TD88 progress: 1 78035 hip
+TD89 [78036 : 78654 : 79531] hom? ␅
+TD1194271 ␆a
+TD95 [78036 : 78654 : 79531] hom? a
+TD103 progress: 1 78654 hom
+TD117 [78655 : 78993 : 79531] hon? ␅
+TD1213609 ␆a
+TD77 [78655 : 78993 : 79531] hon? a
+TD85 progress: 1 78993 hon
+TD90 [78994 : 79248 : 79531] hop? ␅
+TD1155857 ␆a
+TD140 [78994 : 79248 : 79531] hop? a
+TD137 progress: 1 79248 hop
+TD224 [79249 : 79390 : 79531] horologe? ␅
+TD1230883 ␆b
+TD77 [79249 : 79390 : 79531] horologe? b
+TD118 progress: -1 79390 horologe
+TD179 [79249 : 79315 : 79390] horizon? ␅
+TD1308382 ␆a
+TD195 [79249 : 79315 : 79390] horizon? a
+TD182 progress: 1 79315 horizon
+TD167 [79316 : 79336 : 79390] horn? ␅
+TD2524106 ␆it
+TD108 [79316 : 79336 : 79390] horn? it
+TD118 progress: 0 79336 horn
+TD27 [79316 : 79336 : 79390] <Done>.
+TD91 📋> ␅
+TD4211035 ␆🧩 Puzzle #1250
+TD114 📋> 🧩 Puzzle #1250
+TD14 📋> ␅
+TD43 ␆🤔 13 guesses
+TD6 📋> 🤔 13 guesses
+TD5 📋> ␅
+TD11 ␆⏱️ 15s
+TD5 📋> ⏱️ 15s
+TD4 📋> ␅
+TD64995 ␆🔗 alphaguess.com/1250
+TD72 📋> 🔗 alphaguess.com/1250
+TD10 📋> ␅
+TD152565 ␄
+TD201 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1250\n\ud83e\udd14 13 guesses\n\u23f1\ufe0f 15s\n\ud83d\udd17 alphaguess.com/1250"}
+TD126 result: "\ud83e\udde9 Puzzle #1250\n\ud83e\udd14 13 guesses\n\u23f1\ufe0f 15s\n\ud83d\udd17 alphaguess.com/1250"
+TD21 result puzzle: 1250
+TD8 result guesses: 13
+TD5 result time: 15s
+TD4 result link: alphaguess.com/1250
+TD101 📆 2026-12-25 ? ␅
+TD154784 ␆
+TD116 📆 2026-12-25 ? 
