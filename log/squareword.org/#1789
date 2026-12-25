@@ -1,0 +1,248 @@
+T747.1380860460049 now: 2026-12-25T08:45:52EST
+TD159 site: squareword.org
+TD35 wordlist: nwl2023.txt
+TD54  ...␅
+TD258324 ␆
+TD158  ...
+TD149 🧩  ? ␅
+TD8951268 ␆#1789
+TD114 🧩  ? #1789
+TD290 puzzle_id: #1789
+TD347 > ␅
+TD504782 ␆
+TD115 > 
+TD427 > ␅
+TD623854 ␆*
+TD79 > *
+TD434780 try? ␅
+TD600648 ␆1
+TD173 try? 1
+TD431 questioning: ["earls", "#5"]
+TD350 #1 <IndexError>  📋 "earls" ? ␅
+TD3881299 ␆__R__ ~ AS
+TD279 #1 <IndexError>  📋 "earls" ? __R__ ~ AS
+TD1033 attempt 0 EARLS n m Y n m
+TD155 #2 <IndexError>  📋 "earls" ? ␅
+TD2040365 ␆_____ ~ AR
+TD175 #2 <IndexError>  📋 "earls" ? _____ ~ AR
+TD381 attempt 1 EARLS n m m n n
+TD129 #3 <IndexError>  📋 "earls" ? ␅
+TD2352832 ␆_____ ~ ER
+TD109 #3 <IndexError>  📋 "earls" ? _____ ~ ER
+TD270 attempt 2 EARLS m n m n n
+TD142 #4 <IndexError>  📋 "earls" ? ␅
+TD2425193 ␆_____ ~ EA
+TD77 #4 <IndexError>  📋 "earls" ? _____ ~ EA
+TD210 attempt 3 EARLS m m n n n
+TD103 #5 <IndexError>  📋 "earls" ? ␅
+TD2153108 ␆____S ~ E
+TD99 #5 <IndexError>  📋 "earls" ? ____S ~ E
+TD285 attempt 4 EARLS m n n n Y
+TD351 ? ␅
+TD320443 ␆
+TD117 ? 
+TD161 question done
+TD300 > ␅
+TD1916311 ␆* 3
+TD79 > * 3
+TD560868 try? ␅
+TD1380842 ␆1
+TD580 try? 1
+TD1403 questioning: ["irone", "#3"]
+TD773 #1 __R__ ~AS -EL  📋 "irone" ? ␅
+TD3340499 ␆.
+TD114 #1 __R__ ~AS -EL  📋 "irone" ? .
+TD284 attempt 0 IRONE n n n n n
+TD97 #2 _____ ~AR -ELS  📋 "irone" ? ␅
+TD5427680 ␆_RO__ ~ A
+TD135 #2 _____ ~AR -ELS  📋 "irone" ? _RO__ ~ A
+TD283 attempt 1 IRONE n Y Y n n
+TD165 #3 _____ ~ER -ALS  📋 "irone" ? ␅
+TD4240020 ␆_____ ~ ERO
+TD121 #3 _____ ~ER -ALS  📋 "irone" ? _____ ~ ERO
+TD365 attempt 2 IRONE n m m n m
+TD199 #4 _____ ~AE -LRS  📋 "irone" ? ␅
+TD3014859 ␆I__NE ~ AN
+TD109 #4 _____ ~AE -LRS  📋 "irone" ? I__NE ~ AN
+TD269 attempt 3 IRONE Y n n Y Y
+TD148 #5 ____S ~E -ALR  📋 "irone" ? ␅
+TD4454432 ␆____S ~ EN
+TD112 #5 ____S ~E -ALR  📋 "irone" ? ____S ~ EN
+TD268 attempt 4 IRONE n n n m m
+TD342 ? ␅
+TD300816 ␆
+TD104 ? 
+TD147 question done
+TD464 > ␅
+TD569269 ␆*
+TD111 > *
+TD1753102 questioning: ["inane", "#4"]
+TD320 #1 __R__ ~AS -EILNOR  📋 "inane" ? ␅
+TD6512846 ␆.
+TD130 #1 __R__ ~AS -EILNOR  📋 "inane" ? .
+TD339 attempt 0 INANE n n m n n
+TD128 #2 _RO__ ~A -EILNS  📋 "inane" ? ␅
+TD1983649 ␆.
+TD130 #2 _RO__ ~A -EILNS  📋 "inane" ? .
+TD354 attempt 1 INANE n n m n n
+TD134 #3 _____ ~EOR -AILNS  📋 "inane" ? ␅
+TD788672 ␆.
+TD75 #3 _____ ~EOR -AILNS  📋 "inane" ? .
+TD218 attempt 2 INANE n n n n m
+TD91 #4 I__NE ~A -LORS  📋 "inane" ? ␅
+TD640529 ␆/it
+TD120 #4 I__NE ~A -LORS  📋 "inane" ? /it
+TD382 attempt 3 INANE Y Y Y Y Y
+TD234 #5 ____S ~EN -AILOR  📋 "inane" ? ␅
+TD883894 ␆.
+TD111 #5 ____S ~EN -AILOR  📋 "inane" ? .
+TD274 attempt 4 INANE n m n m m
+TD288 ? ␅
+TD152705 ␆
+TD113 ? 
+TD119 question done
+TD334 > ␅
+TD439489 ␆*
+TD111 > *
+TD495871 try? ␅
+TD6415764 ␆2
+TD92 try? 2
+TD262 questioning: ["croak", "#2"]
+TD346 #1 __R__ ~AS -EILNOR  📋 "croak" ? ␅
+TD5399837 ␆__RA_ ~ SC
+TD145 #1 __R__ ~AS -EILNOR  📋 "croak" ? __RA_ ~ SC
+TD628 attempt 0 CROAK m n n Y n
+TD272 #2 _RO__ ~A -EILNS  📋 "croak" ? ␅
+TD2494685 ␆_RO__ ~ A
+TD130 #2 _RO__ ~A -EILNS  📋 "croak" ? _RO__ ~ A
+TD351 attempt 1 CROAK n Y Y m n
+TD205 #3 _____ ~EOR -AILNS  📋 "croak" ? ␅
+TD1500245 ␆.
+TD130 #3 _____ ~EOR -AILNS  📋 "croak" ? .
+TD373 attempt 2 CROAK n m m n n
+TD130 #5 ____S ~EN -AILOR  📋 "croak" ? ␅
+TD1215904 ␆.
+TD125 #5 ____S ~EN -AILOR  📋 "croak" ? .
+TD354 attempt 4 CROAK n n n n n
+TD586 ? ␅
+TD168305 ␆
+TD101 ? 
+TD118 question done
+TD412 > ␅
+TD502708 ␆*
+TD131 > *
+TD910207 questioning: ["aroma", "#2"]
+TD359 #1 __RA_ ~CS -EIKLNOR  📋 "aroma" ? ␅
+TD3698029 ␆.
+TD108 #1 __RA_ ~CS -EIKLNOR  📋 "aroma" ? .
+TD272 attempt 0 AROMA n n n n n
+TD118 #2 _RO__ ~A -CEIKLNS  📋 "aroma" ? ␅
+TD669772 ␆/it
+TD130 #2 _RO__ ~A -CEIKLNS  📋 "aroma" ? /it
+TD368 attempt 1 AROMA Y Y Y Y Y
+TD214 #3 _____ ~EOR -ACIKLNS  📋 "aroma" ? ␅
+TD3302438 ␆_____ ~ EROM
+TD124 #3 _____ ~EOR -ACIKLNS  📋 "aroma" ? _____ ~ EROM
+TD287 attempt 2 AROMA n m m m n
+TD184 #5 ____S ~EN -ACIKLOR  📋 "aroma" ? ␅
+TD888816 ␆.
+TD123 #5 ____S ~EN -ACIKLOR  📋 "aroma" ? .
+TD334 attempt 4 AROMA n n n n n
+TD369 ? ␅
+TD276998 ␆
+TD111 ? 
+TD135 question done
+TD316 > ␅
+TD1493477 ␆*
+TD124 > *
+TD2071437 try? ␅
+TD1716638 ␆2
+TD112 try? 2
+TD364 questioning: ["scrap", "#1"]
+TD445 #1 __RA_ ~CS -AEIKLMNOR  📋 "scrap" ? ␅
+TD2899881 ␆/it
+TD80 #1 __RA_ ~CS -AEIKLMNOR  📋 "scrap" ? /it
+TD224 attempt 0 SCRAP Y Y Y Y Y
+TD93 #3 _____ ~EMOR -ACIKLNS  📋 "scrap" ? ␅
+TD1715098 ␆.
+TD111 #3 _____ ~EMOR -ACIKLNS  📋 "scrap" ? .
+TD293 attempt 2 SCRAP n n m n n
+TD107 #5 ____S ~EN -ACIKLMOR  📋 "scrap" ? ␅
+TD1034336 ␆.
+TD110 #5 ____S ~EN -ACIKLMOR  📋 "scrap" ? .
+TD280 attempt 4 SCRAP n n n n n
+TD313 ? ␅
+TD190223 ␆
+TD111 ? 
+TD115 question done
+TD321 > ␅
+TD452881 ␆*
+TD115 > *
+TD3054178 try? ␅
+TD3081361 ␆1
+TD76 try? 1
+TD232 questioning: ["homer", "#3"]
+TD324 #3 _____ ~EMOR -ACIKLNPS  📋 "homer" ? ␅
+TD3286902 ␆/it
+TD74 #3 _____ ~EMOR -ACIKLNPS  📋 "homer" ? /it
+TD216 attempt 2 HOMER Y Y Y Y Y
+TD86 #5 ____S ~EN -ACIKLMOPRS  📋 "homer" ? ␅
+TD1982992 ␆.
+TD111 #5 ____S ~EN -ACIKLMOPRS  📋 "homer" ? .
+TD280 attempt 4 HOMER n n n m n
+TD373 ? ␅
+TD151499 ␆
+TD116 ? 
+TD135 question done
+TD301 > ␅
+TD460832 ␆*
+TD115 > *
+TD1921793 try? ␅
+TD2933386 ␆1
+TD86 try? 1
+TD268 questioning: ["bends", "#5"]
+TD415 #5 ____S ~EN -ACHIKLMOPRS  📋 "bends" ? ␅
+TD3220917 ␆/it
+TD75 #5 ____S ~EN -ACHIKLMOPRS  📋 "bends" ? /it
+TD249 attempt 4 BENDS Y Y Y Y Y
+TD292 ? ␅
+TD405436 ␆
+TD111 ? 
+TD123 question done
+TD42741 📋> ␅
+TD6107130 ␆squareword.org 1789: 8 guesses
+TD108 📋> squareword.org 1789: 8 guesses
+TD12 📋> ␅
+TD47 ␆
+TD7 📋> 
+TD6 📋> ␅
+TD16 ␆🟨🟨🟩🟩🟨
+TD7 📋> 🟨🟨🟩🟩🟨
+TD5 📋> ␅
+TD12 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD9 ␆🟨🟨🟨🟨🟨
+TD4 📋> 🟨🟨🟨🟨🟨
+TD4 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD10 ␆🟨🟨🟨🟨🟩
+TD4 📋> 🟨🟨🟨🟨🟩
+TD5 📋> ␅
+TD10 ␆
+TD4 📋> 
+TD4 📋> ␅
+TD11 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> ␅
+TD133534 ␆#squareword #squareword1789
+TD76 📋> #squareword #squareword1789
+TD11 📋> ␅
+TD146479 ␄
+TD156 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1789: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1789"}
+TD950 result: "squareword.org 1789: 8 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1789"
+TD96 📆 2026-12-25 ? ␅
+TD377083 ␆
+TD78 📆 2026-12-25 ? 
