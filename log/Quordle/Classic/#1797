@@ -1,0 +1,165 @@
+T65407.865848557994 now: 2026-12-26T18:33:29EST
+TD129 site: https://www.merriam-webster.com/games/quordle/#/
+TD20 wordlist: nwl2023.txt
+TD6 num_words: 4
+TD107  ...␅
+TD247397 ␆
+TD78  ...
+TD819108 > ␅
+TD9022443 ␆*
+TD110 > *
+TD108867 ? ␅
+TD1698745 ␆1
+TD96 ? 1
+TD185 questioning: arise
+TD274 Classic #1 _____? ␅
+TD3270277 ␆MnnnY
+TD152 Classic #1 _____? MnnnY
+TD367 attempt: 0 ARISE m n n n Y
+TD83 Classic #2 _____? ␅
+TD2114847 ␆nMMnM
+TD76 Classic #2 _____? nMMnM
+TD181 attempt: 1 ARISE n m m n m
+TD80 Classic #3 _____? ␅
+TD2288418 ␆MYnnn
+TD248 Classic #3 _____? MYnnn
+TD375 attempt: 2 ARISE m Y n n n
+TD150 Classic #4 _____? ␅
+TD1355464 ␆nnnYn
+TD127 Classic #4 _____? nnnYn
+TD232 attempt: 3 ARISE n n n Y n
+TD882750 > ␅
+TD857753 ␆*
+TD86 > *
+TD3597 ? ␅
+TD1066049 ␆1
+TD89 ? 1
+TD178 questioning: liner
+TD181 Classic #1 ____E ~A -IRS? ␅
+TD2666588 ␆MnnMn
+TD77 Classic #1 ____E ~A -IRS? MnnMn
+TD184 attempt: 0 LINER m n n m n
+TD88 Classic #2 _____ ~EIR -AS? ␅
+TD1753636 ␆MYnYY
+TD81 Classic #2 _____ ~EIR -AS? MYnYY
+TD190 attempt: 1 LINER m Y n Y Y
+TD90 Classic #3 _R___ ~A -EIS? ␅
+TD1274829 ␆nnnnM
+TD76 Classic #3 _R___ ~A -EIS? nnnnM
+TD183 attempt: 2 LINER n n n n m
+TD89 Classic #4 ___S_ -AEIR? ␅
+TD1019075 ␆nnnnn
+TD155 Classic #4 ___S_ -AEIR? nnnnn
+TD270 attempt: 3 LINER n n n n n
+TD742572 > ␅
+TD692027 ␆*
+TD76 > *
+TD944 ? ␅
+TD871020 ␆1
+TD81 ? 1
+TD155 questioning: craft
+TD158 Classic #1 ____E ~AL -INRS? ␅
+TD5727559 ␆nnMnM
+TD108 Classic #1 ____E ~AL -INRS? nnMnM
+TD344 attempt: 0 CRAFT n n m n m
+TD160 Classic #2 _I_ER ~L -ANS? ␅
+TD2182297 ␆nMnMn
+TD73 Classic #2 _I_ER ~L -ANS? nMnMn
+TD180 attempt: 1 CRAFT n m n m n
+TD91 Classic #3 _R___ ~A -EILNS? ␅
+TD1838100 ␆nYYnM
+TD76 Classic #3 _R___ ~A -EILNS? nYYnM
+TD189 attempt: 2 CRAFT n Y Y n m
+TD100 Classic #4 ___S_ -AEILNR? ␅
+TD3270226 ␆nnnnn
+TD85 Classic #4 ___S_ -AEILNR? nnnnn
+TD228 attempt: 3 CRAFT n n n n n
+TD844294 > ␅
+TD27691434 ␆*
+TD89 > *
+TD331 questioning: filer
+TD113 Classic #1 ____E ~ALT -CFINRS? ␅
+TD3354067 ␆nnMMn
+TD102 Classic #1 ____E ~ALT -CFINRS? nnMMn
+TD298 attempt: 0 FILER n n m m n
+TD173 Classic #2 _I_ER ~FL -ACNST? ␅
+TD1421377 ␆YYYYY
+TD95 Classic #2 _I_ER ~FL -ACNST? YYYYY
+TD229 attempt: 1 FILER Y Y Y Y Y
+TD123 Classic #3 _RA__ ~T -CEFILNS? ␅
+TD1291213 ␆nnnnM
+TD112 Classic #3 _RA__ ~T -CEFILNS? nnnnM
+TD239 attempt: 2 FILER n n n n m
+TD120 Classic #4 ___S_ -ACEFILNRT? ␅
+TD1654686 ␆nnnnn
+TD147 Classic #4 ___S_ -ACEFILNRT? nnnnn
+TD280 attempt: 3 FILER n n n n n
+TD562116 > ␅
+TD691229 ␆*
+TD75 > *
+TD317 questioning: table
+TD121 Classic #1 ____E ~ALT -CFINRS? ␅
+TD3101198 ␆YYYYY
+TD88 Classic #1 ____E ~ALT -CFINRS? YYYYY
+TD234 attempt: 0 TABLE Y Y Y Y Y
+TD141 Classic #3 _RA__ ~T -CEFILNS? ␅
+TD1539856 ␆MMnnn
+TD81 Classic #3 _RA__ ~T -CEFILNS? MMnnn
+TD201 attempt: 2 TABLE m m n n n
+TD94 Classic #4 ___S_ -ACEFILNRT? ␅
+TD972297 ␆nnnnn
+TD75 Classic #4 ___S_ -ACEFILNRT? nnnnn
+TD180 attempt: 3 TABLE n n n n n
+TD389342 > ␅
+TD531953 ␆*
+TD88 > *
+TD402 questioning: wrath
+TD158 Classic #3 _RA__ ~T -BCEFILNS? ␅
+TD3259367 ␆YYYYY
+TD82 Classic #3 _RA__ ~T -BCEFILNS? YYYYY
+TD196 attempt: 2 WRATH Y Y Y Y Y
+TD114 Classic #4 ___S_ -ABCEFILNRT? ␅
+TD1377053 ␆nnnnY
+TD75 Classic #4 ___S_ -ABCEFILNRT? nnnnY
+TD187 attempt: 3 WRATH n n n n Y
+TD179278 > ␅
+TD706419 ␆*
+TD77 > *
+TD457 ? ␅
+TD3269883 ␆1
+TD86 ? 1
+TD139 questioning: smush
+TD140 Classic #4 ___SH -ABCEFILNRTW? ␅
+TD2990357 ␆YnYYY
+TD77 Classic #4 ___SH -ABCEFILNRTW? YnYYY
+TD185 attempt: 3 SMUSH Y n Y Y Y
+TD187470 > ␅
+TD681866 ␆*
+TD70 > *
+TD304 questioning: shush
+TD108 Classic #4 S_USH -ABCEFILMNRTW? ␅
+TD3099997 ␆YYYYY
+TD86 Classic #4 S_USH -ABCEFILMNRTW? YYYYY
+TD174 attempt: 3 SHUSH Y Y Y Y Y
+TD123 📋> ␅
+TD6120168 ␆🙂 Daily Quordle 1797
+TD81 📋> 🙂 Daily Quordle 1797
+TD10 📋> ␅
+TD40 ␆5️⃣4️⃣
+TD6 📋> 5️⃣4️⃣
+TD6 📋> ␅
+TD11 ␆6️⃣8️⃣
+TD5 📋> 6️⃣8️⃣
+TD4 📋> ␅
+TD10 ␆m-w.com/games/quordle/
+TD5 📋> m-w.com/games/quordle/
+TD4 📋> ␅
+TD135546 ␆
+TD97 📋> 
+TD17 📋> ␅
+TD392675 ␄
+TD222 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1797\n5\ufe0f\u20e34\ufe0f\u20e3\n6\ufe0f\u20e38\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD2085 result: "\ud83d\ude42 Daily Quordle 1797\n5\ufe0f\u20e34\ufe0f\u20e3\n6\ufe0f\u20e38\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD198 📆 2026-12-26 ? ␅
+TD304569 ␆
+TD151 📆 2026-12-26 ? 
