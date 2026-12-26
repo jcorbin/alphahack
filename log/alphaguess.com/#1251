@@ -1,0 +1,106 @@
+T48743.53185297098 now: 2026-12-26T10:10:01EST
+TD259 site: alphaguess.com
+TD274461 loaded 196498 words from nwl2023.txt e87b42510c42e2af20afbe8834ef16987ed8f87622796e0360decc56417059f3 (106 words excluded) asof f42d9f06a4b0c04f28366ac72abcccabcae0669e
+TD163  ...␅
+TD90 ␆
+TD16  ...
+TD107 [0 : 98135 : 196498] mac? ␅
+TD1278462 ␆
+TD160 [0 : 98135 : 196498] mac? 
+TD177 [0 : 98135 : 196498] mac? ␅
+TD131722 ␆
+TD209 [0 : 98135 : 196498] mac? 
+TD313 [0 : 98135 : 196498] mac? ␅
+TD5832935 ␆
+TD151 [0 : 98135 : 196498] mac? 
+TD163 [0 : 98135 : 196498] mac? ␅
+TD1411095 ␆b
+TD90 [0 : 98135 : 196498] mac? b
+TD99 progress: -1 98135 mac
+TD106 [0 : 49063 : 98135] disturb? ␅
+TD1313583 ␆b
+TD153 [0 : 49063 : 98135] disturb? b
+TD144 progress: -1 49063 disturb
+TD140 [0 : 24522 : 49063] carabin? ␅
+TD1344525 ␆b
+TD83 [0 : 24522 : 49063] carabin? b
+TD84 progress: -1 24522 carabin
+TD87 [0 : 12254 : 24522] bail? ␅
+TD1296606 ␆a
+TD164 [0 : 12254 : 24522] bail? a
+TD146 progress: 1 12254 bail
+TD140 [12255 : 18351 : 24522] boat? ␅
+TD1203095 ␆a
+TD78 [12255 : 18351 : 24522] boat? a
+TD98 progress: 1 18351 boat
+TD94 [18352 : 21417 : 24522] buck? ␅
+TD1156220 ␆a
+TD79 [18352 : 21417 : 24522] buck? a
+TD86 progress: 1 21417 buck
+TD88 [21418 : 22956 : 24522] cade? ␅
+TD1282249 ␆b
+TD80 [21418 : 22956 : 24522] cade? b
+TD149 progress: -1 22956 cade
+TD111 [21418 : 22182 : 22956] burn? ␅
+TD1568904 ␆b
+TD94 [21418 : 22182 : 22956] burn? b
+TD106 progress: -1 22182 burn
+TD112 [21418 : 21791 : 22182] bulls? ␅
+TD1529819 ␆b
+TD96 [21418 : 21791 : 22182] bulls? b
+TD107 progress: -1 21791 bulls
+TD111 [21418 : 21579 : 21791] bug? ␅
+TD1390134 ␆a
+TD99 [21418 : 21579 : 21791] bug? a
+TD108 progress: 1 21579 bug
+TD268 [21580 : 21685 : 21791] bulk? ␅
+TD1428488 ␆b
+TD104 [21580 : 21685 : 21791] bulk? b
+TD111 progress: -1 21685 bulk
+TD135 [21580 : 21629 : 21685] build? ␅
+TD1563418 ␆a
+TD102 [21580 : 21629 : 21685] build? a
+TD109 progress: 1 21629 build
+TD111 [21630 : 21645 : 21685] bulb? ␅
+TD1352841 ␆b
+TD94 [21630 : 21645 : 21685] bulb? b
+TD112 progress: -1 21645 bulb
+TD243 [21630 : 21637 : 21645] buildings? ␅
+TD1307231 ␆a
+TD95 [21630 : 21637 : 21645] buildings? a
+TD104 progress: 1 21637 buildings
+TD225 [21638 : 21641 : 21645] buildup? ␅
+TD2062884 ␆a
+TD126 [21638 : 21641 : 21645] buildup? a
+TD135 progress: 1 21641 buildup
+TD263 [21642 : 21643 : 21645] built? ␅
+TD2709010 ␆it
+TD110 [21642 : 21643 : 21645] built? it
+TD106 progress: 0 21643 built
+TD27 [21642 : 21643 : 21645] <Done>.
+TD79 📋> ␅
+TD3199501 ␆🧩 Puzzle #1251
+TD113 📋> 🧩 Puzzle #1251
+TD14 📋> ␅
+TD43 ␆🤔 16 guesses
+TD8 📋> 🤔 16 guesses
+TD7 📋> ␅
+TD16 ␆⏱️ 21s
+TD7 📋> ⏱️ 21s
+TD7 📋> ␅
+TD163285 ␆🔗 alphaguess.com/1251
+TD161 📋> 🔗 alphaguess.com/1251
+TD16 📋> ␅
+TD563663 ␆d
+TD95 📋> d
+TD15 📋> ␅
+TD953662 ␄
+TD888 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzle #1251\n\ud83e\udd14 16 guesses\n\u23f1\ufe0f 21s\n\ud83d\udd17 alphaguess.com/1251\nd"}
+TD779 result: "\ud83e\udde9 Puzzle #1251\n\ud83e\udd14 16 guesses\n\u23f1\ufe0f 21s\n\ud83d\udd17 alphaguess.com/1251\nd"
+TD272 result puzzle: 1251
+TD17 result guesses: 16
+TD7 result time: 21s
+TD9 result link: alphaguess.com/1251
+TD316 📆 2026-12-26 ? ␅
+TD355285 ␆
+TD114 📆 2026-12-26 ? 
