@@ -1,0 +1,239 @@
+T65948.55155295899 now: 2026-12-26T18:42:30EST
+TD125 site: squareword.org
+TD28 wordlist: nwl2023.txt
+TD52  ...␅
+TD721235 ␆
+TD96  ...
+TD64 🧩  ? ␅
+TD8359146 ␆#1790
+TD93 🧩  ? #1790
+TD246 puzzle_id: #1790
+TD205 > ␅
+TD644940 ␆
+TD65 > 
+TD275 > ␅
+TD1148267 ␆*
+TD113 > *
+TD125212 try? ␅
+TD833199 ␆1
+TD110 try? 1
+TD321 questioning: ["serai", "#5"]
+TD262 #1 <IndexError>  📋 "serai" ? ␅
+TD5516982 ␆_____ ~ SRA
+TD110 #1 <IndexError>  📋 "serai" ? _____ ~ SRA
+TD812 attempt 0 SERAI m n m m n
+TD126 #2 <IndexError>  📋 "serai" ? ␅
+TD2542282 ␆_E___ ~ RI
+TD104 #2 <IndexError>  📋 "serai" ? _E___ ~ RI
+TD249 attempt 1 SERAI n Y m n m
+T6.056545205006842 now: 2026-12-26T18:43:02EST
+TD226 questioning: ["serai", "#5"]
+TD157 #3 <IndexError>  📋 "serai" ? ␅
+TD3843532 ␆_____ ~ EI
+TD94 #3 <IndexError>  📋 "serai" ? _____ ~ EI
+TD562 attempt 2 SERAI n m n n m
+TD100 #4 <IndexError>  📋 "serai" ? ␅
+TD3494422 ␆S_R__ ~ EI
+TD100 #4 <IndexError>  📋 "serai" ? S_R__ ~ EI
+TD221 attempt 3 SERAI Y m Y n m
+TD101 #5 <IndexError>  📋 "serai" ? ␅
+TD4981473 ␆S____ ~ E
+TD93 #5 <IndexError>  📋 "serai" ? S____ ~ E
+TD229 attempt 4 SERAI Y m n n n
+TD278 ? ␅
+TD283664 ␆
+TD96 ? 
+TD124 question done
+TD249 > ␅
+TD508471 ␆*
+TD131 > *
+TD890933 try? ␅
+TD671839 ␄
+TD181 <EOF>
+TD409 > ␅
+TD1013924 ␆* 3
+TD68 > * 3
+TD3599 try? ␅
+TD1309646 ␆1
+TD58 try? 1
+TD198 questioning: ["incel", "#3"]
+TD185 #1 _____ ~ARS -EI  📋 "incel" ? ␅
+TD3424528 ␄
+TD81 question done
+TD192 > ␅
+TD744659 ␆* 3
+TD104 > * 3
+TD3566 try? ␅
+TD3125984 ␆4
+TD110 try? 4
+TD331 questioning: ["yield", "#3"]
+TD569 #1 _____ ~ARS -EI  📋 "yield" ? ␅
+TD5168148 ␆_____ ~ SRAD
+TD68 #1 _____ ~ARS -EI  📋 "yield" ? _____ ~ SRAD
+TD175 attempt 0 YIELD n n n n m
+TD185 #2 _E___ ~IR -AS  📋 "yield" ? ␅
+TD1461289 ␆.
+TD94 #2 _E___ ~IR -AS  📋 "yield" ? .
+TD224 attempt 1 YIELD n m n n n
+TD81 #3 _____ ~EI -ARS  📋 "yield" ? ␅
+TD3072852 ␆_____ ~ EIL
+TD68 #3 _____ ~EI -ARS  📋 "yield" ? _____ ~ EIL
+TD142 attempt 2 YIELD n m m m n
+TD86 #4 S_R__ ~EI -A  📋 "yield" ? ␅
+TD2217120 ␆SIR__ ~ E
+TD100 #4 S_R__ ~EI -A  📋 "yield" ? SIR__ ~ E
+TD208 attempt 3 YIELD n Y m n n
+TD126 #5 S____ ~E -AIR  📋 "yield" ? ␅
+TD2259973 ␆S_E__
+TD108 #5 S____ ~E -AIR  📋 "yield" ? S_E__
+TD292 attempt 4 YIELD n n Y n n
+TD400 ? ␅
+TD276769 ␆
+TD356 ? 
+TD358 question done
+TD473 > ␅
+TD488286 ␆*
+TD133 > *
+TD710273 try? ␅
+TD1317100 ␆1
+TD78 try? 1
+TD267 questioning: ["siren", "#4"]
+TD342 #1 _____ ~ADRS -EILY  📋 "siren" ? ␅
+TD3230764 ␆.
+TD68 #1 _____ ~ADRS -EILY  📋 "siren" ? .
+TD194 attempt 0 SIREN m n m n n
+TD71 #2 _E___ ~IR -ADELSY  📋 "siren" ? ␅
+TD1233581 ␆.
+TD104 #2 _E___ ~IR -ADELSY  📋 "siren" ? .
+TD261 attempt 1 SIREN n m m n n
+TD90 #3 _____ ~EIL -ADRSY  📋 "siren" ? ␅
+TD785446 ␆.
+TD78 #3 _____ ~EIL -ADRSY  📋 "siren" ? .
+TD232 attempt 2 SIREN n m n m n
+TD126 #4 SIR__ ~E -ADLY  📋 "siren" ? ␅
+TD614526 ␆/it
+TD81 #4 SIR__ ~E -ADLY  📋 "siren" ? /it
+TD215 attempt 3 SIREN Y Y Y Y Y
+TD119 #5 S_E__ -ADILRY  📋 "siren" ? ␅
+TD2621691 ␆S_E__ ~ N
+TD135 #5 S_E__ -ADILRY  📋 "siren" ? S_E__ ~ N
+TD362 attempt 4 SIREN Y n n n m
+TD391 ? ␅
+TD342712 ␆
+TD67 ? 
+TD86 question done
+TD243 > ␅
+TD1364248 ␆*
+TD104 > *
+TD631011 try? ␅
+TD1251103 ␆1
+TD99 try? 1
+TD364 questioning: ["olive", "#3"]
+TD421 #1 _____ ~ADRS -EILNY  📋 "olive" ? ␅
+TD2856879 ␆.
+TD93 #1 _____ ~ADRS -EILNY  📋 "olive" ? .
+TD229 attempt 0 OLIVE n n n n n
+TD80 #2 _E___ ~IR -ADELNSY  📋 "olive" ? ␅
+TD1154904 ␆.
+TD58 #2 _E___ ~IR -ADELNSY  📋 "olive" ? .
+TD162 attempt 1 OLIVE n n m n n
+TD73 #3 _____ ~EIL -ADNRSY  📋 "olive" ? ␅
+TD858996 ␆/it
+TD124 #3 _____ ~EIL -ADNRSY  📋 "olive" ? /it
+TD307 attempt 2 OLIVE Y Y Y Y Y
+TD124 #5 S_E__ ~N -ADEILRY  📋 "olive" ? ␅
+TD1807077 ␆.
+TD89 #5 S_E__ ~N -ADEILRY  📋 "olive" ? .
+TD246 attempt 4 OLIVE n n n n n
+TD522 ? ␅
+TD323710 ␆
+TD110 ? 
+TD120 question done
+TD333 > ␅
+TD684564 ␆*
+TD92 > *
+TD1597901 questioning: ["refit", "#2"]
+TD173 #1 _____ ~ADRS -EILNOVY  📋 "refit" ? ␅
+TD4716968 ␆.
+TD94 #1 _____ ~ADRS -EILNOVY  📋 "refit" ? .
+TD214 attempt 0 REFIT m n n n n
+TD75 #2 _E___ ~IR -ADELNOSVY  📋 "refit" ? ␅
+TD1448030 ␆/it
+TD66 #2 _E___ ~IR -ADELNOSVY  📋 "refit" ? /it
+TD151 attempt 1 REFIT Y Y Y Y Y
+TD60 #5 S_E__ ~N -ADEILORVY  📋 "refit" ? ␅
+TD2899248 ␆S_E_T ~ N
+TD90 #5 S_E__ ~N -ADEILORVY  📋 "refit" ? S_E_T ~ N
+TD205 attempt 4 REFIT n n n n Y
+TD262 ? ␅
+TD162527 ␆
+TD152 ? 
+TD114 question done
+TD266 > ␅
+TD449324 ␆*
+TD94 > *
+TD1429377 try? ␅
+TD1513997 ␆1
+TD168 try? 1
+TD376 questioning: ["scent", "#5"]
+TD445 #1 _____ ~ADRS -EFILNOTVY  📋 "scent" ? ␅
+TD2371296 ␆.
+TD72 #1 _____ ~ADRS -EFILNOTVY  📋 "scent" ? .
+TD177 attempt 0 SCENT m n n n n
+TD68 #5 S_E_T ~N -ADEFILORVY  📋 "scent" ? ␅
+TD660471 ␆/it
+TD74 #5 S_E_T ~N -ADEFILORVY  📋 "scent" ? /it
+TD153 attempt 4 SCENT Y Y Y Y Y
+TD178 ? ␅
+TD137346 ␆
+TD84 ? 
+TD94 question done
+TD233 > ␅
+TD518855 ␆*
+TD93 > *
+TD1030291 questioning: ["drags", "#1"]
+TD173 #1 _____ ~ADRS -CEFILNOTVY  📋 "drags" ? ␅
+TD2618235 ␆/it
+TD140 #1 _____ ~ADRS -CEFILNOTVY  📋 "drags" ? /it
+TD497 attempt 0 DRAGS Y Y Y Y Y
+TD285 ? ␅
+TD249184 ␆
+TD96 ? 
+TD254 question done
+TD27247 📋> ␅
+TD7158552 ␆squareword.org 1790: 7 guesses
+TD98 📋> squareword.org 1790: 7 guesses
+TD16 📋> ␅
+TD40 ␆
+TD4 📋> 
+TD3 📋> ␅
+TD10 ␆🟨🟨🟨🟨🟨
+TD3 📋> 🟨🟨🟨🟨🟨
+TD3 📋> ␅
+TD6 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD7 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD3 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩
+TD3 📋> 🟩🟩🟩🟩🟩
+TD3 📋> ␅
+TD7 ␆🟩🟨🟩🟨🟩
+TD2 📋> 🟩🟨🟩🟨🟩
+TD2 📋> ␅
+TD6 ␆
+TD2 📋> 
+TD2 📋> ␅
+TD7 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD3 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD3 📋> ␅
+TD134852 ␆#squareword #squareword1790
+TD61 📋> #squareword #squareword1790
+TD7 📋> ␅
+TD229287 ␄
+TD197 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1790: 7 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1790"}
+TD810 result: "squareword.org 1790: 7 guesses\n\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1790"
+TD185 📆 2026-12-26 ? ␅
+TD336775 ␆
+TD59 📆 2026-12-26 ? 
