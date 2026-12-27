@@ -1,0 +1,237 @@
+T457.497769093 now: 2026-12-27T10:44:58EST
+TD265 site: https://play.dictionary.com/games/todays-hurdle
+TD35 wordlist: nwl2023.txt
+TD57  ...␅
+TD293665 ␆
+TD83  ...
+TD112 1.1> ␅
+TD320216 ␆
+TD75 1.1> 
+TD142 1.1> ␅
+TD10961401 ␆*
+TD79 1.1> *
+TD388538 1.1 ? ␅
+TD1479987 ␆1
+TD156 1.1 ? 1
+TD358 1.1 📋 "arose" ? ␅
+TD4620295 ␆YnnMM
+TD74 1.1 📋 "arose" ? YnnMM
+TD183 tried: AROSE Y n n m m
+TD413 1.2> ␅
+TD777751 ␆*
+TD119 1.2> *
+TD194241 1.2 ? ␅
+TD1629240 ␆2
+TD81 1.2 ? 2
+TD218 1.2 📋 "ashen" ? ␅
+TD4834964 ␆YYnYY
+TD83 1.2 📋 "ashen" ? YYnYY
+TD187 tried: ASHEN Y Y n Y Y
+TD208 1.3> ␅
+TD980933 ␆*
+TD83 1.3> *
+TD178805 1.3 📋 "aspen" ? ␅
+TD4789163 ␆YYYYY
+TD86 1.3 📋 "aspen" ? YYYYY
+TD166 tried: ASPEN Y Y Y Y Y
+TD422 2.1 📋 "aspen" ? ␅
+TD8725007 ␆Mnnnn
+TD77 2.1 📋 "aspen" ? Mnnnn
+TD186 tried: ASPEN m n n n n
+TD214 2.2> ␅
+TD775080 ␆*
+TD52 2.2> *
+TD102008 2.2 ? ␅
+TD5509757 ␆5
+TD76 2.2 ? 5
+TD200 2.2 📋 "moray" ? ␅
+TD4332337 ␆nYYYY
+TD58 2.2 📋 "moray" ? nYYYY
+TD113 tried: MORAY n Y Y Y Y
+TD137 2.3> ␅
+TD445451 ␆*
+TD56 2.3> *
+TD98319 2.3 📋 "foray" ? ␅
+TD5366508 ␆YYYYY
+TD58 2.3 📋 "foray" ? YYYYY
+TD101 tried: FORAY Y Y Y Y Y
+TD147 3.1 📋 "foray" ? ␅
+TD7493818 ␆nnMMn
+TD77 3.1 📋 "foray" ? nnMMn
+TD114 tried: FORAY n n m m n
+TD103 3.2> ␅
+TD470813 ␆*
+TD56 3.2> *
+TD124781 3.2 ? ␅
+TD4642912 ␆8
+TD92 3.2 ? 8
+TD221 3.2 📋 "trade" ? ␅
+TD3780238 ␆nMMnn
+TD60 3.2 📋 "trade" ? nMMnn
+TD117 tried: TRADE n m m n n
+TD123 3.3> ␅
+TD1153724 ␆*
+TD80 3.3> *
+TD102332 3.3 ? ␅
+TD1599442 ␆2
+TD74 3.3 ? 2
+TD169 3.3 📋 "rails" ? ␅
+TD3704217 ␆YYMnn
+TD56 3.3 📋 "rails" ? YYMnn
+TD110 tried: RAILS Y Y m n n
+TD137 3.4> ␅
+TD442052 ␆*
+TD78 3.4> *
+TD101161 3.4 ? ␅
+TD2278189 ␄
+TD86 <EOF>
+TD126 3.4> ␅
+TD6382734 ␆probe cnbwm
+TD86 3.4> probe cnbwm
+TD223185 3.4> ␅
+TD7092052 ␆tried climb nnMnM
+TD93 3.4> tried climb nnMnM
+TD198 tried: CLIMB n n m n m
+TD218 3.5> ␅
+TD1062849 ␆*
+TD55 3.5> *
+TD93870 3.5 📋 "rabbi" ? ␅
+TD3630897 ␆YYYYY
+TD77 3.5 📋 "rabbi" ? YYYYY
+TD175 tried: RABBI Y Y Y Y Y
+TD301 4.1 📋 "rabbi" ? ␅
+TD6826085 ␆YMnnn
+TD111 4.1 📋 "rabbi" ? YMnnn
+TD243 tried: RABBI Y m n n n
+TD238 4.2> ␅
+TD718853 ␆*
+TD56 4.2> *
+TD101525 4.2 ? ␅
+TD4206849 ␆9
+TD79 4.2 ? 9
+TD145 4.2 📋 "realm" ? ␅
+TD4919339 ␆YYMMn
+TD79 4.2 📋 "realm" ? YYMMn
+TD181 tried: REALM Y Y m m n
+TD236 4.3> ␅
+TD551611 ␆*
+TD53 4.3> *
+TD107573 4.3 ? ␅
+TD3101403 ␄
+TD75 <EOF>
+TD106 4.3> ␅
+TD6855522 ␆probe gxyn
+TD65 4.3> probe gxyn
+TD142670 4.3> ␅
+TD7535921 ␆tried agony MnnMn
+TD194 4.3> tried agony MnnMn
+TD379 tried: AGONY m n n m n
+TD234 4.4> ␅
+TD853281 ␆*
+TD82 4.4> *
+TD101993 4.4 📋 "renal" ? ␅
+TD3245478 ␆YYYYY
+TD115 4.4 📋 "renal" ? YYYYY
+TD134 tried: RENAL Y Y Y Y Y
+TD221 5.1 📋 "aspen" ? ␅
+TD8334341 ␆YMnnn
+TD84 5.1 📋 "aspen" ? YMnnn
+TD267 tried: ASPEN Y m n n n
+TD268 5.2 📋 "foray" ? ␅
+TD2425837 ␆nnnYn
+TD84 5.2 📋 "foray" ? nnnYn
+TD212 tried: FORAY n n n Y n
+TD284 5.3 📋 "rabbi" ? ␅
+TD1744871 ␆nMnnM
+TD55 5.3 📋 "rabbi" ? nMnnM
+TD112 tried: RABBI n m n n m
+TD118 5.4 📋 "renal" ? ␅
+TD1489906 ␆nnnYM
+TD90 5.4 📋 "renal" ? nnnYM
+TD168 tried: RENAL n n n Y m
+TD146 5.5> ␅
+TD1278202 ␆*
+TD52 5.5> *
+TD93517 5.5 📋 "alias" ? ␅
+TD3367960 ␆YYYYY
+TD55 5.5 📋 "alias" ? YYYYY
+TD103 tried: ALIAS Y Y Y Y Y
+TD124 📋> ␅
+TD6055510 ␆Hurdle 1821
+TD102 📋> Hurdle 1821
+TD15 📋> ␅
+TD41 ␆
+TD8 📋> 
+TD6 📋> ␅
+TD14 ␆3/6
+TD5 📋> 3/6
+TD5 📋> ␅
+TD14 ␆🟩⬜⬜🟨🟨
+TD5 📋> 🟩⬜⬜🟨🟨
+TD5 📋> ␅
+TD10 ␆🟩🟩⬜🟩🟩
+TD5 📋> 🟩🟩⬜🟩🟩
+TD5 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD11 ␆3/6
+TD5 📋> 3/6
+TD5 📋> ␅
+TD12 ␆🟨⬜⬜⬜⬜
+TD5 📋> 🟨⬜⬜⬜⬜
+TD4 📋> ␅
+TD13 ␆⬜🟩🟩🟩🟩
+TD4 📋> ⬜🟩🟩🟩🟩
+TD5 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD5 📋> ␅
+TD10 ␆5/6
+TD5 📋> 5/6
+TD5 📋> ␅
+TD11 ␆⬜⬜🟨🟨⬜
+TD5 📋> ⬜⬜🟨🟨⬜
+TD16 📋> ␅
+TD15 ␆⬜🟨🟨⬜⬜
+TD5 📋> ⬜🟨🟨⬜⬜
+TD4 📋> ␅
+TD10 ␆🟩🟩🟨⬜⬜
+TD5 📋> 🟩🟩🟨⬜⬜
+TD4 📋> ␅
+TD10 ␆⬜⬜🟨⬜🟨
+TD4 📋> ⬜⬜🟨⬜🟨
+TD4 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD10 ␆4/6
+TD5 📋> 4/6
+TD5 📋> ␅
+TD11 ␆🟩🟨⬜⬜⬜
+TD5 📋> 🟩🟨⬜⬜⬜
+TD4 📋> ␅
+TD10 ␆🟩🟩🟨🟨⬜
+TD4 📋> 🟩🟩🟨🟨⬜
+TD4 📋> ␅
+TD10 ␆🟨⬜⬜🟨⬜
+TD5 📋> 🟨⬜⬜🟨⬜
+TD4 📋> ␅
+TD10 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD11 ␆Final 1/2
+TD5 📋> Final 1/2
+TD5 📋> ␅
+TD11 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD108948 ␆score: 10,000
+TD63 📋> score: 10,000
+TD7 📋> ␅
+TD185535 ␄
+TD99 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Hurdle 1821\n\n3/6\n\ud83d\udfe9\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\ud83d\udfe8\u2b1c\u2b1c\u2b1c\u2b1c\n\u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n5/6\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\n\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\u2b1c\u2b1c\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\ud83d\udfe9\ud83d\udfe8\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\u2b1c\n\ud83d\udfe8\u2b1c\u2b1c\ud83d\udfe8\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 1/2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 10,000"}
+TD374 result: "Hurdle 1821\n\n3/6\n\ud83d\udfe9\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\ud83d\udfe8\u2b1c\u2b1c\u2b1c\u2b1c\n\u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n5/6\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\n\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\u2b1c\u2b1c\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\ud83d\udfe9\ud83d\udfe8\u2b1c\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\u2b1c\n\ud83d\udfe8\u2b1c\u2b1c\ud83d\udfe8\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 1/2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 10,000"
+TD50 📆 2026-12-27 ? ␅
+TD307707 ␆
+TD58 📆 2026-12-27 ? 
