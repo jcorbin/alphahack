@@ -1,0 +1,262 @@
+T1183.1597277250003 now: 2026-12-27T10:57:04EST
+TD64 site: squareword.org
+TD14 wordlist: nwl2023.txt
+TD19  ...␅
+TD507814 ␆
+TD69  ...
+TD47 🧩  ? ␅
+TD4259556 ␆#1791
+TD131 🧩  ? #1791
+TD422 puzzle_id: #1791
+TD388 > ␅
+TD492790 ␆
+TD72 > 
+TD298 > ␅
+TD858465 ␆*
+TD102 > *
+TD293613 try? ␅
+TD1014464 ␆1
+TD57 try? 1
+TD158 questioning: ["lanes", "#5"]
+TD135 #1 <IndexError>  📋 "lanes" ? ␅
+TD4040476 ␆_____ ~ As
+TD264 #1 <IndexError>  📋 "lanes" ? _____ ~ As
+TD589 attempt 0 LANES n m n n m
+TD119 #2 <IndexError>  📋 "lanes" ? ␅
+TD3814934 ␆_____ ~ LA
+TD55 #2 <IndexError>  📋 "lanes" ? _____ ~ LA
+TD137 attempt 1 LANES m m n n n
+TD61 #3 <IndexError>  📋 "lanes" ? ␅
+TD1947998 ␆_____ ~ AE
+TD77 #3 <IndexError>  📋 "lanes" ? _____ ~ AE
+TD229 attempt 2 LANES n m n m n
+TD118 #4 <IndexError>  📋 "lanes" ? ␅
+TD2609410 ␆_____ ~ LAES
+TD84 #4 <IndexError>  📋 "lanes" ? _____ ~ LAES
+TD186 attempt 3 LANES m m n m m
+TD96 #5 <IndexError>  📋 "lanes" ? ␅
+TD2552088 ␆____S ~ LE
+TD305 #5 <IndexError>  📋 "lanes" ? ____S ~ LE
+TD474 attempt 4 LANES m n n m Y
+TD869 ? ␅
+TD482332 ␆
+TD63 ? 
+TD85 question done
+TD128 > ␅
+TD2447596 ␆* 3
+TD126 > * 3
+TD237062 try? ␅
+TD1258272 ␆1
+TD65 try? 1
+TD180 questioning: ["teary", "#3"]
+TD141 #1 _____ ~AS -ELN  📋 "teary" ? ␅
+TD3856670 ␆__A__ ~ ST
+TD88 #1 _____ ~AS -ELN  📋 "teary" ? __A__ ~ ST
+TD1040 attempt 0 TEARY m n Y n n
+TD402 #2 _____ ~AL -ENS  📋 "teary" ? ␅
+TD3602150 ␆_____ ~ LAR
+TD83 #2 _____ ~AL -ENS  📋 "teary" ? _____ ~ LAR
+TD209 attempt 1 TEARY n n m m n
+TD101 #3 _____ ~AE -LNS  📋 "teary" ? ␅
+TD2924259 ␆_____ ~ AER
+TD92 #3 _____ ~AE -LNS  📋 "teary" ? _____ ~ AER
+TD248 attempt 2 TEARY n m m m n
+TD162 #4 _____ ~AELS -N  📋 "teary" ? ␅
+TD2891668 ␆__A__ ~ LEST
+TD107 #4 _____ ~AELS -N  📋 "teary" ? __A__ ~ LEST
+TD344 attempt 3 TEARY m m Y n n
+TD234 #5 ____S ~EL -AN  📋 "teary" ? ␅
+TD2416251 ␆_E__S ~ LT
+TD73 #5 ____S ~EL -AN  📋 "teary" ? _E__S ~ LT
+TD204 attempt 4 TEARY m Y n n n
+TD247 ? ␅
+TD1439273 ␆
+TD103 ? 
+TD143 question done
+TD283 > ␅
+TD584419 ␆*
+TD150 > *
+TD707702 try? ␅
+TD2538885 ␆1
+TD81 try? 1
+TD265 questioning: ["slate", "#4"]
+TD405 #1 __A__ ~ST -ELNRY  📋 "slate" ? ␅
+TD5653804 ␆S_A__ ~ T
+TD223 #1 __A__ ~ST -ELNRY  📋 "slate" ? S_A__ ~ T
+TD321 attempt 0 SLATE Y n Y m n
+TD157 #2 _____ ~ALR -ENSTY  📋 "slate" ? ␅
+TD1173957 ␆.
+TD79 #2 _____ ~ALR -ENSTY  📋 "slate" ? .
+TD245 attempt 1 SLATE n m m n n
+TD90 #3 _____ ~AER -LNSTY  📋 "slate" ? ␅
+TD3212384 ␆____E ~ AR
+TD78 #3 _____ ~AER -LNSTY  📋 "slate" ? ____E ~ AR
+TD253 attempt 2 SLATE n n m n Y
+TD132 #4 __A__ ~ELST -NRY  📋 "slate" ? ␅
+TD2620518 ␆S_A_E ~ LT
+TD58 #4 __A__ ~ELST -NRY  📋 "slate" ? S_A_E ~ LT
+TD132 attempt 3 SLATE Y m Y m Y
+TD75 #5 _E__S ~LT -ANRY  📋 "slate" ? ␅
+TD3073913 ␆_E_TS ~ L
+TD103 #5 _E__S ~LT -ANRY  📋 "slate" ? _E_TS ~ L
+TD308 attempt 4 SLATE n m n Y n
+TD516 ? ␅
+TD250969 ␆
+TD69 ? 
+TD93 question done
+TD226 > ␅
+TD520969 ␆*
+TD72 > *
+TD750385 questioning: ["stale", "#4"]
+TD168 #1 S_A__ ~T -ELNRY  📋 "stale" ? ␅
+TD3933902 ␄
+TD161 question done
+TD387 > ␅
+TD1225786 ␆* 2
+TD86 > * 2
+TD1191 try? ␅
+TD630302 ␄
+TD116 <EOF>
+TD434 > ␅
+TD773080 ␆* 3
+TD86 > * 3
+TD884 try? ␅
+TD575824 ␄
+TD105 <EOF>
+TD345 > ␅
+TD875865 ␆* 4
+TD105 > * 4
+TD1054 questioning: ["stale", "#4"]
+TD200 #1 S_A__ ~T -ELNRY  📋 "stale" ? ␅
+TD11101864 ␆STA__
+TD64 #1 S_A__ ~T -ELNRY  📋 "stale" ? STA__
+TD144 attempt 0 STALE Y Y Y n n
+TD77 #2 _____ ~ALR -ENSTY  📋 "stale" ? ␅
+TD7086964 ␆.
+TD88 #2 _____ ~ALR -ENSTY  📋 "stale" ? .
+TD272 attempt 1 STALE n n m m n
+TD117 #3 ____E ~AR -LNSTY  📋 "stale" ? ␅
+TD1349422 ␆.
+TD58 #3 ____E ~AR -LNSTY  📋 "stale" ? .
+TD138 attempt 2 STALE n n m n Y
+TD54 #4 S_A_E ~LT -NRY  📋 "stale" ? ␅
+TD915847 ␆/it
+TD53 #4 S_A_E ~LT -NRY  📋 "stale" ? /it
+TD131 attempt 3 STALE Y Y Y Y Y
+TD46 #5 _E_TS ~L -AENRSY  📋 "stale" ? ␅
+TD1331307 ␆.
+TD91 #5 _E_TS ~L -AENRSY  📋 "stale" ? .
+TD196 attempt 4 STALE n n n m n
+TD165 ? ␅
+TD197899 ␆
+TD167 ? 
+TD265 question done
+TD402 > ␅
+TD9692076 ␆*
+TD87 > *
+TD376291 questioning: ["melts", "#5"]
+TD167 #1 STA__ -ELNRY  📋 "melts" ? ␅
+TD13081690 ␆.
+TD79 #1 STA__ -ELNRY  📋 "melts" ? .
+TD236 attempt 0 MELTS n n n n n
+TD90 #2 _____ ~ALR -ENSTY  📋 "melts" ? ␅
+TD2803297 ␆__L__ ~ AR
+TD58 #2 _____ ~ALR -ENSTY  📋 "melts" ? __L__ ~ AR
+TD130 attempt 1 MELTS n n Y n n
+TD75 #3 ____E ~AR -LNSTY  📋 "melts" ? ␅
+TD2858534 ␆.
+TD52 #3 ____E ~AR -LNSTY  📋 "melts" ? .
+TD133 attempt 2 MELTS n n n n n
+TD47 #5 _E_TS ~L -AENRSTY  📋 "melts" ? ␅
+TD737292 ␆/it
+TD85 #5 _E_TS ~L -AENRSTY  📋 "melts" ? /it
+TD256 attempt 4 MELTS Y Y Y Y Y
+TD333 ? ␅
+TD244781 ␆
+TD95 ? 
+TD90 question done
+TD184 > ␅
+TD10111378 ␆*
+TD126 > *
+TD727323 questioning: ["staff", "#1"]
+TD185 #1 STA__ -ELMNRSTY  📋 "staff" ? ␅
+TD2950512 ␆/it
+TD135 #1 STA__ -ELMNRSTY  📋 "staff" ? /it
+TD327 attempt 0 STAFF Y Y Y Y Y
+TD75 #2 __L__ ~AR -EMNSTY  📋 "staff" ? ␅
+TD1421599 ␆.
+TD301 #2 __L__ ~AR -EMNSTY  📋 "staff" ? .
+TD357 attempt 1 STAFF n n m n n
+TD111 #3 ____E ~AR -ELMNSTY  📋 "staff" ? ␅
+TD1305600 ␆.
+TD56 #3 ____E ~AR -ELMNSTY  📋 "staff" ? .
+TD143 attempt 2 STAFF n n m n n
+TD143 ? ␅
+TD146002 ␆
+TD59 ? 
+TD61 question done
+TD157 > ␅
+TD443107 ␆*
+TD86 > *
+TD1206598 questioning: ["polar", "#2"]
+TD181 #2 __L__ ~AR -EFMNSTY  📋 "polar" ? ␅
+TD4823752 ␆/it
+TD53 #2 __L__ ~AR -EFMNSTY  📋 "polar" ? /it
+TD127 attempt 1 POLAR Y Y Y Y Y
+TD47 #3 ____E ~AR -EFLMNSTY  📋 "polar" ? ␅
+TD1515020 ␆.
+TD148 #3 ____E ~AR -EFLMNSTY  📋 "polar" ? .
+TD631 attempt 2 POLAR n n n m m
+TD375 ? ␅
+TD8473909 ␆
+TD116 ? 
+TD123 question done
+TD346 > ␅
+TD622564 ␆*
+TD53 > *
+TD1038522 questioning: ["argue", "#3"]
+TD185 #3 ____E ~AR -EFLMNOPSTY  📋 "argue" ? ␅
+TD10750223 ␆/it
+TD148 #3 ____E ~AR -EFLMNOPSTY  📋 "argue" ? /it
+TD307 attempt 2 ARGUE Y Y Y Y Y
+TD210 ? ␅
+TD339327 ␆
+TD84 ? 
+TD98 question done
+TD20113 📋> ␅
+TD11163504 ␆squareword.org 1791: 8 guesses
+TD75 📋> squareword.org 1791: 8 guesses
+TD11 📋> ␅
+TD28 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD8 ␆🟩🟩🟩🟨🟨
+TD2 📋> 🟩🟩🟩🟨🟨
+TD2 📋> ␅
+TD5 ␆🟨🟨🟩🟨🟨
+TD2 📋> 🟨🟨🟩🟨🟨
+TD2 📋> ␅
+TD5 ␆🟨🟨🟨🟨🟩
+TD2 📋> 🟨🟨🟨🟨🟩
+TD1 📋> ␅
+TD6 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD5 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD5 ␆
+TD2 📋> 
+TD2 📋> ␅
+TD6 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD184622 ␆#squareword #squareword1791
+TD51 📋> #squareword #squareword1791
+TD5 📋> ␅
+TD222483 ␄
+TD98 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1791: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1791"}
+TD474 result: "squareword.org 1791: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1791"
+TD52 📆 2026-12-27 ? ␅
+TD367898 ␆
+TD80 📆 2026-12-27 ? 
