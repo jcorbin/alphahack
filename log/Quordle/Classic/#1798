@@ -1,0 +1,193 @@
+T627.4524729579998 now: 2026-12-27T10:47:48EST
+TD105 site: https://www.merriam-webster.com/games/quordle/#/
+TD18 wordlist: nwl2023.txt
+TD6 num_words: 4
+TD100  ...␅
+TD378441 ␆
+TD75  ...
+TD462587 > ␅
+TD52 ␆
+TD3 > 
+TD80 > ␅
+TD9799652 ␆*
+TD57 > *
+TD39124 ? ␅
+TD16638113 ␆1
+TD81 ? 1
+TD159 questioning: arise
+TD129 Classic #1 _____? ␅
+TD4280441 ␆nYnYn
+TD65 Classic #1 _____? nYnYn
+TD226 attempt: 0 ARISE n Y n Y n
+TD54 Classic #2 _____? ␅
+TD1516782 ␆nMnYY
+TD79 Classic #2 _____? nMnYY
+TD222 attempt: 1 ARISE n m n Y Y
+TD91 Classic #3 _____? ␅
+TD1632610 ␆nnYnn
+TD55 Classic #3 _____? nnYnn
+TD117 attempt: 2 ARISE n n Y n n
+TD48 Classic #4 _____? ␅
+TD1638580 ␆MnnYn
+TD56 Classic #4 _____? MnnYn
+TD118 attempt: 3 ARISE m n n Y n
+TD383035 > ␅
+TD11502060 ␆*
+TD56 > *
+TD653 ? ␅
+TD5254108 ␆7
+TD57 ? 7
+TD105 questioning: blind
+TD115 Classic #1 _R_S_ -AEI? ␅
+TD2833639 ␆nnnnn
+TD52 Classic #1 _R_S_ -AEI? nnnnn
+TD108 attempt: 0 BLIND n n n n n
+TD53 Classic #2 ___SE ~R -AI? ␅
+TD1405126 ␆nnnnn
+TD60 Classic #2 ___SE ~R -AI? nnnnn
+TD124 attempt: 1 BLIND n n n n n
+TD98 Classic #3 __I__ -AERS? ␅
+TD1331944 ␆nnYnn
+TD79 Classic #3 __I__ -AERS? nnYnn
+TD264 attempt: 2 BLIND n n Y n n
+TD102 Classic #4 ___S_ ~A -EIR? ␅
+TD1297917 ␆nYnnn
+TD56 Classic #4 ___S_ ~A -EIR? nYnnn
+TD115 attempt: 3 BLIND n Y n n n
+TD381598 > ␅
+TD1089147 ␆*
+TD56 > *
+TD408 ? ␅
+TD961559 ␆1
+TD68 ? 1
+TD100 questioning: thick
+TD89 Classic #1 _R_S_ -ABDEILN? ␅
+TD2729538 ␆Ynnnn
+TD56 Classic #1 _R_S_ -ABDEILN? Ynnnn
+TD120 attempt: 0 THICK Y n n n n
+TD55 Classic #2 ___SE ~R -ABDILN? ␅
+TD957934 ␆nnnnn
+TD93 Classic #2 ___SE ~R -ABDILN? nnnnn
+TD176 attempt: 1 THICK n n n n n
+TD84 Classic #3 __I__ -ABDELNRS? ␅
+TD1502485 ␆nnYYn
+TD77 Classic #3 __I__ -ABDELNRS? nnYYn
+TD132 attempt: 2 THICK n n Y Y n
+TD54 Classic #4 _L_S_ ~A -BDEINR? ␅
+TD1276962 ␆nnnMn
+TD80 Classic #4 _L_S_ ~A -BDEINR? nnnMn
+TD213 attempt: 3 THICK n n n m n
+TD380628 > ␅
+TD585876 ␆*
+TD67 > *
+TD201 questioning: juicy
+TD70 Classic #1 TR_S_ -ABCDEHIKLN? ␅
+TD4622235 ␆nnnnM
+TD60 Classic #1 TR_S_ -ABCDEHIKLN? nnnnM
+TD140 attempt: 0 JUICY n n n n m
+TD81 Classic #2 ___SE ~R -ABCDHIKLNT? ␅
+TD1622110 ␆nnnnn
+TD66 Classic #2 ___SE ~R -ABCDHIKLNT? nnnnn
+TD129 attempt: 1 JUICY n n n n n
+TD67 Classic #3 __IC_ -ABDEHKLNRST? ␅
+TD1305917 ␆YYYYY
+TD59 Classic #3 __IC_ -ABDEHKLNRST? YYYYY
+TD122 attempt: 2 JUICY Y Y Y Y Y
+TD61 Classic #4 _L_S_ ~AC -BDEHIKNRT? ␅
+TD1156430 ␆nnnMn
+TD70 Classic #4 _L_S_ ~AC -BDEHIKNRT? nnnMn
+TD141 attempt: 3 JUICY n n n m n
+TD285386 > ␅
+TD1995130 ␆*
+TD58 > *
+TD212 questioning: tryst
+TD75 Classic #1 TR_S_ ~Y -ABCDEHIJKLNU? ␅
+TD4356858 ␆YYYYY
+TD81 Classic #1 TR_S_ ~Y -ABCDEHIJKLNU? YYYYY
+TD210 attempt: 0 TRYST Y Y Y Y Y
+TD118 Classic #2 ___SE ~R -ABCDHIJKLNTUY? ␅
+TD1443541 ␆nMnYn
+TD78 Classic #2 ___SE ~R -ABCDHIJKLNTUY? nMnYn
+TD203 attempt: 1 TRYST n m n Y n
+TD127 Classic #4 _L_S_ ~AC -BDEHIJKNRTUY? ␅
+TD1303695 ␆nnnYn
+TD55 Classic #4 _L_S_ ~AC -BDEHIJKNRTUY? nnnYn
+TD106 attempt: 3 TRYST n n n Y n
+TD196777 > ␅
+TD16114136 ␆*
+TD69 > *
+TD325 ? ␅
+TD1112388 ␆1
+TD55 ? 1
+TD94 questioning: clasp
+TD89 Classic #2 ___SE ~R -ABCDHIJKLNTUY? ␅
+TD3138558 ␆nnnYn
+TD75 Classic #2 ___SE ~R -ABCDHIJKLNTUY? nnnYn
+TD120 attempt: 1 CLASP n n n Y n
+TD89 Classic #4 _L_S_ ~AC -BDEHIJKNRTUY? ␅
+TD2331058 ␆YYYYn
+TD61 Classic #4 _L_S_ ~AC -BDEHIJKNRTUY? YYYYn
+TD125 attempt: 3 CLASP Y Y Y Y n
+TD224791 > ␅
+TD897648 ␆*
+TD78 > *
+TD1079 questioning: class
+TD81 Classic #2 ___SE ~R -ABCDHIJKLNPTUY? ␅
+TD3038354 ␆nnnYn
+TD55 Classic #2 ___SE ~R -ABCDHIJKLNPTUY? nnnYn
+TD111 attempt: 1 CLASS n n n Y n
+TD59 Classic #4 CLAS_ -BDEHIJKNPRTUY? ␅
+TD1276333 ␆YYYYY
+TD59 Classic #4 CLAS_ -BDEHIJKNPRTUY? YYYYY
+TD108 attempt: 3 CLASS Y Y Y Y Y
+TD94049 > ␅
+TD812230 ␆*
+TD61 > *
+TD310 ? ␅
+TD1784329 ␄
+TD77 <EOF>
+TD96286 > ␅
+TD7122343 ␆probe gmwvr
+TD82 > probe gmwvr
+TD315571 > ␅
+TD10443447 ␆probe gmvw
+TD64 > probe gmvw
+TD282075 > ␅
+TD2417916 ␆probe gmv
+TD79 > probe gmv
+TD221581 > ␅
+TD21502045 ␆probe vmg
+TD53 > probe vmg
+TD209072 > ␅
+TD4415812 ␆*
+TD66 > *
+TD364 ? ␅
+TD3646533 ␆3
+TD62 ? 3
+TD106 questioning: worse
+TD100 Classic #2 ___SE ~R -ABCDHIJKLNPTUY? ␅
+TD2563847 ␆YYYYY
+TD81 Classic #2 ___SE ~R -ABCDHIJKLNPTUY? YYYYY
+TD145 attempt: 1 WORSE Y Y Y Y Y
+TD50 📋> ␅
+TD5242476 ␆🙂 Daily Quordle 1798
+TD84 📋> 🙂 Daily Quordle 1798
+TD7 📋> ␅
+TD36 ␆5️⃣8️⃣
+TD3 📋> 5️⃣8️⃣
+TD2 📋> ␅
+TD4 ␆4️⃣7️⃣
+TD2 📋> 4️⃣7️⃣
+TD1 📋> ␅
+TD4 ␆m-w.com/games/quordle/
+TD2 📋> m-w.com/games/quordle/
+TD1 📋> ␅
+TD100253 ␆
+TD61 📋> 
+TD6 📋> ␅
+TD156784 ␄
+TD132 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1798\n5\ufe0f\u20e38\ufe0f\u20e3\n4\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1627 result: "\ud83d\ude42 Daily Quordle 1798\n5\ufe0f\u20e38\ufe0f\u20e3\n4\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD111 📆 2026-12-27 ? ␅
+TD403120 ␆
+TD80 📆 2026-12-27 ? 
