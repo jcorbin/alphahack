@@ -1,0 +1,214 @@
+T12050.207584403994 now: 2026-12-28T17:52:32EST
+TD54 site: https://wordgrid.clevergoat.com/
+TD8 wordlist: nwl2023.txt
+TD27 > ␅
+TD17816683 ␆col 1 ~CR
+TD110 > col 1 ~CR
+TD598 rule col: 1 ~CR
+TD96 > ␅
+TD2486526 ␆col 2 ~^W
+TD110 > col 2 ~^W
+TD249 rule col: 2 ~^W
+TD61 > ␅
+TD1903613 ␆col 3 x2
+TD80 > col 3 x2
+TD411 rule col: 3 x2
+TD78 > ␅
+TD3983295 ␆row 1 #1-6
+TD110 > row 1 #1-6
+TD360 rule row: 1 #1-6
+TD88 > ␅
+TD3519200 ␆row 2 &KR
+TD81 > row 2 &KR
+TD195 rule row: 2 &KR
+TD78 > ␅
+TD2503476 ␆row 3 ~EA
+TD91 > row 3 ~EA
+TD266 rule row: 3 ~EA
+TD76 > ␅
+TD736637 ␆*
+TD111 > *
+TD219899 ? ␅
+TD1516122 ␆1
+TD112 ? 1
+TD195 questioning: 0 sucre
+TD57 🌡️ sucre 📋 ? ␅
+TD5248215 ␆.5
+TD111 🌡️ sucre 📋 ? .5
+TD350 word: 0 sucre 0.5
+TD25 questioning: -1 
+TD116 > ␅
+TD726040 ␆*
+TD112 > *
+TD186967 ? ␅
+TD2045899 ␆2
+TD110 ? 2
+TD173 questioning: 1 wains
+TD62 🌡️ wains 📋 ? ␅
+TD4054573 ␆.09
+TD109 🌡️ wains 📋 ? .09
+TD120 word: 1 wains 0.09
+TD26 questioning: -1 
+TD122 > ␅
+TD599320 ␆*
+TD73 > *
+TD604459 ? ␅
+TD5995754 ␆8
+TD117 ? 8
+TD186 questioning: 2 goos
+TD57 🌡️ goos 📋 ? ␅
+TD3503461 ␆.02
+TD77 🌡️ goos 📋 ? .02
+TD83 word: 2 goos 0.02
+TD28 questioning: -1 
+TD94 > ␅
+TD1015612 ␆* 1 1
+TD55 > * 1 1
+TD186146 ? ␅
+TD2070071 ␆7
+TD113 ? 7
+TD169 questioning: 0 ecru
+TD57 🌡️ ecru 📋 ? ␅
+TD4855499 ␆.67
+TD91 🌡️ ecru 📋 ? .67
+TD96 word: 0 ecru 0.67
+TD20 questioning: -1 
+TD98 > ␅
+TD1071915 ␆* 1 1
+TD109 > * 1 1
+TD194320 ? ␅
+TD1309642 ␆1
+TD106 ? 1
+TD173 questioning: 0 ocrea
+TD58 🌡️ ocrea 📋 ? ␅
+TD3815600 ␆.06
+TD86 🌡️ ocrea 📋 ? .06
+TD82 word: 0 ocrea 0.06
+TD13 questioning: -1 
+TD71 > ␅
+TD479937 ␆*
+TD109 > *
+TD221349 ? ␅
+TD5178930 ␆5
+TD117 ? 5
+TD172 questioning: 3 kingcrafts
+TD59 🌡️ kingcrafts 📋 ? ␅
+TD9455335 ␆.03
+TD404 🌡️ kingcrafts 📋 ? .03
+TD322 word: 3 kingcrafts 0.03
+TD47 questioning: -1 
+TD123 > ␅
+TD598731 ␆*
+TD60 > *
+TD218384 ? ␅
+TD6742002 ␆6
+TD100 ? 6
+TD220 questioning: 4 wankers
+TD74 🌡️ wankers 📋 ? ␅
+TD4343472 ␄
+TD118 <EOF>
+TD121 > ␅
+TD447809 ␆*
+TD96 > *
+TD217046 ? ␅
+TD1591039 ␆9
+TD110 ? 9
+TD175 questioning: 4 whitracks
+TD57 🌡️ whitracks 📋 ? ␅
+TD3343454 ␆0
+TD108 🌡️ whitracks 📋 ? 0
+TD91 word: 4 whitracks 0.0
+TD18 questioning: -1 
+TD107 > ␅
+TD423722 ␆*
+TD144 > *
+TD644325 ? ␅
+TD1483458 ␆9
+TD106 ? 9
+TD151 questioning: 5 knarred
+TD49 🌡️ knarred 📋 ? ␅
+TD4191660 ␆.03
+TD79 🌡️ knarred 📋 ? .03
+TD85 word: 5 knarred 0.03
+TD19 questioning: -1 
+TD104 > ␅
+TD639561 ␆*
+TD79 > *
+TD202126 ? ␅
+TD1309840 ␆1
+TD108 ? 1
+TD168 questioning: 6 creatin
+TD146 🌡️ creatin 📋 ? ␅
+TD4679710 ␆.64
+TD75 🌡️ creatin 📋 ? .64
+TD85 word: 6 creatin 0.64
+TD19 questioning: -1 
+TD107 > ␅
+TD888603 ␆*
+TD124 > *
+TD193227 ? ␅
+TD5133908 ␆5
+TD83 ? 5
+TD123 questioning: 7 wreathy
+TD38 🌡️ wreathy 📋 ? ␅
+TD3855759 ␆.13
+TD82 🌡️ wreathy 📋 ? .13
+TD77 word: 7 wreathy 0.13
+TD13 questioning: -1 
+TD85 > ␅
+TD14511871 ␆* 1 3 -bot 10
+TD94 > * 1 3 -bot 10
+TD207612 ? ␅
+TD2376269 ␆1
+TD143 ? 1
+TD135 questioning: 6 bureaucrateses
+TD49 🌡️ bureaucrateses 📋 ? ␅
+TD4255495 ␆.01
+TD52 🌡️ bureaucrateses 📋 ? .01
+TD49 word: 6 bureaucrateses 0.01
+TD9 questioning: -1 
+TD59 > ␅
+TD551770 ␆*
+TD56 > *
+TD601424 ? ␅
+TD1150801 ␆1
+TD109 ? 1
+TD189 questioning: 8 disseat
+TD180 🌡️ disseat 📋 ? ␅
+TD2751782 ␆0
+TD96 🌡️ disseat 📋 ? 0
+TD92 word: 8 disseat 0.0
+TD13 questioning: -1 
+TD94 > ␅
+TD3951450 ␆* 2 3 -bot 10
+TD48 > * 2 3 -bot 10
+TD255608 ? ␅
+TD5888172 ␆1
+TD52 ? 1
+TD77 questioning: 7 weathertighter
+TD25 🌡️ weathertighter 📋 ? ␅
+TD4439903 ␆
+TD56 🌡️ weathertighter 📋 ? 
+TD33 questioning: -1 
+TD66 > ␅
+TD2991923 ␆* 2 3 -bot 10
+TD79 > * 2 3 -bot 10
+TD202629 ? ␅
+TD2325313 ␆1
+TD92 ? 1
+TD131 questioning: 7 weathercasters
+TD47 🌡️ weathercasters 📋 ? ␅
+TD5047924 ␆.07
+TD88 🌡️ weathercasters 📋 ? .07
+TD77 word: 7 weathercasters 0.07
+TD12 questioning: -1 
+TD84 > ␅
+TD86512588 ␆/store
+TD166 > /store
+TD276 📆 2026-12-28 ? ␅
+TD1831107 ␆
+TD82 📆 2026-12-28 ? 
+TD113 🧩 id (default: 2026-12-28) ? ␅
+TD784496 ␆
+TD209 🧩 id (default: 2026-12-28) ? 
+TD119 puzzle_id: 2026-12-28
