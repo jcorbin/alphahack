@@ -1,0 +1,192 @@
+T356.93331828998635 now: 2026-12-29T10:49:56EST
+TD77 site: https://www.merriam-webster.com/games/quordle/#/
+TD13 wordlist: nwl2023.txt
+TD4 num_words: 4
+TD71  ...␅
+TD463813 ␆
+TD175  ...
+TD434073 > ␅
+TD9629348 ␆*
+TD65 > *
+TD84436 ? ␅
+TD867413 ␆1
+TD63 ? 1
+TD112 questioning: tores
+TD109 Classic #1 _____? ␅
+TD2528222 ␆nnYYn
+TD143 Classic #1 _____? nnYYn
+TD826 attempt: 0 TORES n n Y Y n
+TD92 Classic #2 _____? ␅
+TD1310598 ␆nMMMn
+TD79 Classic #2 _____? nMMMn
+TD220 attempt: 1 TORES n m m m n
+TD97 Classic #3 _____? ␅
+TD1128451 ␆nnnnn
+TD222 Classic #3 _____? nnnnn
+TD158 attempt: 2 TORES n n n n n
+TD133 Classic #4 _____? ␅
+TD1223166 ␆nnnnM
+TD58 Classic #4 _____? nnnnM
+TD128 attempt: 3 TORES n n n n m
+TD436213 > ␅
+TD731104 ␆*
+TD57 > *
+TD3695 ? ␅
+TD2364252 ␆3
+TD60 ? 3
+TD108 questioning: plain
+TD114 Classic #1 __RE_ -OST? ␅
+TD2543752 ␆nnMnn
+TD65 Classic #1 __RE_ -OST? nnMnn
+TD140 attempt: 0 PLAIN n n m n n
+TD72 Classic #2 _____ ~EOR -ST? ␅
+TD1207770 ␆nnnnn
+TD56 Classic #2 _____ ~EOR -ST? nnnnn
+TD217 attempt: 1 PLAIN n n n n n
+TD95 Classic #3 _____ -EORST? ␅
+TD1607971 ␆YYYYn
+TD84 Classic #3 _____ -EORST? YYYYn
+TD211 attempt: 2 PLAIN Y Y Y Y n
+TD96 Classic #4 _____ ~S -EORT? ␅
+TD1319326 ␆nYnnn
+TD59 Classic #4 _____ ~S -EORT? nYnnn
+TD132 attempt: 3 PLAIN n Y n n n
+TD449984 > ␅
+TD1398346 ␆*
+TD80 > *
+TD336 questioning: plaid
+TD126 Classic #1 __RE_ ~A -ILNOPST? ␅
+TD2846976 ␆nnMnn
+TD76 Classic #1 __RE_ ~A -ILNOPST? nnMnn
+TD200 attempt: 0 PLAID n n m n n
+TD95 Classic #2 _____ ~EOR -AILNPST? ␅
+TD991604 ␆nnnnn
+TD70 Classic #2 _____ ~EOR -AILNPST? nnnnn
+TD135 attempt: 1 PLAID n n n n n
+TD65 Classic #3 PLAI_ -ENORST? ␅
+TD1201627 ␆YYYYY
+TD141 Classic #3 PLAI_ -ENORST? YYYYY
+TD262 attempt: 2 PLAID Y Y Y Y Y
+TD124 Classic #4 _L___ ~S -AEINOPRT? ␅
+TD1133655 ␆nYnnn
+TD66 Classic #4 _L___ ~S -AEINOPRT? nYnnn
+TD130 attempt: 3 PLAID n Y n n n
+TD333171 > ␅
+TD762620 ␆*
+TD66 > *
+TD452 ? ␅
+TD1127355 ␆1
+TD79 ? 1
+TD109 questioning: grove
+TD103 Classic #1 __RE_ ~A -DILNOPST? ␅
+TD2472939 ␆nMnnM
+TD60 Classic #1 __RE_ ~A -DILNOPST? nMnnM
+TD128 attempt: 0 GROVE n m n n m
+TD66 Classic #2 _____ ~EOR -ADILNPST? ␅
+TD1678731 ␆nMYnY
+TD74 Classic #2 _____ ~EOR -ADILNPST? nMYnY
+TD203 attempt: 1 GROVE n m Y n Y
+TD103 Classic #4 _L___ ~S -ADEINOPRT? ␅
+TD1119998 ␆nnnnn
+TD60 Classic #4 _L___ ~S -ADEINOPRT? nnnnn
+TD130 attempt: 3 GROVE n n n n n
+TD294651 > ␅
+TD737391 ␆*
+TD129 > *
+TD598 ? ␅
+TD2246659 ␆1
+TD64 ? 1
+TD168 questioning: chore
+TD157 Classic #1 __RE_ ~A -DGILNOPSTV? ␅
+TD2808193 ␆nnnMM
+TD59 Classic #1 __RE_ ~A -DGILNOPSTV? nnnMM
+TD133 attempt: 0 CHORE n n n m m
+TD82 Classic #2 __O_E ~R -ADGILNPSTV? ␅
+TD1463274 ␆YYYYY
+TD76 Classic #2 __O_E ~R -ADGILNPSTV? YYYYY
+TD178 attempt: 1 CHORE Y Y Y Y Y
+TD84 Classic #4 _L___ ~S -ADEGINOPRTV? ␅
+TD1231574 ␆nMnnn
+TD74 Classic #4 _L___ ~S -ADEGINOPRTV? nMnnn
+TD165 attempt: 3 CHORE n m n n n
+TD210757 > ␅
+TD717060 ␆*
+TD61 > *
+TD332 ? ␅
+TD1983667 ␄
+TD83 <EOF>
+TD206238 > ␅
+TD1601684 ␆* 1
+TD58 > * 1
+TD97746 ? ␅
+TD6063360 ␆2
+TD166 ? 2
+TD377 questioning: barer
+TD384 Classic #1 __RE_ ~A -CDGHILNOPSTV? ␅
+TD2750002 ␆nYYYY
+TD68 Classic #1 __RE_ ~A -CDGHILNOPSTV? nYYYY
+TD126 attempt: 0 BARER n Y Y Y Y
+TD68 Classic #4 _L___ ~HS -ACDEGINOPRTV? ␅
+TD1359789 ␆nnnnn
+TD58 Classic #4 _L___ ~HS -ACDEGINOPRTV? nnnnn
+TD120 attempt: 3 BARER n n n n n
+TD200925 > ␅
+TD1414954 ␆*
+TD59 > *
+TD292 ? ␅
+TD999696 ␄
+TD78 <EOF>
+TD211051 > ␅
+TD2292693 ␆* 1
+TD57 > * 1
+TD96579 ? ␅
+TD3599755 ␄
+TD95 <EOF>
+TD228799 > ␅
+TD786878 ␆*
+TD57 > *
+TD303 ? ␅
+TD783787 ␆1
+TD62 ? 1
+TD103 questioning: flush
+TD105 Classic #1 _ARER -BCDGHILNOPSTV? ␅
+TD2576210 ␆nnnnn
+TD72 Classic #1 _ARER -BCDGHILNOPSTV? nnnnn
+TD193 attempt: 0 FLUSH n n n n n
+TD166 Classic #4 _L___ ~HS -ABCDEGINOPRTV? ␅
+TD1287712 ␆YYYYY
+TD249 Classic #4 _L___ ~HS -ABCDEGINOPRTV? YYYYY
+TD411 attempt: 3 FLUSH Y Y Y Y Y
+TD105444 > ␅
+TD957251 ␆*
+TD73 > *
+TD579 ? ␅
+TD2231388 ␆2
+TD57 ? 2
+TD102 questioning: rarer
+TD98 Classic #1 _ARER -BCDFGHILNOPSTUV? ␅
+TD3119859 ␆YYYYY
+TD72 Classic #1 _ARER -BCDFGHILNOPSTUV? YYYYY
+TD164 attempt: 0 RARER Y Y Y Y Y
+TD148 📋> ␅
+TD6383900 ␆🙂 Daily Quordle 1800
+TD82 📋> 🙂 Daily Quordle 1800
+TD7 📋> ␅
+TD28 ␆8️⃣5️⃣
+TD4 📋> 8️⃣5️⃣
+TD3 📋> ␅
+TD7 ␆3️⃣7️⃣
+TD3 📋> 3️⃣7️⃣
+TD2 📋> ␅
+TD7 ␆m-w.com/games/quordle/
+TD2 📋> m-w.com/games/quordle/
+TD2 📋> ␅
+TD79438 ␆
+TD72 📋> 
+TD12 📋> ␅
+TD276215 ␄
+TD269 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1800\n8\ufe0f\u20e35\ufe0f\u20e3\n3\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1132 result: "\ud83d\ude42 Daily Quordle 1800\n8\ufe0f\u20e35\ufe0f\u20e3\n3\ufe0f\u20e37\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD61 📆 2026-12-29 ? ␅
+TD458559 ␆
+TD101 📆 2026-12-29 ? 
