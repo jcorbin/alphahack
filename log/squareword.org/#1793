@@ -1,0 +1,221 @@
+T3656.6129598150146 now: 2026-12-29T11:44:56EST
+TD85 site: squareword.org
+TD20 wordlist: nwl2023.txt
+TD28  ...␅
+TD3190330 ␆
+TD97  ...
+TD65 🧩  ? ␅
+TD175732 ␆
+TD64 🧩  ? 
+TD103  ...␅
+TD143712 ␆
+TD70  ...
+TD71 🧩  ? ␅
+TD5159820 ␆#1793
+TD71 🧩  ? #1793
+TD200 puzzle_id: #1793
+TD208 > ␅
+TD1207535 ␆*
+TD75 > *
+TD237468 try? ␅
+TD682945 ␆1
+TD133 try? 1
+TD391 questioning: ["seral", "#5"]
+TD191 #1 <IndexError>  📋 "seral" ? ␅
+TD3950857 ␆S_R__
+TD68 #1 <IndexError>  📋 "seral" ? S_R__
+TD454 attempt 0 SERAL Y n Y n n
+TD72 #2 <IndexError>  📋 "seral" ? ␅
+TD2279336 ␆_____ ~ ERA
+TD59 #2 <IndexError>  📋 "seral" ? _____ ~ ERA
+TD170 attempt 1 SERAL n m m m n
+TD72 #3 <IndexError>  📋 "seral" ? ␅
+TD2736079 ␆_____ ~ S
+TD76 #3 <IndexError>  📋 "seral" ? _____ ~ S
+TD219 attempt 2 SERAL m n n n n
+TD105 #4 <IndexError>  📋 "seral" ? ␅
+TD3040476 ␆__R__ ~ SEA
+TD145 #4 <IndexError>  📋 "seral" ? __R__ ~ SEA
+TD343 attempt 3 SERAL m m Y m n
+TD151 #5 <IndexError>  📋 "seral" ? ␅
+TD2654501 ␆_____ ~ ERA
+TD129 #5 <IndexError>  📋 "seral" ? _____ ~ ERA
+TD290 attempt 4 SERAL n m m m n
+TD348 ? ␅
+TD303250 ␆
+TD73 ? 
+TD116 question done
+TD234 > ␅
+TD991581 ␆* 3
+TD106 > * 3
+TD336693 try? ␅
+TD1871165 ␆1
+TD63 try? 1
+TD223 questioning: ["phots", "#3"]
+TD187 #1 S_R__ -AEL  📋 "phots" ? ␅
+TD7591586 ␆S_R__ ~ PT
+TD114 #1 S_R__ -AEL  📋 "phots" ? S_R__ ~ PT
+TD157 attempt 0 PHOTS m n n m n
+TD89 #2 _____ ~AER -LS  📋 "phots" ? ␅
+TD1383425 ␆.
+TD61 #2 _____ ~AER -LS  📋 "phots" ? .
+TD165 attempt 1 PHOTS n n n n n
+TD59 #3 _____ ~S -AELR  📋 "phots" ? ␅
+TD2863997 ␆___TS ~ T
+TD82 #3 _____ ~S -AELR  📋 "phots" ? ___TS ~ T
+TD164 attempt 2 PHOTS n n n Y Y
+TD138 #4 __R__ ~AES -L  📋 "phots" ? ␅
+TD4207378 ␆__R_S ~ EA
+TD62 #4 __R__ ~AES -L  📋 "phots" ? __R_S ~ EA
+TD230 attempt 3 PHOTS n n n n Y
+TD115 #5 _____ ~AER -LS  📋 "phots" ? ␅
+TD2911564 ␆__O__ ~ ERA
+TD60 #5 _____ ~AER -LS  📋 "phots" ? __O__ ~ ERA
+TD151 attempt 4 PHOTS n n Y n n
+TD183 ? ␅
+TD263562 ␆
+TD55 ? 
+TD84 question done
+TD169 > ␅
+TD543775 ␆*
+TD63 > *
+TD764431 try? ␅
+TD3723537 ␆2
+TD59 try? 2
+TD173 questioning: ["strip", "#1"]
+TD192 #1 S_R__ ~PT -AEHLOS  📋 "strip" ? ␅
+TD2584043 ␆/it
+TD64 #1 S_R__ ~PT -AEHLOS  📋 "strip" ? /it
+TD160 attempt 0 STRIP Y Y Y Y Y
+TD57 #2 _____ ~AER -HLOPST  📋 "strip" ? ␅
+TD1495203 ␆.
+TD59 #2 _____ ~AER -HLOPST  📋 "strip" ? .
+TD226 attempt 1 STRIP n n m n n
+TD89 #3 ___TS -AEHLOPR  📋 "strip" ? ␅
+TD10527805 ␆___TS ~ TI
+TD87 #3 ___TS -AEHLOPR  📋 "strip" ? ___TS ~ TI
+TD222 attempt 2 STRIP n m n m n
+TD131 #4 __R_S ~AE -HLOPT  📋 "strip" ? ␅
+TD2087517 ␆.
+TD66 #4 __R_S ~AE -HLOPT  📋 "strip" ? .
+TD173 attempt 3 STRIP n n Y n n
+TD63 #5 __O__ ~AER -HLPST  📋 "strip" ? ␅
+TD1496429 ␆.
+TD80 #5 __O__ ~AER -HLPST  📋 "strip" ? .
+TD217 attempt 4 STRIP n n m n n
+TD223 ? ␅
+TD167009 ␆
+TD117 ? 
+TD162 question done
+TD364 > ␅
+TD415456 ␆*
+TD84 > *
+TD726871 try? ␅
+TD2784654 ␆2
+TD59 try? 2
+TD171 questioning: ["arena", "#2"]
+TD187 #2 _____ ~AER -HILOPST  📋 "arena" ? ␅
+TD2791978 ␆/it
+TD102 #2 _____ ~AER -HILOPST  📋 "arena" ? /it
+TD245 attempt 1 ARENA Y Y Y Y Y
+TD133 #3 ___TS ~I -AEHLOPRS  📋 "arena" ? ␅
+TD5631274 ␆___TS ~ TI
+TD79 #3 ___TS ~I -AEHLOPRS  📋 "arena" ? ___TS ~ TI
+TD217 attempt 2 ARENA n n n n n
+TD138 #4 __R_S ~AE -HILOPST  📋 "arena" ? ␅
+TD2343451 ␆.
+TD63 #4 __R_S ~AE -HILOPST  📋 "arena" ? .
+TD161 attempt 3 ARENA m n m n m
+TD64 #5 __O__ ~AER -HILPST  📋 "arena" ? ␅
+TD2775822 ␆A_O__ ~ ER
+TD77 #5 __O__ ~AER -HILPST  📋 "arena" ? A_O__ ~ ER
+TD221 attempt 4 ARENA Y m m n n
+TD344 ? ␅
+TD247299 ␆
+TD56 ? 
+TD70 question done
+TD168 > ␅
+TD2551747 ␆*
+TD58 > *
+TD960675 questioning: ["bares", "#4"]
+TD171 #3 ___TS ~I -AEHLNOPRS  📋 "bares" ? ␅
+TD7511148 ␆___TS ~ TI
+TD85 #3 ___TS ~I -AEHLNOPRS  📋 "bares" ? ___TS ~ TI
+TD208 attempt 2 BARES n n n n Y
+TD123 #4 __R_S ~AE -HILNOPRST  📋 "bares" ? ␅
+TD655741 ␆/it
+TD116 #4 __R_S ~AE -HILNOPRST  📋 "bares" ? /it
+TD209 attempt 3 BARES Y Y Y Y Y
+TD72 #5 A_O__ ~ER -HILNPST  📋 "bares" ? ␅
+TD1343445 ␆.
+TD59 #5 A_O__ ~ER -HILNPST  📋 "bares" ? .
+TD154 attempt 4 BARES n n m m n
+TD161 ? ␅
+TD167849 ␆
+TD88 ? 
+TD98 question done
+TD213 > ␅
+TD1031633 ␆*
+TD110 > *
+TD1208060 questioning: ["mitts", "#3"]
+TD178 #3 ___TS ~I -ABEHLNOPR  📋 "mitts" ? ␅
+TD3439382 ␆/it
+TD58 #3 ___TS ~I -ABEHLNOPR  📋 "mitts" ? /it
+TD145 attempt 2 MITTS Y Y Y Y Y
+TD58 #5 A_O__ ~ER -ABHILNPST  📋 "mitts" ? ␅
+TD1319846 ␆.
+TD64 #5 A_O__ ~ER -ABHILNPST  📋 "mitts" ? .
+TD156 attempt 4 MITTS n n n n n
+TD180 ? ␅
+TD167595 ␆
+TD65 ? 
+TD70 question done
+TD175 > ␅
+TD391921 ␆*
+TD107 > *
+TD987926 questioning: ["adore", "#5"]
+TD172 #5 A_O__ ~ER -ABHILMNPST  📋 "adore" ? ␅
+TD2803530 ␆/it
+TD78 #5 A_O__ ~ER -ABHILMNPST  📋 "adore" ? /it
+TD223 attempt 4 ADORE Y Y Y Y Y
+TD306 ? ␅
+TD447373 ␆
+TD61 ? 
+TD64 question done
+TD25504 📋> ␅
+TD8319427 ␆squareword.org 1793: 7 guesses
+TD233 📋> squareword.org 1793: 7 guesses
+TD31 📋> ␅
+TD113 ␆
+TD6 📋> 
+TD4 📋> ␅
+TD38 ␆🟩🟩🟩🟩🟩
+TD6 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD14 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD5 ␆🟨🟨🟨🟩🟩
+TD2 📋> 🟨🟨🟨🟩🟩
+TD2 📋> ␅
+TD5 ␆🟩🟩🟩🟩🟩
+TD2 📋> 🟩🟩🟩🟩🟩
+TD2 📋> ␅
+TD9 ␆🟩🟨🟩🟨🟨
+TD4 📋> 🟩🟨🟩🟨🟨
+TD6 📋> ␅
+TD10 ␆
+TD2 📋> 
+TD2 📋> ␅
+TD9 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD4 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD3 📋> ␅
+TD59916 ␆#squareword #squareword1793
+TD55 📋> #squareword #squareword1793
+TD6 📋> ␅
+TD242576 ␄
+TD110 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1793: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1793"}
+TD466 result: "squareword.org 1793: 7 guesses\n\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1793"
+TD54 📆 2026-12-29 ? ␅
+TD287313 ␆
+TD60 📆 2026-12-29 ? 
