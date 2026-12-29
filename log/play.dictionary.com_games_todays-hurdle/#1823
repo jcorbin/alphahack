@@ -1,0 +1,243 @@
+T181.02685080701485 now: 2026-12-29T10:47:00EST
+TD75 site: https://play.dictionary.com/games/todays-hurdle
+TD12 wordlist: nwl2023.txt
+TD22  ...␅
+TD927738 ␆
+TD132  ...
+TD196 1.1> ␅
+TD14247257 ␆* 
+TD74 1.1> * 
+TD193558 1.1 ? ␅
+TD926772 ␆1
+TD89 1.1 ? 1
+TD152 1.1 📋 "aisle" ? ␅
+TD3927439 ␆nnMMn
+TD61 1.1 📋 "aisle" ? nnMMn
+TD127 tried: AISLE n n m m n
+TD272 1.2> ␅
+TD1016343 ␆*
+TD69 1.2> *
+TD131886 1.2 ? ␅
+TD1747306 ␆2
+TD64 1.2 ? 2
+TD151 1.2 📋 "lotus" ? ␅
+TD3479824 ␆MnnMM
+TD58 1.2 📋 "lotus" ? MnnMM
+TD126 tried: LOTUS m n n m m
+TD136 1.3> ␅
+TD455678 ␆*
+TD71 1.3> *
+TD183098 1.3 ? ␅
+TD1280792 ␆1
+TD60 1.3 ? 1
+TD150 1.3 📋 "flush" ? ␅
+TD3087898 ␆nYYYY
+TD66 1.3 📋 "flush" ? nYYYY
+TD119 tried: FLUSH n Y Y Y Y
+TD130 1.4> ␅
+TD415624 ␆*
+TD58 1.4> *
+TD96586 1.4 ? ␅
+TD1583880 ␄
+TD155 <EOF>
+TD197 1.4> ␅
+TD1656052 ␆probe bps
+TD158 1.4> probe bps
+TD123371 1.4> ␅
+TD6676549 ␆tried blips nYnMM
+TD174 1.4> tried blips nYnMM
+TD290 tried: BLIPS n Y n m m
+TD456 1.5> ␅
+TD656179 ␆*
+TD92 1.5> *
+TD104694 1.5 📋 "plush" ? ␅
+TD2989368 ␆YYYYY
+TD74 1.5 📋 "plush" ? YYYYY
+TD170 tried: PLUSH Y Y Y Y Y
+TD459 2.1 📋 "plush" ? ␅
+TD7152115 ␆nYYnn
+TD165 2.1 📋 "plush" ? nYYnn
+TD294 tried: PLUSH n Y Y n n
+TD202 2.2> ␅
+TD503864 ␆*
+TD163 2.2> *
+TD101773 2.2 ? ␅
+TD936874 ␆
+TD58 2.2 ? 
+TD250 2.2 ? ␅
+TD615612 ␆1
+TD56 2.2 ? 1
+TD139 2.2 📋 "fluke" ? ␅
+TD3320421 ␆YYYnn
+TD365 2.2 📋 "fluke" ? YYYnn
+TD188 tried: FLUKE Y Y Y n n
+TD202 2.3> ␅
+TD382654 ␆*
+TD57 2.3> *
+TD93582 2.3 ? ␅
+TD4154546 ␆3
+TD73 2.3 ? 3
+TD184 2.3 📋 "fluid" ? ␅
+TD4368758 ␆YYYYY
+TD271 2.3 📋 "fluid" ? YYYYY
+TD145 tried: FLUID Y Y Y Y Y
+TD315 3.1 📋 "fluid" ? ␅
+TD8126427 ␆nnnnn
+TD69 3.1 📋 "fluid" ? nnnnn
+TD128 tried: FLUID n n n n n
+TD136 3.2> ␅
+TD448264 ␆*
+TD166 3.2> *
+TD117902 3.2 ? ␅
+TD1497316 ␆2
+TD61 3.2 ? 2
+TD151 3.2 📋 "onset" ? ␅
+TD3487952 ␆nnnYM
+TD83 3.2 📋 "onset" ? nnnYM
+TD204 tried: ONSET n n n Y m
+TD305 3.3> ␅
+TD479568 ␆*
+TD65 3.3> *
+TD113733 3.3 ? ␅
+TD12670141 ␆1
+TD68 3.3 ? 1
+TD142 3.3 📋 "water" ? ␅
+TD6535960 ␆nnMYn
+TD58 3.3 📋 "water" ? nnMYn
+TD114 tried: WATER n n m Y n
+TD140 3.4> ␅
+TD951872 ␆*
+TD90 3.4> *
+TD105123 3.4 ? ␅
+TD1918541 ␆1
+TD57 3.4 ? 1
+TD141 3.4 📋 "tepee" ? ␅
+TD3552603 ␆YYYYY
+TD161 3.4 📋 "tepee" ? YYYYY
+TD281 tried: TEPEE Y Y Y Y Y
+TD352 4.1 📋 "tepee" ? ␅
+TD7294634 ␆nnMnY
+TD58 4.1 📋 "tepee" ? nnMnY
+TD119 tried: TEPEE n n m n Y
+TD113 4.2> ␅
+TD512267 ␆*
+TD169 4.2> *
+TD105494 4.2 ? ␅
+TD1702856 ␆2
+TD167 4.2 ? 2
+TD347 4.2 📋 "parse" ? ␅
+TD3342527 ␆YnnYY
+TD55 4.2 📋 "parse" ? YnnYY
+TD118 tried: PARSE Y n n Y Y
+TD136 4.3> ␅
+TD383791 ␆*
+TD58 4.3> *
+TD96541 4.3 ? ␅
+TD2199327 ␆2
+TD76 4.3 ? 2
+TD152 4.3 📋 "pulse" ? ␅
+TD3999816 ␆YYYYY
+TD89 4.3 📋 "pulse" ? YYYYY
+TD191 tried: PULSE Y Y Y Y Y
+TD291 5.1 📋 "plush" ? ␅
+TD7823551 ␆Mnnnn
+TD60 5.1 📋 "plush" ? Mnnnn
+TD129 tried: PLUSH m n n n n
+TD150 5.2 📋 "fluid" ? ␅
+TD1136265 ␆nnnnn
+TD342 5.2 📋 "fluid" ? nnnnn
+TD322 tried: FLUID n n n n n
+TD275 5.3 📋 "tepee" ? ␅
+TD1838487 ␆YnMnY
+TD70 5.3 📋 "tepee" ? YnMnY
+TD167 tried: TEPEE Y n m n Y
+TD181 5.4 📋 "pulse" ? ␅
+TD2791546 ␆MnnnY
+TD71 5.4 📋 "pulse" ? MnnnY
+TD162 tried: PULSE m n n n Y
+TD182 5.5> ␅
+TD871656 ␆*
+TD79 5.5> *
+TD134554 5.5 📋 "trope" ? ␅
+TD2929908 ␆YYYYY
+TD128 5.5 📋 "trope" ? YYYYY
+TD239 tried: TROPE Y Y Y Y Y
+TD271 📋> ␅
+TD11463354 ␆Hurdle 1823
+TD108 📋> Hurdle 1823
+TD17 📋> ␅
+TD57 ␆
+TD10 📋> 
+TD9 📋> ␅
+TD18 ␆5/6
+TD8 📋> 5/6
+TD8 📋> ␅
+TD23 ␆⬜⬜🟨🟨⬜
+TD8 📋> ⬜⬜🟨🟨⬜
+TD9 📋> ␅
+TD20 ␆🟨⬜⬜🟨🟨
+TD8 📋> 🟨⬜⬜🟨🟨
+TD7 📋> ␅
+TD18 ␆⬜🟩🟩🟩🟩
+TD8 📋> ⬜🟩🟩🟩🟩
+TD8 📋> ␅
+TD16 ␆⬜🟩⬜🟨🟨
+TD7 📋> ⬜🟩⬜🟨🟨
+TD7 📋> ␅
+TD15 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD7 📋> ␅
+TD16 ␆3/6
+TD8 📋> 3/6
+TD8 📋> ␅
+TD18 ␆⬜🟩🟩⬜⬜
+TD7 📋> ⬜🟩🟩⬜⬜
+TD7 📋> ␅
+TD16 ␆🟩🟩🟩⬜⬜
+TD27 📋> 🟩🟩🟩⬜⬜
+TD38 📋> ␅
+TD17 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD7 📋> ␅
+TD17 ␆4/6
+TD7 📋> 4/6
+TD7 📋> ␅
+TD16 ␆⬜⬜⬜⬜⬜
+TD7 📋> ⬜⬜⬜⬜⬜
+TD7 📋> ␅
+TD15 ␆⬜⬜⬜🟩🟨
+TD7 📋> ⬜⬜⬜🟩🟨
+TD7 📋> ␅
+TD15 ␆⬜⬜🟨🟩⬜
+TD7 📋> ⬜⬜🟨🟩⬜
+TD7 📋> ␅
+TD15 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD7 📋> ␅
+TD15 ␆3/6
+TD7 📋> 3/6
+TD7 📋> ␅
+TD15 ␆⬜⬜🟨⬜🟩
+TD7 📋> ⬜⬜🟨⬜🟩
+TD7 📋> ␅
+TD16 ␆🟩⬜⬜🟩🟩
+TD7 📋> 🟩⬜⬜🟩🟩
+TD7 📋> ␅
+TD15 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD7 📋> ␅
+TD16 ␆Final 1/2
+TD8 📋> Final 1/2
+TD7 📋> ␅
+TD15 ␆🟩🟩🟩🟩🟩
+TD7 📋> 🟩🟩🟩🟩🟩
+TD7 📋> ␅
+TD206804 ␆score: 10,000
+TD61 📋> score: 10,000
+TD7 📋> ␅
+TD423861 ␄
+TD115 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "Hurdle 1823\n\n5/6\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\n\ud83d\udfe8\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\n\u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\u2b1c\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe8\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe9\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe9\n\ud83d\udfe9\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 1/2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 10,000"}
+TD416 result: "Hurdle 1823\n\n5/6\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\u2b1c\n\ud83d\udfe8\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe8\n\u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\u2b1c\ud83d\udfe9\u2b1c\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n4/6\n\u2b1c\u2b1c\u2b1c\u2b1c\u2b1c\n\u2b1c\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe8\n\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe9\u2b1c\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n3/6\n\u2b1c\u2b1c\ud83d\udfe8\u2b1c\ud83d\udfe9\n\ud83d\udfe9\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nFinal 1/2\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\nscore: 10,000"
+TD62 📆 2026-12-29 ? ␅
+TD415454 ␆
+TD81 📆 2026-12-29 ? 
