@@ -1,0 +1,166 @@
+T46139.520049135 now: 2026-12-30T18:52:08EST
+TD263 site: https://www.merriam-webster.com/games/quordle/#/
+TD38 wordlist: nwl2023.txt
+TD11 num_words: 4
+TD226  ...␅
+TD8704846 ␆
+TD99  ...
+TD984487 > ␅
+TD4188234 ␆
+TD127 > 
+TD174 > ␅
+TD2212294 ␆* -bot 10
+TD81 > * -bot 10
+TD113536 ? ␅
+TD1025450 ␆1
+TD89 ? 1
+TD175 questioning: immix
+TD299 Classic #1 _____? ␅
+TD4846432 ␆nMnnn
+TD73 Classic #1 _____? nMnnn
+TD335 attempt: 0 IMMIX n m n n n
+TD91 Classic #2 _____? ␅
+TD1887708 ␆nnnnn
+TD81 Classic #2 _____? nnnnn
+TD216 attempt: 1 IMMIX n n n n n
+TD151 Classic #3 _____? ␅
+TD1474699 ␆nMnnn
+TD101 Classic #3 _____? nMnnn
+TD227 attempt: 2 IMMIX n m n n n
+TD104 Classic #4 _____? ␅
+TD2488500 ␆Ynnnn
+TD60 Classic #4 _____? Ynnnn
+TD132 attempt: 3 IMMIX Y n n n n
+TD718705 > ␅
+TD661676 ␆*
+TD115 > *
+TD51664 ? ␅
+TD2151826 ␆2
+TD87 ? 2
+TD141 questioning: scare
+TD145 Classic #1 _____ ~M -IX M:1? ␅
+TD3671541 ␆nnMnM
+TD104 Classic #1 _____ ~M -IX M:1? nnMnM
+TD193 attempt: 0 SCARE n n m n m
+TD92 Classic #2 _____ -IMX? ␅
+TD1354026 ␆nnnnn
+TD89 Classic #2 _____ -IMX? nnnnn
+TD226 attempt: 1 SCARE n n n n n
+TD111 Classic #3 _____ ~M -IX M:1? ␅
+TD1654528 ␆nnMnn
+TD135 Classic #3 _____ ~M -IX M:1? nnMnn
+TD295 attempt: 2 SCARE n n m n n
+TD143 Classic #4 I____ -MX? ␅
+TD1800711 ␆nnnYn
+TD90 Classic #4 I____ -MX? nnnYn
+TD237 attempt: 3 SCARE n n n Y n
+TD869725 > ␅
+TD967012 ␆*
+TD69 > *
+TD3231 ? ␅
+TD5882160 ␆5
+TD169 ? 5
+TD371 questioning: hulky
+TD280 Classic #1 _____ ~AEM -CIRSX M:1? ␅
+TD3487759 ␆nnMnn
+TD94 Classic #1 _____ ~AEM -CIRSX M:1? nnMnn
+TD253 attempt: 0 HULKY n n m n n
+TD122 Classic #2 _____ -ACEIMRSX? ␅
+TD2915770 ␆YnnnY
+TD94 Classic #2 _____ -ACEIMRSX? YnnnY
+TD218 attempt: 1 HULKY Y n n n Y
+TD117 Classic #3 _____ ~AM -CEIRSX M:1? ␅
+TD1820008 ␆nnnnn
+TD75 Classic #3 _____ ~AM -CEIRSX M:1? nnnnn
+TD187 attempt: 2 HULKY n n n n n
+TD99 Classic #4 I__R_ -ACEMSX? ␅
+TD1232177 ␆nnnnn
+TD117 Classic #4 I__R_ -ACEMSX? nnnnn
+TD202 attempt: 3 HULKY n n n n n
+TD775000 > ␅
+TD938498 ␆*
+TD73 > *
+TD429 ? ␅
+TD1200174 ␆1
+TD73 ? 1
+TD135 questioning: intro
+TD142 Classic #1 _____ ~AELM -CHIKRSUXY M:1? ␅
+TD2728091 ␆nnnnn
+TD105 Classic #1 _____ ~AELM -CHIKRSUXY M:1? nnnnn
+TD234 attempt: 0 INTRO n n n n n
+TD120 Classic #2 H___Y -ACEIKLMRSUX? ␅
+TD1251367 ␆nnnnM
+TD75 Classic #2 H___Y -ACEIKLMRSUX? nnnnM
+TD198 attempt: 1 INTRO n n n n m
+TD110 Classic #3 _____ ~AM -CEHIKLRSUXY M:1? ␅
+TD1826249 ␆nMnnY
+TD87 Classic #3 _____ ~AM -CEHIKLRSUXY M:1? nMnnY
+TD249 attempt: 2 INTRO n m n n Y
+TD118 Classic #4 I__R_ -ACEHKLMSUXY? ␅
+TD1489731 ␆YYYYY
+TD94 Classic #4 I__R_ -ACEHKLMSUXY? YYYYY
+TD221 attempt: 3 INTRO Y Y Y Y Y
+TD674668 > ␅
+TD815531 ␆*
+TD104 > *
+TD387 questioning: mango
+TD138 Classic #1 _____ ~AELM -CHIKNORSTUXY M:1? ␅
+TD3722788 ␆YMnnn
+TD85 Classic #1 _____ ~AELM -CHIKNORSTUXY M:1? YMnnn
+TD215 attempt: 0 MANGO Y m n n n
+TD111 Classic #2 H___Y ~O -ACEIKLMNRSTUX? ␅
+TD1380935 ␆nnnnM
+TD77 Classic #2 H___Y ~O -ACEIKLMNRSTUX? nnnnM
+TD191 attempt: 1 MANGO n n n n m
+TD97 Classic #3 ____O ~AMN -CEHIKLRSTUXY M:1? ␅
+TD1444121 ␆YYYYY
+TD105 Classic #3 ____O ~AMN -CEHIKLRSTUXY M:1? YYYYY
+TD265 attempt: 2 MANGO Y Y Y Y Y
+TD447000 > ␅
+TD969635 ␆*
+TD92 > *
+TD394 questioning: medal
+TD162 Classic #1 M____ ~AEL -CGHIKNORSTUXY? ␅
+TD3367324 ␆YYYYY
+TD74 Classic #1 M____ ~AEL -CGHIKNORSTUXY? YYYYY
+TD175 attempt: 0 MEDAL Y Y Y Y Y
+TD110 Classic #2 H___Y ~O -ACEGIKLMNRSTUX? ␅
+TD1217801 ␆nnMnn
+TD75 Classic #2 H___Y ~O -ACEGIKLMNRSTUX? nnMnn
+TD180 attempt: 1 MEDAL n n m n n
+TD198280 > ␅
+TD1267435 ␆*
+TD84 > *
+TD431 ? ␅
+TD2022109 ␆1
+TD78 ? 1
+TD140 questioning: howdy
+TD144 Classic #2 H___Y ~DO -ACEGIKLMNRSTUX? ␅
+TD3097387 ␆YYYYY
+TD94 Classic #2 H___Y ~DO -ACEGIKLMNRSTUX? YYYYY
+TD238 attempt: 1 HOWDY Y Y Y Y Y
+TD98 📋> ␅
+TD970390 ␆*
+TD96 📋> *
+TD15 📋> ␅
+TD5040989 ␆🙂 Daily Quordle 1801
+TD125 📋> 🙂 Daily Quordle 1801
+TD13 📋> ␅
+TD53 ␆6️⃣7️⃣
+TD8 📋> 6️⃣7️⃣
+TD6 📋> ␅
+TD15 ␆5️⃣4️⃣
+TD5 📋> 5️⃣4️⃣
+TD4 📋> ␅
+TD13 ␆m-w.com/games/quordle/
+TD19 📋> m-w.com/games/quordle/
+TD8 📋> ␅
+TD120816 ␆
+TD56 📋> 
+TD9 📋> ␅
+TD189763 ␄
+TD127 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "*\n\ud83d\ude42 Daily Quordle 1801\n6\ufe0f\u20e37\ufe0f\u20e3\n5\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD1546 result: "*\n\ud83d\ude42 Daily Quordle 1801\n6\ufe0f\u20e37\ufe0f\u20e3\n5\ufe0f\u20e34\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD82 📆 2026-12-30 ? ␅
+TD258011 ␆
+TD104 📆 2026-12-30 ? 
