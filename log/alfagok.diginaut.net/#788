@@ -1,0 +1,95 @@
+T36476.681864232 now: 2026-12-30T15:12:47EST
+TD112 site: alfagok.diginaut.net
+TD706406 loaded 399397 words from opentaal-wordlist.txt 12e5fb5e3c73840b583b30016926d1f63a75e9bf1652a3a6634b2ba7c49ad7be (1455 words excluded) asof ff2632aeac831a11cc2cf6d867424054dc228910
+TD130  ...␅
+TD30 ␆
+TD4  ...
+TD96 [0 : 199620 : 399397] lijk? ␅
+TD627053 ␆
+TD110 [0 : 199620 : 399397] lijk? 
+TD216 [0 : 199620 : 399397] lijk? ␅
+TD184838 ␆
+TD100 [0 : 199620 : 399397] lijk? 
+TD208 [0 : 199620 : 399397] lijk? ␅
+TD138677 ␆
+TD80 [0 : 199620 : 399397] lijk? 
+TD109 [0 : 199620 : 399397] lijk? ␅
+TD16012849 ␆a
+TD125 [0 : 199620 : 399397] lijk? a
+TD506 progress: 1 199620 lijk
+TD136 [199621 : 299493 : 399397] schroot? ␅
+TD2452416 ␆a
+TD260 [199621 : 299493 : 399397] schroot? a
+TD314 progress: 1 299493 schroot
+TD143 [299494 : 349272 : 399397] vakantie? ␅
+TD2234636 ␆b
+TD278 [299494 : 349272 : 399397] vakantie? b
+TD288 progress: -1 349272 vakantie
+TD295 [299494 : 324075 : 349272] sub? ␅
+TD1662069 ␆a
+TD164 [299494 : 324075 : 349272] sub? a
+TD143 progress: 1 324075 sub
+TD157 [324076 : 336665 : 349272] toetsing? ␅
+TD1619018 ␆b
+TD74 [324076 : 336665 : 349272] toetsing? b
+TD81 progress: -1 336665 toetsing
+TD84 [324076 : 330258 : 336665] televisie? ␅
+TD1630713 ␆a
+TD160 [324076 : 330258 : 336665] televisie? a
+TD162 progress: 1 330258 televisie
+TD383 [330259 : 333461 : 336665] thesis? ␅
+TD1647616 ␆a
+TD135 [330259 : 333461 : 336665] thesis? a
+TD144 progress: 1 333461 thesis
+TD154 [333462 : 333867 : 336665] ti? ␅
+TD1482655 ␆a
+TD280 [333462 : 333867 : 336665] ti? a
+TD174 progress: 1 333867 ti
+TD482 [333868 : 335265 : 336665] tjingel? ␅
+TD1325823 ␆a
+TD134 [333868 : 335265 : 336665] tjingel? a
+TD138 progress: 1 335265 tjingel
+TD144 [335266 : 335911 : 336665] toekomst? ␅
+TD2751496 ␆b
+TD91 [335266 : 335911 : 336665] toekomst? b
+TD84 progress: -1 335911 toekomst
+TD92 [335266 : 335559 : 335911] toegang? ␅
+TD1582100 ␆b
+TD169 [335266 : 335559 : 335911] toegang? b
+TD140 progress: -1 335559 toegang
+TD79 [335266 : 335316 : 335559] to? ␅
+TD1465541 ␆a
+TD151 [335266 : 335316 : 335559] to? a
+TD154 progress: 1 335316 to
+TD150 [335317 : 335416 : 335559] toe? ␅
+TD1399236 ␆b
+TD147 [335317 : 335416 : 335559] toe? b
+TD125 progress: -1 335416 toe
+TD119 [335317 : 335363 : 335416] toch? ␅
+TD1996990 ␆it
+TD103 [335317 : 335363 : 335416] toch? it
+TD119 progress: 0 335363 toch
+TD30 [335317 : 335363 : 335416] <Done>.
+TD97 📋> ␅
+TD3634090 ␆🧩 Puzzel #788
+TD147 📋> 🧩 Puzzel #788
+TD14 📋> ␅
+TD63 ␆🤔 14 gokken
+TD7 📋> 🤔 14 gokken
+TD5 📋> ␅
+TD12 ␆⏱️ 24s
+TD5 📋> ⏱️ 24s
+TD4 📋> ␅
+TD120934 ␆🔗 alfagok.diginaut.net
+TD79 📋> 🔗 alfagok.diginaut.net
+TD10 📋> ␅
+TD122771 ␄
+TD127 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzel #788\n\ud83e\udd14 14 gokken\n\u23f1\ufe0f 24s\n\ud83d\udd17 alfagok.diginaut.net"}
+TD511 result: "\ud83e\udde9 Puzzel #788\n\ud83e\udd14 14 gokken\n\u23f1\ufe0f 24s\n\ud83d\udd17 alfagok.diginaut.net"
+TD17 result puzzle: 788
+TD8 result guesses: 14
+TD5 result time: 24s
+TD4 result link: alfagok.diginaut.net
+TD70 📆 2026-12-30 ? ␅
+TD135592 ␆
+TD119 📆 2026-12-30 ? 
