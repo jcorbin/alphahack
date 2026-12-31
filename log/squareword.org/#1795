@@ -1,0 +1,254 @@
+T883.1875937910227 now: 2026-12-31T11:21:38EST
+TD98 site: squareword.org
+TD21 wordlist: nwl2023.txt
+TD28  ...␅
+TD415304 ␆
+TD75  ...
+TD46 🧩  ? ␅
+TD5912388 ␆
+TD64 🧩  ? 
+TD103  ...␅
+TD639724 ␆
+TD66  ...
+TD48 🧩  ? ␅
+TD2522343 ␆#1795
+TD107 🧩  ? #1795
+TD222 puzzle_id: #1795
+TD198 > ␅
+TD453162 ␆
+TD76 > 
+TD273 > ␅
+TD1199781 ␆*
+TD85 > *
+TD292594 try? ␅
+TD1260510 ␆1
+TD75 try? 1
+TD334 questioning: ["aeons", "#5"]
+TD251 #1 <IndexError>  📋 "aeons" ? ␅
+TD5262430 ␆_____ ~ ANS
+TD61 #1 <IndexError>  📋 "aeons" ? _____ ~ ANS
+TD373 attempt 0 AEONS m n n m m
+TD72 #2 <IndexError>  📋 "aeons" ? ␅
+TD2343646 ␆___N_ ~ EON
+TD59 #2 <IndexError>  📋 "aeons" ? ___N_ ~ EON
+TD150 attempt 1 AEONS n m m Y n
+TD67 #3 <IndexError>  📋 "aeons" ? ␅
+TD2439874 ␆__O__ ~ E
+TD57 #3 <IndexError>  📋 "aeons" ? __O__ ~ E
+TD140 attempt 2 AEONS n m Y n n
+TD65 #4 <IndexError>  📋 "aeons" ? ␅
+TD3359980 ␆_____ ~ AE
+TD57 #4 <IndexError>  📋 "aeons" ? _____ ~ AE
+TD133 attempt 3 AEONS m m n n n
+TD63 #5 <IndexError>  📋 "aeons" ? ␅
+TD3480163 ␆_E___ ~ ES
+TD68 #5 <IndexError>  📋 "aeons" ? _E___ ~ ES
+TD227 attempt 4 AEONS n Y n n m
+TD221 ? ␅
+TD383355 ␆
+TD99 ? 
+TD112 question done
+TD235 > ␅
+TD1799632 ␆*
+TD69 > *
+TD967443 try? ␅
+TD688556 ␄
+TD74 <EOF>
+TD178 > ␅
+TD3103937 ␆* 4
+TD65 > * 4
+TD4805 try? ␅
+TD6267494 ␆6
+TD58 try? 6
+TD168 questioning: ["padre", "#4"]
+TD171 #1 _____ ~ANS -EO  📋 "padre" ? ␅
+TD5160236 ␆.
+TD106 #1 _____ ~ANS -EO  📋 "padre" ? .
+TD148 attempt 0 PADRE n m n n n
+TD47 #2 ___N_ ~EO -AS  📋 "padre" ? ␅
+TD3127896 ␆___NE ~ ON
+TD103 #2 ___N_ ~EO -AS  📋 "padre" ? ___NE ~ ON
+TD135 attempt 1 PADRE n n n n Y
+TD79 #3 __O__ ~E -ANS  📋 "padre" ? ␅
+TD3023589 ␆__O_E ~ E
+TD155 #3 __O__ ~E -ANS  📋 "padre" ? __O_E ~ E
+TD218 attempt 2 PADRE n n n n Y
+TD119 #4 _____ ~AE -NOS  📋 "padre" ? ␅
+TD3960116 ␆_AD__ ~ ER
+TD138 #4 _____ ~AE -NOS  📋 "padre" ? _AD__ ~ ER
+TD311 attempt 3 PADRE n Y Y m m
+TD170 #5 _E___ ~S -ANO  📋 "padre" ? ␅
+TD3207597 ␆_E___ ~ ESD
+TD59 #5 _E___ ~S -ANO  📋 "padre" ? _E___ ~ ESD
+TD140 attempt 4 PADRE n n m n m
+TD161 ? ␅
+TD255141 ␆
+TD54 ? 
+TD74 question done
+TD144 > ␅
+TD495778 ␆*
+TD56 > *
+TD805703 try? ␅
+TD2170482 ␆2
+TD52 try? 2
+TD157 questioning: ["seedy", "#5"]
+TD147 #1 _____ ~ANS -DEOPR  📋 "seedy" ? ␅
+TD5376112 ␆S____ ~ AN
+TD69 #1 _____ ~ANS -DEOPR  📋 "seedy" ? S____ ~ AN
+TD138 attempt 0 SEEDY Y n n n n
+TD79 #2 ___NE ~O -ADPRS  📋 "seedy" ? ␅
+TD4439850 ␆___NE ~ ON
+TD57 #2 ___NE ~O -ADPRS  📋 "seedy" ? ___NE ~ ON
+TD131 attempt 1 SEEDY n n n n n
+TD81 #3 __O_E -ADNPRS  📋 "seedy" ? ␅
+TD6096129 ␆__O_E ~ E
+TD57 #3 __O_E -ADNPRS  📋 "seedy" ? __O_E ~ E
+TD135 attempt 2 SEEDY n m m n n
+TD81 #4 _AD__ ~ER -NOPS  📋 "seedy" ? ␅
+TD2791772 ␆.
+TD55 #4 _AD__ ~ER -NOPS  📋 "seedy" ? .
+TD150 attempt 3 SEEDY n m m n n
+TD51 #5 _E___ ~DS -ANOPR  📋 "seedy" ? ␅
+TD671777 ␆/it
+TD55 #5 _E___ ~DS -ANOPR  📋 "seedy" ? /it
+TD136 attempt 4 SEEDY Y Y Y Y Y
+TD139 ? ␅
+TD159952 ␆
+TD52 ? 
+TD57 question done
+TD132 > ␅
+TD479891 ␆*
+TD61 > *
+TD693978 try? ␅
+TD5650070 ␆2
+TD55 try? 2
+TD156 questioning: ["stain", "#1"]
+TD168 #1 S____ ~AN -DEOPRY  📋 "stain" ? ␅
+TD6000366 ␆S_AI_ ~ N
+TD111 #1 S____ ~AN -DEOPRY  📋 "stain" ? S_AI_ ~ N
+TD216 attempt 0 STAIN Y n Y Y m
+TD166 #2 ___NE ~O -ADEPRSY  📋 "stain" ? ␅
+TD6336422 ␆___NE ~ ONT
+TD91 #2 ___NE ~O -ADEPRSY  📋 "stain" ? ___NE ~ ONT
+TD137 attempt 1 STAIN n m n n m
+TD76 #3 __O_E -ADNPRSY  📋 "stain" ? ␅
+TD3951489 ␆__O_E ~ E
+TD140 #3 __O_E -ADNPRSY  📋 "stain" ? __O_E ~ E
+TD274 attempt 2 STAIN n n n n n
+TD152 #4 _AD__ ~ER -DNOPSY  📋 "stain" ? ␅
+TD1903120 ␆.
+TD53 #4 _AD__ ~ER -DNOPSY  📋 "stain" ? .
+TD144 attempt 3 STAIN n n n n n
+TD125 ? ␅
+TD375740 ␆
+TD89 ? 
+TD107 question done
+TD311 > ␅
+TD951864 ␆* 2
+TD113 > * 2
+TD257211 questioning: ["tonne", "#2"]
+TD270 #1 S_AI_ ~N -DEOPRTY  📋 "tonne" ? ␅
+TD5414421 ␆.
+TD54 #1 S_AI_ ~N -DEOPRTY  📋 "tonne" ? .
+TD134 attempt 0 TONNE n n m m n
+TD48 #2 ___NE ~OT -ADEIPRSY  📋 "tonne" ? ␅
+TD728759 ␆/it
+TD59 #2 ___NE ~OT -ADEIPRSY  📋 "tonne" ? /it
+TD140 attempt 1 TONNE Y Y Y Y Y
+TD65 #3 __O_E -ADINPRSTY  📋 "tonne" ? ␅
+TD3110944 ␆__O_E ~ E
+TD54 #3 __O_E -ADINPRSTY  📋 "tonne" ? __O_E ~ E
+TD126 attempt 2 TONNE n n n n Y
+TD86 #4 _AD__ ~ER -ADINOPSTY  📋 "tonne" ? ␅
+TD1383925 ␆.
+TD54 #4 _AD__ ~ER -ADINOPSTY  📋 "tonne" ? .
+TD139 attempt 3 TONNE n n n n m
+TD134 ? ␅
+TD175878 ␆
+TD125 ? 
+TD109 question done
+TD158 > ␅
+TD1399802 ␆* 4
+TD103 > * 4
+TD445933 questioning: ["wader", "#4"]
+TD197 #1 S_AI_ ~N -DEOPRTY  📋 "wader" ? ␅
+TD5913879 ␆.
+TD78 #1 S_AI_ ~N -DEOPRTY  📋 "wader" ? .
+TD236 attempt 0 WADER n n n n n
+TD92 #3 __O_E -ADINOPRSTY  📋 "wader" ? ␅
+TD4352275 ␆__O_E ~ E
+TD147 #3 __O_E -ADINOPRSTY  📋 "wader" ? __O_E ~ E
+TD301 attempt 2 WADER n n n m n
+TD173 #4 _AD__ ~ER -ADINOPSTY  📋 "wader" ? ␅
+TD718997 ␆/it
+TD55 #4 _AD__ ~ER -ADINOPSTY  📋 "wader" ? /it
+TD156 attempt 3 WADER Y Y Y Y Y
+TD157 ? ␅
+TD175828 ␆
+TD127 ? 
+TD113 question done
+TD155 > ␅
+TD775420 ␆* 3
+TD55 > * 3
+TD450414 questioning: ["evoke", "#3"]
+TD189 #1 S_AI_ ~N -ADEOPRTWY  📋 "evoke" ? ␅
+TD4942071 ␆.
+TD114 #1 S_AI_ ~N -ADEOPRTWY  📋 "evoke" ? .
+TD216 attempt 0 EVOKE n n n n n
+TD56 #3 __O_E -ADINOPRSTWY  📋 "evoke" ? ␅
+TD655253 ␆/it
+TD52 #3 __O_E -ADINOPRSTWY  📋 "evoke" ? /it
+TD129 attempt 2 EVOKE Y Y Y Y Y
+TD120 ? ␅
+TD271697 ␆
+TD63 ? 
+TD73 question done
+TD353 > ␅
+TD687852 ␆*
+TD133 > *
+TD1003096 questioning: ["snail", "#1"]
+TD245 #1 S_AI_ ~N -ADEKOPRTVWY  📋 "snail" ? ␅
+TD2580611 ␆/it
+TD72 #1 S_AI_ ~N -ADEKOPRTVWY  📋 "snail" ? /it
+TD189 attempt 0 SNAIL Y Y Y Y Y
+TD261 ? ␅
+TD303581 ␆
+TD84 ? 
+TD101 question done
+TD28456 📋> ␅
+TD6429354 ␆squareword.org 1795: 8 guesses
+TD65 📋> squareword.org 1795: 8 guesses
+TD6 📋> ␅
+TD40 ␆
+TD3 📋> 
+TD2 📋> ␅
+TD9 ␆🟩🟨🟩🟩🟨
+TD2 📋> 🟩🟨🟩🟩🟨
+TD1 📋> ␅
+TD8 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD5 ␆🟨🟨🟩🟨🟩
+TD1 📋> 🟨🟨🟩🟨🟩
+TD1 📋> ␅
+TD7 ␆🟨🟩🟩🟨🟨
+TD1 📋> 🟨🟩🟩🟨🟨
+TD1 📋> ␅
+TD6 ␆🟩🟩🟩🟩🟩
+TD1 📋> 🟩🟩🟩🟩🟩
+TD1 📋> ␅
+TD4 ␆
+TD1 📋> 
+TD1 📋> ␅
+TD8 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD2 📋> ␅
+TD67736 ␆#squareword #squareword1795
+TD56 📋> #squareword #squareword1795
+TD6 📋> ␅
+TD186174 ␄
+TD98 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1795: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1795"}
+TD391 result: "squareword.org 1795: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1795"
+TD57 📆 2026-12-31 ? ␅
+TD336528 ␆
+TD70 📆 2026-12-31 ? 
