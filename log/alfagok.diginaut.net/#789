@@ -1,0 +1,96 @@
+T1564.6862928080081 now: 2026-12-31T11:03:02EST
+TD85 site: alfagok.diginaut.net
+TD375522 loaded 399394 words from opentaal-wordlist.txt 12e5fb5e3c73840b583b30016926d1f63a75e9bf1652a3a6634b2ba7c49ad7be (1458 words excluded) asof 054571fa49ee0f1b7f8f8fb051aee26137696270
+TD107  ...␅
+TD503428 ␆
+TD59  ...
+TD118 [0 : 199620 : 399394] lijk? ␅
+TD5879169 ␆
+TD57 [0 : 199620 : 399394] lijk? 
+TD76 [0 : 199620 : 399394] lijk? ␅
+TD2055728 ␆a
+TD86 [0 : 199620 : 399394] lijk? a
+TD213 progress: 1 199620 lijk
+TD59 [199621 : 299493 : 399394] schroot? ␅
+TD1543460 ␆a
+TD61 [199621 : 299493 : 399394] schroot? a
+TD68 progress: 1 299493 schroot
+TD66 [299494 : 349269 : 399394] vakantie? ␅
+TD1983976 ␆a
+TD94 [299494 : 349269 : 399394] vakantie? a
+TD71 progress: 1 349269 vakantie
+TD71 [349270 : 373999 : 399394] vrij? ␅
+TD1791343 ␆b
+TD64 [349270 : 373999 : 399394] vrij? b
+TD68 progress: -1 373999 vrij
+TD66 [349270 : 352829 : 373999] ver? ␅
+TD1657076 ␆a
+TD163 [349270 : 352829 : 373999] ver? a
+TD151 progress: 1 352829 ver
+TD286 [352830 : 363414 : 373999] verzout? ␅
+TD1701824 ␆a
+TD82 [352830 : 363414 : 373999] verzout? a
+TD88 progress: 1 363414 verzout
+TD85 [363415 : 368421 : 373999] voetbal? ␅
+TD1983886 ␆b
+TD107 [363415 : 368421 : 373999] voetbal? b
+TD136 progress: -1 368421 voetbal
+TD154 [363415 : 365348 : 368421] vis? ␅
+TD2183057 ␆a
+TD68 [363415 : 365348 : 368421] vis? a
+TD69 progress: 1 365348 vis
+TD72 [365349 : 366700 : 368421] vlieg? ␅
+TD1951643 ␆b
+TD64 [365349 : 366700 : 368421] vlieg? b
+TD69 progress: -1 366700 vlieg
+TD183 [365349 : 366024 : 366700] vivat? ␅
+TD1735801 ␆b
+TD65 [365349 : 366024 : 366700] vivat? b
+TD73 progress: -1 366024 vivat
+TD69 [365349 : 365680 : 366024] visserij? ␅
+TD1648209 ␆b
+TD141 [365349 : 365680 : 366024] visserij? b
+TD202 progress: -1 365680 visserij
+TD284 [365349 : 365512 : 365680] visite? ␅
+TD1750621 ␆b
+TD101 [365349 : 365512 : 365680] visite? b
+TD138 progress: -1 365512 visite
+TD157 [365349 : 365429 : 365512] visee? ␅
+TD2047804 ␆!
+TD116 [365349 : 365429 : 365512] visee? !
+TD211 [365349 : 365429 : 365511] viseer? ␅
+TD2479165 ␆a
+TD105 [365349 : 365429 : 365511] viseer? a
+TD106 progress: 1 365429 viseer
+TD244 [365430 : 365467 : 365511] vishaak? ␅
+TD2167375 ␆a
+TD62 [365430 : 365467 : 365511] vishaak? a
+TD68 progress: 1 365467 vishaak
+TD111 [365468 : 365480 : 365511] visie? ␅
+TD2160892 ␆it
+TD164 [365468 : 365480 : 365511] visie? it
+TD172 progress: 0 365480 visie
+TD41 [365468 : 365480 : 365511] <Done>.
+TD178 📋> ␅
+TD5550175 ␆🧩 Puzzel #789
+TD62 📋> 🧩 Puzzel #789
+TD11 📋> ␅
+TD28 ␆🤔 15 gokken
+TD3 📋> 🤔 15 gokken
+TD3 📋> ␅
+TD8 ␆⏱️ 29s
+TD3 📋> ⏱️ 29s
+TD2 📋> ␅
+TD64864 ␆🔗 alfagok.diginaut.net
+TD134 📋> 🔗 alfagok.diginaut.net
+TD16 📋> ␅
+TD223435 ␄
+TD120 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83e\udde9 Puzzel #789\n\ud83e\udd14 15 gokken\n\u23f1\ufe0f 29s\n\ud83d\udd17 alfagok.diginaut.net"}
+TD372 result: "\ud83e\udde9 Puzzel #789\n\ud83e\udd14 15 gokken\n\u23f1\ufe0f 29s\n\ud83d\udd17 alfagok.diginaut.net"
+TD13 result puzzle: 789
+TD4 result guesses: 15
+TD3 result time: 29s
+TD2 result link: alfagok.diginaut.net
+TD60 📆 2026-12-31 ? ␅
+TD408167 ␆
+TD129 📆 2026-12-31 ? 
