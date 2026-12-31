@@ -1,0 +1,160 @@
+T395.76637224599835 now: 2026-12-31T11:13:31EST
+TD142 site: https://www.merriam-webster.com/games/quordle/#/
+TD17 wordlist: nwl2023.txt
+TD4 num_words: 4
+TD110  ...␅
+TD502181 ␆
+TD67  ...
+TD430997 > ␅
+TD9152815 ␆*
+TD80 > *
+TD37969 ? ␅
+TD746506 ␆1
+TD89 ? 1
+TD219 questioning: cares
+TD160 Classic #1 _____? ␅
+TD3342787 ␆nnMnn
+TD53 Classic #1 _____? nnMnn
+TD218 attempt: 0 CARES n n m n n
+TD62 Classic #2 _____? ␅
+TD1727696 ␆MnYMn
+TD55 Classic #2 _____? MnYMn
+TD116 attempt: 1 CARES m n Y m n
+TD49 Classic #3 _____? ␅
+TD1247696 ␆nnYnn
+TD59 Classic #3 _____? nnYnn
+TD117 attempt: 2 CARES n n Y n n
+TD52 Classic #4 _____? ␅
+TD1047750 ␆nYnnn
+TD64 Classic #4 _____? nYnnn
+TD133 attempt: 3 CARES n Y n n n
+TD356905 > ␅
+TD923065 ␆*
+TD65 > *
+TD2006 ? ␅
+TD8613546 ␆2
+TD58 ? 2
+TD103 questioning: lapin
+TD99 Classic #1 _____ ~R -ACES? ␅
+TD3391812 ␆nnnnn
+TD99 Classic #1 _____ ~R -ACES? nnnnn
+TD280 attempt: 0 LAPIN n n n n n
+TD125 Classic #2 __R__ ~CE -AS? ␅
+TD1223395 ␆nnnnn
+TD53 Classic #2 __R__ ~CE -AS? nnnnn
+TD112 attempt: 1 LAPIN n n n n n
+TD59 Classic #3 __R__ -ACES? ␅
+TD2367720 ␆nnnnn
+TD56 Classic #3 __R__ -ACES? nnnnn
+TD115 attempt: 2 LAPIN n n n n n
+TD58 Classic #4 _A___ -CERS? ␅
+TD1224032 ␆nYnnM
+TD113 Classic #4 _A___ -CERS? nYnnM
+TD199 attempt: 3 LAPIN n Y n n m
+TD375943 > ␅
+TD775728 ␆*
+TD95 > *
+TD584 ? ␅
+TD6510991 ␆4
+TD53 ? 4
+TD96 questioning: tumor
+TD102 Classic #1 _____ ~R -ACEILNPS? ␅
+TD3335724 ␆nnnMM
+TD61 Classic #1 _____ ~R -ACEILNPS? nnnMM
+TD122 attempt: 0 TUMOR n n n m m
+TD61 Classic #2 __R__ ~CE -AILNPS? ␅
+TD1399943 ␆nnMnM
+TD59 Classic #2 __R__ ~CE -AILNPS? nnMnM
+TD120 attempt: 1 TUMOR n n m n m
+TD58 Classic #3 __R__ -ACEILNPS? ␅
+TD1263478 ␆nnMnM
+TD55 Classic #3 __R__ -ACEILNPS? nnMnM
+TD119 attempt: 2 TUMOR n n m n m
+TD57 Classic #4 _A___ ~N -CEILPRS? ␅
+TD1656260 ␆YMnnn
+TD96 Classic #4 _A___ ~N -CEILPRS? YMnnn
+TD185 attempt: 3 TUMOR Y m n n n
+TD401391 > ␅
+TD677855 ␆*
+TD55 > *
+TD210 questioning: myrrh
+TD72 Classic #1 _____ ~OR -ACEILMNPSTU? ␅
+TD6271686 ␆nnnYn
+TD63 Classic #1 _____ ~OR -ACEILMNPSTU? nnnYn
+TD116 attempt: 0 MYRRH n n n Y n
+TD64 Classic #2 __R__ ~CEM -AILNOPSTU? ␅
+TD2479673 ␆YMYnn
+TD59 Classic #2 __R__ ~CEM -AILNOPSTU? YMYnn
+TD119 attempt: 1 MYRRH Y m Y n n
+TD62 Classic #3 __R__ ~M -ACEILNOPSTU? ␅
+TD2679711 ␆YYYYY
+TD61 Classic #3 __R__ ~M -ACEILNOPSTU? YYYYY
+TD107 attempt: 2 MYRRH Y Y Y Y Y
+TD57 Classic #4 TA___ ~NU -CEILMOPRS? ␅
+TD1199914 ␆nnnnn
+TD65 Classic #4 TA___ ~NU -CEILMOPRS? nnnnn
+TD146 attempt: 3 MYRRH n n n n n
+TD291053 > ␅
+TD1636979 ␆*
+TD104 > *
+TD369 questioning: mercy
+TD136 Classic #1 ___R_ ~O -ACEHILMNPSTUY? ␅
+TD3207003 ␆nnMnn
+TD61 Classic #1 ___R_ ~O -ACEHILMNPSTUY? nnMnn
+TD115 attempt: 0 MERCY n n m n n
+TD59 Classic #2 M_R__ ~CEY -AHILNOPSTU? ␅
+TD1863841 ␆YYYY
+TD92 Classic #2 M_R__ ~CEY -AHILNOPSTU? YYYY
+TD158 Classic #2 M_R__ ~CEY -AHILNOPSTU? ␅
+TD2119735 ␆YYYYY
+TD56 Classic #2 M_R__ ~CEY -AHILNOPSTU? YYYYY
+TD119 attempt: 1 MERCY Y Y Y Y Y
+TD67 Classic #4 TA___ ~NU -CEHILMOPRSY? ␅
+TD1895737 ␆nnnnn
+TD55 Classic #4 TA___ ~NU -CEHILMOPRSY? nnnnn
+TD112 attempt: 3 MERCY n n n n n
+TD177901 > ␅
+TD1774033 ␆*
+TD97 > *
+TD347 questioning: taunt
+TD103 Classic #1 ___R_ ~O -ACEHILMNPSTUY? ␅
+TD3895363 ␆nnnnn
+TD57 Classic #1 ___R_ ~O -ACEHILMNPSTUY? nnnnn
+TD144 attempt: 0 TAUNT n n n n n
+TD69 Classic #4 TA___ ~NU -CEHILMOPRSY? ␅
+TD1311742 ␆YYYYY
+TD55 Classic #4 TA___ ~NU -CEHILMOPRSY? YYYYY
+TD112 attempt: 3 TAUNT Y Y Y Y Y
+TD90570 > ␅
+TD949195 ␆*
+TD52 > *
+TD259 ? ␅
+TD2183643 ␆1
+TD55 ? 1
+TD98 questioning: fjord
+TD95 Classic #1 ___R_ ~O -ACEHILMNPSTUY? ␅
+TD3935861 ␆YYYYY
+TD56 Classic #1 ___R_ ~O -ACEHILMNPSTUY? YYYYY
+TD118 attempt: 0 FJORD Y Y Y Y Y
+TD53 📋> ␅
+TD9561581 ␆🙂 Daily Quordle 1802
+TD170 📋> 🙂 Daily Quordle 1802
+TD10 📋> ␅
+TD80 ␆7️⃣5️⃣
+TD5 📋> 7️⃣5️⃣
+TD4 📋> ␅
+TD7 ␆4️⃣6️⃣
+TD3 📋> 4️⃣6️⃣
+TD2 📋> ␅
+TD6 ␆m-w.com/games/quordle/
+TD2 📋> m-w.com/games/quordle/
+TD2 📋> ␅
+TD125958 ␆
+TD110 📋> 
+TD17 📋> ␅
+TD167923 ␄
+TD128 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1802\n7\ufe0f\u20e35\ufe0f\u20e3\n4\ufe0f\u20e36\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD813 result: "\ud83d\ude42 Daily Quordle 1802\n7\ufe0f\u20e35\ufe0f\u20e3\n4\ufe0f\u20e36\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD62 📆 2026-12-31 ? ␅
+TD511371 ␆
+TD126 📆 2026-12-31 ? 
