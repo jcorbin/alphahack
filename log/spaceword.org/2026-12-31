@@ -1947,3 +1947,41 @@ TD655 result: "\u2728 Spaceword.org Daily 2026-12-31 \u2728\n\n\ud83c\udfc6 Scor
 TD23996 [prior:2172]> ␅
 TD3303048 ␆/store
 TD56 [prior:2172]> /store
+T41402.448452338984 now: 2027-01-01T10:52:07EST
+TD340 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? ␅
+TD2150008 ␆fin
+TD54 [f]inalize, [a]rchive, [r]emove, or [c]ontinue? fin
+TD107 📋> ␅
+TD5312116 ␆✨ Spaceword.org Daily 2026-12-31 ✨
+TD64 📋> ✨ Spaceword.org Daily 2026-12-31 ✨
+TD12 📋> ␅
+TD20 ␆
+TD2 📋> 
+TD2 📋> ␅
+TD5 ␆🏆 Score: 2172
+TD2 📋> 🏆 Score: 2172
+TD1 📋> ␅
+TD4 ␆🏅 Final Rank: 60/259 🎉
+TD1 📋> 🏅 Final Rank: 60/259 🎉
+TD1 📋> ␅
+TD4 ␆🧩 Tiles: 21/21 ✅
+TD1 📋> 🧩 Tiles: 21/21 ✅
+TD1 📋> ␅
+TD4 ␆📏 Space Bonus: +72
+TD1 📋> 📏 Space Bonus: +72
+TD1 📋> ␅
+TD4 ␆
+TD1 📋> 
+TD1 📋> ␅
+TD4 ␆
+TD1 📋> 
+TD1 📋> ␅
+TD5 ␆Play at https://spaceword.org
+TD1 📋> Play at https://spaceword.org
+TD2 📋> ␅
+TD144198 ␆#spaceword
+TD159 📋> #spaceword
+TD13 📋> ␅
+TD343379 ␄
+TD156 pasted: {"subject": "final share result", "method": "read:must:stdin", "content": "\u2728 Spaceword.org Daily 2026-12-31 \u2728\n\n\ud83c\udfc6 Score: 2172\n\ud83c\udfc5 Final Rank: 60/259 \ud83c\udf89\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +72\n\n\nPlay at https://spaceword.org\n#spaceword"}
+TD158 result: "\u2728 Spaceword.org Daily 2026-12-31 \u2728\n\n\ud83c\udfc6 Score: 2172\n\ud83c\udfc5 Final Rank: 60/259 \ud83c\udf89\n\ud83e\udde9 Tiles: 21/21 \u2705\n\ud83d\udccf Space Bonus: +72\n\n\nPlay at https://spaceword.org\n#spaceword"
