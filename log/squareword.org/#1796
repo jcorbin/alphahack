@@ -1,0 +1,255 @@
+T414.173357104999 now: 2027-01-01T11:19:45EST
+TD101 site: squareword.org
+TD20 wordlist: nwl2023.txt
+TD25  ...␅
+TD374805 ␆
+TD64  ...
+TD44 🧩  ? ␅
+TD7340564 ␆#1796
+TD67 🧩  ? #1796
+TD176 puzzle_id: #1796
+TD174 > ␅
+TD534322 ␆*
+TD67 > *
+TD247862 try? ␅
+TD721256 ␆1
+TD83 try? 1
+TD289 questioning: ["saner", "#5"]
+TD338 #1 <IndexError>  📋 "saner" ? ␅
+TD4044869 ␆S____ ~ AR
+TD55 #1 <IndexError>  📋 "saner" ? S____ ~ AR
+TD322 attempt 0 SANER Y m n n m
+TD62 #2 <IndexError>  📋 "saner" ? ␅
+TD1850529 ␆_____ ~ ER
+TD57 #2 <IndexError>  📋 "saner" ? _____ ~ ER
+TD167 attempt 1 SANER n n n m m
+TD117 #3 <IndexError>  📋 "saner" ? ␅
+TD1817702 ␆___ER ~ R
+TD107 #3 <IndexError>  📋 "saner" ? ___ER ~ R
+TD355 attempt 2 SANER n n n Y Y
+TD172 #4 <IndexError>  📋 "saner" ? ␅
+TD4824575 ␆_____ ~ NE
+TD106 #4 <IndexError>  📋 "saner" ? _____ ~ NE
+TD282 attempt 3 SANER n n m m n
+TD136 #5 <IndexError>  📋 "saner" ? ␅
+TD2149027 ␆_____ ~ SE
+TD80 #5 <IndexError>  📋 "saner" ? _____ ~ SE
+TD248 attempt 4 SANER m n n m n
+TD339 ? ␅
+TD271937 ␆
+TD112 ? 
+TD180 question done
+TD476 > ␅
+TD2519958 ␆*
+TD54 > *
+TD648669 try? ␅
+TD1155007 ␄
+TD159 <EOF>
+TD445 > ␅
+TD2181853 ␆* 5
+TD92 > * 5
+TD3942 try? ␅
+TD1877054 ␆1
+TD60 try? 1
+TD181 questioning: ["felts", "#5"]
+TD161 #1 S____ ~AR -EN  📋 "felts" ? ␅
+TD6270765 ␆S____ ~ ART
+TD199 #1 S____ ~AR -EN  📋 "felts" ? S____ ~ ART
+TD265 attempt 0 FELTS n n n m n
+TD113 #2 _____ ~ER -ANS  📋 "felts" ? ␅
+TD1476962 ␆.
+TD48 #2 _____ ~ER -ANS  📋 "felts" ? .
+TD131 attempt 1 FELTS n m n n n
+TD44 #3 ___ER -ANS  📋 "felts" ? ␅
+TD3409719 ␆___ER ~ R
+TD128 #3 ___ER -ANS  📋 "felts" ? ___ER ~ R
+TD292 attempt 2 FELTS n n n n n
+TD255 #4 _____ ~EN -ARS  📋 "felts" ? ␅
+TD2849202 ␆_____ ~ NET
+TD84 #4 _____ ~EN -ARS  📋 "felts" ? _____ ~ NET
+TD211 attempt 3 FELTS n m n m n
+TD137 #5 _____ ~ES -ANR  📋 "felts" ? ␅
+TD1351587 ␆_ELTS
+TD70 #5 _____ ~ES -ANR  📋 "felts" ? _ELTS
+TD160 attempt 4 FELTS n Y Y Y Y
+TD222 ? ␅
+TD260298 ␆
+TD113 ? 
+TD159 question done
+TD354 > ␅
+TD591492 ␆*
+TD79 > *
+TD709445 try? ␅
+TD2732143 ␄
+TD114 <EOF>
+TD225 > ␅
+TD883116 ␆* 2
+TD92 > * 2
+TD1527 try? ␅
+TD2180949 ␆2
+TD81 try? 2
+TD299 questioning: ["chore", "#2"]
+TD372 #1 S____ ~ART -EFLNS  📋 "chore" ? ␅
+TD2991990 ␆.
+TD84 #1 S____ ~ART -EFLNS  📋 "chore" ? .
+TD210 attempt 0 CHORE n n n m n
+TD68 #2 _____ ~ER -AFLNST  📋 "chore" ? ␅
+TD2560051 ␆C____ ~ ERO
+TD56 #2 _____ ~ER -AFLNST  📋 "chore" ? C____ ~ ERO
+TD135 attempt 1 CHORE Y n m m m
+TD84 #3 ___ER -AEFLNST  📋 "chore" ? ␅
+TD4027064 ␆___ER ~ RO
+TD107 #3 ___ER -AEFLNST  📋 "chore" ? ___ER ~ RO
+TD287 attempt 2 CHORE n n m m n
+TD274 #4 _____ ~ENT -AFLRS  📋 "chore" ? ␅
+TD2287224 ␆.
+TD88 #4 _____ ~ENT -AFLRS  📋 "chore" ? .
+TD272 attempt 3 CHORE n n n n m
+TD91 #5 _ELTS -AFNR  📋 "chore" ? ␅
+TD1151399 ␆.
+TD102 #5 _ELTS -AFNR  📋 "chore" ? .
+TD371 attempt 4 CHORE n n n n n
+TD397 ? ␅
+TD198291 ␆
+TD64 ? 
+TD58 question done
+TD141 > ␅
+TD478585 ␆*
+TD105 > *
+TD468364 questioning: ["credo", "#2"]
+TD172 #1 S____ ~ART -CEFHLNOS  📋 "credo" ? ␅
+TD3548253 ␆.
+TD129 #1 S____ ~ART -CEFHLNOS  📋 "credo" ? .
+TD327 attempt 0 CREDO n m n n n
+TD194 #2 C____ ~EOR -AFHLNST  📋 "credo" ? ␅
+TD580999 ␆/it
+TD87 #2 C____ ~EOR -AFHLNST  📋 "credo" ? /it
+TD213 attempt 1 CREDO Y Y Y Y Y
+TD68 #3 ___ER ~O -ACEFHLNST  📋 "credo" ? ␅
+TD2657991 ␆___ER ~ RO
+TD55 #3 ___ER ~O -ACEFHLNST  📋 "credo" ? ___ER ~ RO
+TD135 attempt 2 CREDO n m n n m
+TD86 #4 _____ ~ENT -ACFHLORS  📋 "credo" ? ␅
+TD9477317 ␆__E__ ~ NT
+TD53 #4 _____ ~ENT -ACFHLORS  📋 "credo" ? __E__ ~ NT
+TD125 attempt 3 CREDO n n Y n n
+TD71 #5 _ELTS -ACEFHNOR  📋 "credo" ? ␅
+TD1280863 ␆.
+TD111 #5 _ELTS -ACEFHNOR  📋 "credo" ? .
+TD290 attempt 4 CREDO n n n n n
+TD344 ? ␅
+TD219211 ␆
+TD67 ? 
+TD70 question done
+TD183 > ␅
+TD5857820 ␆*
+TD108 > *
+TD2027842 try? ␅
+TD2504954 ␆1
+TD180 try? 1
+TD471 questioning: ["inept", "#4"]
+TD340 #1 S____ ~ART -CDEFHLNOS  📋 "inept" ? ␅
+TD5448861 ␆S___T ~ ARP
+TD125 #1 S____ ~ART -CDEFHLNOS  📋 "inept" ? S___T ~ ARP
+TD309 attempt 0 INEPT n n n m Y
+TD184 #3 ___ER ~O -ACDEFHLNST  📋 "inept" ? ␅
+TD3243873 ␆___ER ~ RO
+TD113 #3 ___ER ~O -ACDEFHLNST  📋 "inept" ? ___ER ~ RO
+TD284 attempt 2 INEPT n n n n n
+TD281 #4 __E__ ~NT -ACDFHLORS  📋 "inept" ? ␅
+TD765647 ␆/it
+TD175 #4 __E__ ~NT -ACDFHLORS  📋 "inept" ? /it
+TD423 attempt 3 INEPT Y Y Y Y Y
+TD104 #5 _ELTS -ACDEFHNOR  📋 "inept" ? ␅
+TD2276230 ␆_ELTS ~ P
+TD51 #5 _ELTS -ACDEFHNOR  📋 "inept" ? _ELTS ~ P
+TD128 attempt 4 INEPT n n n m n
+TD174 ? ␅
+TD280340 ␆
+TD54 ? 
+TD62 question done
+TD183 > ␅
+TD459263 ␆*
+TD50 > *
+TD1659663 questioning: ["sprat", "#1"]
+TD189 #1 S___T ~APR -CDEFHILNOS  📋 "sprat" ? ␅
+TD2582424 ␆/it
+TD116 #1 S___T ~APR -CDEFHILNOS  📋 "sprat" ? /it
+TD316 attempt 0 SPRAT Y Y Y Y Y
+TD130 #3 ___ER ~O -ACDEFHILNPST  📋 "sprat" ? ␅
+TD2945677 ␆___ER ~ RO
+TD52 #3 ___ER ~O -ACDEFHILNPST  📋 "sprat" ? ___ER ~ RO
+TD133 attempt 2 SPRAT n n m n n
+TD72 #5 _ELTS ~P -ACDEFHINORT  📋 "sprat" ? ␅
+TD1132802 ␆.
+TD58 #5 _ELTS ~P -ACDEFHINORT  📋 "sprat" ? .
+TD136 attempt 4 SPRAT n m n n n
+TD124 ? ␅
+TD183924 ␆
+TD57 ? 
+TD67 question done
+TD139 > ␅
+TD399912 ␆*
+TD80 > *
+TD1272436 questioning: ["rover", "#3"]
+TD182 #3 ___ER ~O -ACDEFHILNPST  📋 "rover" ? ␅
+TD3322153 ␆/it
+TD54 #3 ___ER ~O -ACDEFHILNPST  📋 "rover" ? /it
+TD127 attempt 2 ROVER Y Y Y Y Y
+TD50 #5 _ELTS ~P -ACDEFHINORST  📋 "rover" ? ␅
+TD692753 ␆.
+TD77 #5 _ELTS ~P -ACDEFHINORST  📋 "rover" ? .
+TD296 attempt 4 ROVER n n n n n
+TD166 ? ␅
+TD174647 ␆
+TD85 ? 
+TD110 question done
+TD322 > ␅
+TD417248 ␆*
+TD85 > *
+TD945703 questioning: ["pelts", "#5"]
+TD186 #5 _ELTS ~P -ACDEFHINORSTV  📋 "pelts" ? ␅
+TD1639796 ␆/it
+TD120 #5 _ELTS ~P -ACDEFHINORSTV  📋 "pelts" ? /it
+TD291 attempt 4 PELTS Y Y Y Y Y
+TD304 ? ␅
+TD292916 ␆
+TD76 ? 
+TD91 question done
+TD17859 📋> ␅
+TD13559913 ␆squareword.org 1796: 8 guesses
+TD108 📋> squareword.org 1796: 8 guesses
+TD15 📋> ␅
+TD56 ␆
+TD7 📋> 
+TD6 📋> ␅
+TD21 ␆🟩🟨🟨🟨🟩
+TD6 📋> 🟩🟨🟨🟨🟩
+TD5 📋> ␅
+TD14 ␆🟩🟩🟩🟩🟩
+TD5 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD12 ␆🟨🟨🟨🟩🟩
+TD5 📋> 🟨🟨🟨🟩🟩
+TD5 📋> ␅
+TD14 ␆🟩🟩🟩🟩🟩
+TD4 📋> 🟩🟩🟩🟩🟩
+TD4 📋> ␅
+TD12 ␆🟨🟩🟩🟩🟩
+TD5 📋> 🟨🟩🟩🟩🟩
+TD4 📋> ␅
+TD12 ␆
+TD5 📋> 
+TD4 📋> ␅
+TD18 ␆<6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD6 📋> <6:🟩 <11:🟨 <16:🟧 16+:🟥
+TD5 📋> ␅
+TD86617 ␆#squareword #squareword1796
+TD71 📋> #squareword #squareword1796
+TD10 📋> ␅
+TD164234 ␄
+TD91 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "squareword.org 1796: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1796"}
+TD386 result: "squareword.org 1796: 8 guesses\n\n\ud83d\udfe9\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe8\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\n\n<6:\ud83d\udfe9 <11:\ud83d\udfe8 <16:\ud83d\udfe7 16+:\ud83d\udfe5\n#squareword #squareword1796"
+TD50 📆 2027-01-01 ? ␅
+TD321030 ␆
+TD86 📆 2027-01-01 ? 
