@@ -1,0 +1,187 @@
+T42498.123147570004 now: 2027-01-01T11:10:23EST
+TD58 site: https://www.merriam-webster.com/games/quordle/#/
+TD9 wordlist: nwl2023.txt
+TD3 num_words: 4
+TD54  ...␅
+TD471959 ␆
+TD76  ...
+TD349833 > ␅
+TD40175325 ␆*
+TD58 > *
+TD33195 ? ␅
+TD524269 ␆1
+TD123 ? 1
+TD203 questioning: taser
+TD508 Classic #1 _____? ␅
+TD2621500 ␆nnnYY
+TD58 Classic #1 _____? nnnYY
+TD208 attempt: 0 TASER n n n Y Y
+TD53 Classic #2 _____? ␅
+TD1477691 ␆MYnYn
+TD52 Classic #2 _____? MYnYn
+TD110 attempt: 1 TASER m Y n Y n
+TD47 Classic #3 _____? ␅
+TD2517163 ␆nnYnn
+TD53 Classic #3 _____? nnYnn
+TD108 attempt: 2 TASER n n Y n n
+TD48 Classic #4 _____? ␅
+TD1461171 ␆MnnnY
+TD77 Classic #4 _____? MnnnY
+TD205 attempt: 3 TASER m n n n Y
+TD328537 > ␅
+TD747530 ␆*
+TD54 > *
+TD254 ? ␅
+TD2510837 ␆1
+TD54 ? 1
+TD93 questioning: motor
+TD89 Classic #1 ___ER -AST? ␅
+TD3116291 ␆nnnnY
+TD72 Classic #1 ___ER -AST? nnnnY
+TD115 attempt: 0 MOTOR n n n n Y
+TD59 Classic #2 _A_E_ ~T -RS? ␅
+TD1522646 ␆YnYnn
+TD56 Classic #2 _A_E_ ~T -RS? YnYnn
+TD102 attempt: 1 MOTOR Y n Y n n
+TD48 Classic #3 __S__ -AERT? ␅
+TD1106349 ␆nnnnn
+TD77 Classic #3 __S__ -AERT? nnnnn
+TD189 attempt: 2 MOTOR n n n n n
+TD98 Classic #4 ____R ~T -AES? ␅
+TD1452361 ␆nYYYY
+TD55 Classic #4 ____R ~T -AES? nYYYY
+TD103 attempt: 3 MOTOR n Y Y Y Y
+TD303355 > ␅
+TD742975 ␆*
+TD80 > *
+TD345 questioning: rotor
+TD124 Classic #1 ___ER -AMOST? ␅
+TD3889127 ␆nnnnY
+TD56 Classic #1 ___ER -AMOST? nnnnY
+TD100 attempt: 0 ROTOR n n n n Y
+TD55 Classic #2 MATE_ -ORS? ␅
+TD3483783 ␆nnYnn
+TD82 Classic #2 MATE_ -ORS? nnYnn
+TD151 attempt: 1 ROTOR n n Y n n
+TD158 Classic #3 __S__ -AEMORT? ␅
+TD1445026 ␆nnnnn
+TD56 Classic #3 __S__ -AEMORT? nnnnn
+TD119 attempt: 2 ROTOR n n n n n
+TD62 Classic #4 _OTOR -AEMS? ␅
+TD1322935 ␆YYYYY
+TD76 Classic #4 _OTOR -AEMS? YYYYY
+TD174 attempt: 3 ROTOR Y Y Y Y Y
+TD239072 > ␅
+TD827390 ␆*
+TD79 > *
+TD495 ? ␅
+TD1795902 ␆1
+TD60 ? 1
+TD96 questioning: mated
+TD92 Classic #1 ___ER -AMOST? ␅
+TD7662733 ␆nnnYn
+TD57 Classic #1 ___ER -AMOST? nnnYn
+TD112 attempt: 0 MATED n n n Y n
+TD58 Classic #2 MATE_ -ORS? ␅
+TD1952296 ␆YYYYn
+TD56 Classic #2 MATE_ -ORS? YYYYn
+TD106 attempt: 1 MATED Y Y Y Y n
+TD54 Classic #3 __S__ -AEMORT? ␅
+TD1370477 ␆nnnnn
+TD74 Classic #3 __S__ -AEMORT? nnnnn
+TD194 attempt: 2 MATED n n n n n
+TD226690 > ␅
+TD983070 ␆*
+TD63 > *
+TD218 questioning: matey
+TD116 Classic #1 ___ER -ADMOST? ␅
+TD4733496 ␆nnnYn
+TD110 Classic #1 ___ER -ADMOST? nnnYn
+TD232 attempt: 0 MATEY n n n Y n
+TD98 Classic #2 MATE_ -DORS? ␅
+TD2045600 ␆YYYYY
+TD54 Classic #2 MATE_ -DORS? YYYYY
+TD105 attempt: 1 MATEY Y Y Y Y Y
+TD55 Classic #3 __S__ -ADEMORT? ␅
+TD1196488 ␆nnnnn
+TD53 Classic #3 __S__ -ADEMORT? nnnnn
+TD105 attempt: 2 MATEY n n n n n
+TD155933 > ␅
+TD741264 ␆*
+TD54 > *
+TD531 ? ␅
+TD1228356 ␆1
+TD52 ? 1
+TD88 questioning: lifer
+TD84 Classic #1 ___ER -ADMOSTY? ␅
+TD4801314 ␆nYnYY
+TD54 Classic #1 ___ER -ADMOSTY? nYnYY
+TD103 attempt: 0 LIFER n Y n Y Y
+TD52 Classic #3 __S__ -ADEMORTY? ␅
+TD1313795 ␆nMnnn
+TD74 Classic #3 __S__ -ADEMORTY? nMnnn
+TD110 attempt: 2 LIFER n m n n n
+TD159280 > ␅
+TD4456232 ␆*
+TD58 > *
+TD288 questioning: sushi
+TD92 Classic #1 _I_ER -ADFLMOSTY? ␅
+TD3894216 ␆nnnnM
+TD55 Classic #1 _I_ER -ADFLMOSTY? nnnnM
+TD102 attempt: 0 SUSHI n n n n m
+TD59 Classic #3 __S__ ~I -ADEFLMORTY? ␅
+TD1640321 ␆YYYYY
+TD50 Classic #3 __S__ ~I -ADEFLMORTY? YYYYY
+TD107 attempt: 2 SUSHI Y Y Y Y Y
+TD74736 > ␅
+TD784356 ␆*
+TD137 > *
+TD412 ? ␅
+TD8340274 ␄
+TD77 <EOF>
+TD78007 > ␅
+TD9159779 ␆probe vbwpj
+TD51 > probe vbwpj
+TD389172 > ␅
+TD9420424 ␆tried upbow
+TD63 > tried upbow
+TD202 questioning: UPBOW
+T19.632206739974208 now: 2027-01-01T11:13:10EST
+TD83 questioning: UPBOW
+TD88 Classic #1 _I_ER -ADFHLMOSTUY? ␅
+TD2606346 ␆nMnnn
+TD79 Classic #1 _I_ER -ADFHLMOSTUY? nMnnn
+TD429 attempt: 0 UPBOW n m n n n
+TD109402 > ␅
+TD1894180 ␆*
+TD60 > *
+TD2347 ? ␅
+TD2322802 ␆2
+TD79 ? 2
+TD189 questioning: viper
+TD181 Classic #1 _I_ER ~P -ABDFHLMOSTUWY? ␅
+TD2706937 ␆YYYYY
+TD64 Classic #1 _I_ER ~P -ABDFHLMOSTUWY? YYYYY
+TD118 attempt: 0 VIPER Y Y Y Y Y
+TD62 📋> ␅
+TD5624689 ␆🙂 Daily Quordle 1803
+TD124 📋> 🙂 Daily Quordle 1803
+TD17 📋> ␅
+TD49 ␆9️⃣5️⃣
+TD8 📋> 9️⃣5️⃣
+TD7 📋> ␅
+TD16 ␆7️⃣3️⃣
+TD5 📋> 7️⃣3️⃣
+TD5 📋> ␅
+TD13 ␆m-w.com/games/quordle/
+TD6 📋> m-w.com/games/quordle/
+TD5 📋> ␅
+TD160698 ␆
+TD79 📋> 
+TD13 📋> ␅
+TD218874 ␄
+TD97 pasted: {"subject": "share result", "method": "read:must:stdin", "content": "\ud83d\ude42 Daily Quordle 1803\n9\ufe0f\u20e35\ufe0f\u20e3\n7\ufe0f\u20e33\ufe0f\u20e3\nm-w.com/games/quordle/\n"}
+TD732 result: "\ud83d\ude42 Daily Quordle 1803\n9\ufe0f\u20e35\ufe0f\u20e3\n7\ufe0f\u20e33\ufe0f\u20e3\nm-w.com/games/quordle/\n"
+TD48 📆 2027-01-01 ? ␅
+TD590293 ␆
+TD57 📆 2027-01-01 ? 
